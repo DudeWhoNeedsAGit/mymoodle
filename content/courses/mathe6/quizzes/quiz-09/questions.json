@@ -1,0 +1,964 @@
+{
+  "questions": [
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 5/6 - 4/6.",
+      "answers": [
+        {
+          "text": "1/6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 2/10 * 3/6.",
+      "answers": [
+        {
+          "text": "1/10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 5/8 + 2/12.",
+      "answers": [
+        {
+          "text": "19/24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 3/8 - 2/6.",
+      "answers": [
+        {
+          "text": "1/24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 2/2 - 2/3.",
+      "answers": [
+        {
+          "text": "1/3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Mia trinkt 3/4 Liter Saft, Lena trinkt 3/8 Liter. Wie viel trinken sie zusammen?",
+      "answers": [
+        {
+          "text": "9/8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 4/10 + 5/12.",
+      "answers": [
+        {
+          "text": "49/60"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Sara trinkt 2/12 Liter Saft, Ali trinkt 5/4 Liter. Wie viel trinken sie zusammen?",
+      "answers": [
+        {
+          "text": "17/12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 2/3 * 3/15.",
+      "answers": [
+        {
+          "text": "2/15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Ali hat 4/3 Pizza, isst 5/5. Wie viel bleibt uebrig?",
+      "answers": [
+        {
+          "text": "1/3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Ein Rezept braucht 5/12 Liter Milch. Du machst nur 1/15 des Rezepts. Wie viel Milch brauchst du?",
+      "answers": [
+        {
+          "text": "1/36"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 5/10 + 2/12.",
+      "answers": [
+        {
+          "text": "2/3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Sara trinkt 4/4 Liter Saft, Noah trinkt 3/4 Liter. Wie viel trinken sie zusammen?",
+      "answers": [
+        {
+          "text": "7/4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 3/6 + 1/12.",
+      "answers": [
+        {
+          "text": "7/12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 5/4 + 5/3.",
+      "answers": [
+        {
+          "text": "35/12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Ein Rezept braucht 2/2 Liter Milch. Du machst nur 1/10 des Rezepts. Wie viel Milch brauchst du?",
+      "answers": [
+        {
+          "text": "1/10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 1/3 + 4/3.",
+      "answers": [
+        {
+          "text": "5/3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 5/8 * 4/15.",
+      "answers": [
+        {
+          "text": "1/6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Ein Rezept braucht 1/10 Liter Milch. Du machst nur 1/12 des Rezepts. Wie viel Milch brauchst du?",
+      "answers": [
+        {
+          "text": "1/120"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Lena trinkt 5/5 Liter Saft, Mia trinkt 3/2 Liter. Wie viel trinken sie zusammen?",
+      "answers": [
+        {
+          "text": "5/2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 2/15 + 5/2.",
+      "answers": [
+        {
+          "text": "79/30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Sara hat 5/4 Pizza, isst 5/15. Wie viel bleibt uebrig?",
+      "answers": [
+        {
+          "text": "11/12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 2/10 * 1/4.",
+      "answers": [
+        {
+          "text": "1/20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Ein Rezept braucht 2/5 Liter Milch. Du machst nur 2/2 des Rezepts. Wie viel Milch brauchst du?",
+      "answers": [
+        {
+          "text": "2/5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 2/15 + 4/3.",
+      "answers": [
+        {
+          "text": "22/15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Ali trinkt 5/4 Liter Saft, Mia trinkt 5/5 Liter. Wie viel trinken sie zusammen?",
+      "answers": [
+        {
+          "text": "9/4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 7/6 - 4/8.",
+      "answers": [
+        {
+          "text": "2/3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 2/6 - 3/10.",
+      "answers": [
+        {
+          "text": "1/30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 4/4 - 4/15.",
+      "answers": [
+        {
+          "text": "11/15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Tom trinkt 1/4 Liter Saft, Mia trinkt 4/8 Liter. Wie viel trinken sie zusammen?",
+      "answers": [
+        {
+          "text": "3/4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 2/2 - 3/4.",
+      "answers": [
+        {
+          "text": "1/4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 5/10 * 3/8.",
+      "answers": [
+        {
+          "text": "3/16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 2/8 * 4/3.",
+      "answers": [
+        {
+          "text": "1/3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 5/2 + 5/8.",
+      "answers": [
+        {
+          "text": "25/8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 5/2 + 1/15.",
+      "answers": [
+        {
+          "text": "77/30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 2/4 - 1/3.",
+      "answers": [
+        {
+          "text": "1/6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 7/8 - 2/6.",
+      "answers": [
+        {
+          "text": "13/24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 2/3 - 2/4.",
+      "answers": [
+        {
+          "text": "1/6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 3/8 * 5/10.",
+      "answers": [
+        {
+          "text": "3/16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 4/2 * 5/15.",
+      "answers": [
+        {
+          "text": "2/3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 5/5 * 4/12.",
+      "answers": [
+        {
+          "text": "1/3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 5/12 * 2/12.",
+      "answers": [
+        {
+          "text": "5/72"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 4/6 + 1/5.",
+      "answers": [
+        {
+          "text": "13/15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 2/5 - 2/5.",
+      "answers": [
+        {
+          "text": "0/1"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Sara hat 2/15 Pizza, isst 1/8. Wie viel bleibt uebrig?",
+      "answers": [
+        {
+          "text": "1/120"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Ein Rezept braucht 3/10 Liter Milch. Du machst nur 5/2 des Rezepts. Wie viel Milch brauchst du?",
+      "answers": [
+        {
+          "text": "3/4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Ein Rezept braucht 3/8 Liter Milch. Du machst nur 1/8 des Rezepts. Wie viel Milch brauchst du?",
+      "answers": [
+        {
+          "text": "3/64"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Ein Rezept braucht 5/15 Liter Milch. Du machst nur 2/10 des Rezepts. Wie viel Milch brauchst du?",
+      "answers": [
+        {
+          "text": "1/15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Sara hat 6/6 Pizza, isst 5/15. Wie viel bleibt uebrig?",
+      "answers": [
+        {
+          "text": "2/3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 5/8 * 1/3.",
+      "answers": [
+        {
+          "text": "5/24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Lena trinkt 3/3 Liter Saft, Mia trinkt 3/10 Liter. Wie viel trinken sie zusammen?",
+      "answers": [
+        {
+          "text": "13/10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Noah trinkt 1/2 Liter Saft, Lena trinkt 3/5 Liter. Wie viel trinken sie zusammen?",
+      "answers": [
+        {
+          "text": "11/10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 2/10 * 5/8.",
+      "answers": [
+        {
+          "text": "1/8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Tom trinkt 3/15 Liter Saft, Sara trinkt 5/5 Liter. Wie viel trinken sie zusammen?",
+      "answers": [
+        {
+          "text": "6/5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 4/5 * 5/12.",
+      "answers": [
+        {
+          "text": "1/3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 3/10 - 1/5.",
+      "answers": [
+        {
+          "text": "1/10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 5/8 * 1/5.",
+      "answers": [
+        {
+          "text": "1/8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 3/4 - 3/8.",
+      "answers": [
+        {
+          "text": "3/8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Lena trinkt 5/3 Liter Saft, Tom trinkt 5/10 Liter. Wie viel trinken sie zusammen?",
+      "answers": [
+        {
+          "text": "13/6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Tom hat 4/4 Pizza, isst 7/15. Wie viel bleibt uebrig?",
+      "answers": [
+        {
+          "text": "8/15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 2/3 - 1/10.",
+      "answers": [
+        {
+          "text": "17/30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 5/2 - 7/4.",
+      "answers": [
+        {
+          "text": "3/4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Tom hat 7/15 Pizza, isst 2/6. Wie viel bleibt uebrig?",
+      "answers": [
+        {
+          "text": "2/15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Ein Rezept braucht 3/4 Liter Milch. Du machst nur 5/6 des Rezepts. Wie viel Milch brauchst du?",
+      "answers": [
+        {
+          "text": "5/8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 4/4 * 2/4.",
+      "answers": [
+        {
+          "text": "1/2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Sara trinkt 1/8 Liter Saft, Lena trinkt 3/5 Liter. Wie viel trinken sie zusammen?",
+      "answers": [
+        {
+          "text": "29/40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 4/3 + 5/6.",
+      "answers": [
+        {
+          "text": "13/6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Ein Rezept braucht 4/8 Liter Milch. Du machst nur 3/5 des Rezepts. Wie viel Milch brauchst du?",
+      "answers": [
+        {
+          "text": "3/10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 4/2 - 1/10.",
+      "answers": [
+        {
+          "text": "19/10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 2/10 * 4/4.",
+      "answers": [
+        {
+          "text": "1/5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Tom hat 4/3 Pizza, isst 2/2. Wie viel bleibt uebrig?",
+      "answers": [
+        {
+          "text": "1/3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 6/6 - 2/8.",
+      "answers": [
+        {
+          "text": "3/4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 5/8 + 5/5.",
+      "answers": [
+        {
+          "text": "13/8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 1/12 + 1/15.",
+      "answers": [
+        {
+          "text": "3/20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Ein Rezept braucht 5/3 Liter Milch. Du machst nur 4/5 des Rezepts. Wie viel Milch brauchst du?",
+      "answers": [
+        {
+          "text": "4/3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Mia hat 2/3 Pizza, isst 4/15. Wie viel bleibt uebrig?",
+      "answers": [
+        {
+          "text": "2/5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 2/15 + 2/6.",
+      "answers": [
+        {
+          "text": "7/15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 1/4 + 2/10.",
+      "answers": [
+        {
+          "text": "9/20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 3/10 + 5/10.",
+      "answers": [
+        {
+          "text": "4/5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 1/10 + 3/12.",
+      "answers": [
+        {
+          "text": "7/20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Ein Rezept braucht 3/10 Liter Milch. Du machst nur 2/6 des Rezepts. Wie viel Milch brauchst du?",
+      "answers": [
+        {
+          "text": "1/10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Sara hat 5/3 Pizza, isst 2/12. Wie viel bleibt uebrig?",
+      "answers": [
+        {
+          "text": "3/2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Lena hat 4/2 Pizza, isst 5/5. Wie viel bleibt uebrig?",
+      "answers": [
+        {
+          "text": "1/1"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Ali hat 3/15 Pizza, isst 2/12. Wie viel bleibt uebrig?",
+      "answers": [
+        {
+          "text": "1/30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 4/3 * 4/10.",
+      "answers": [
+        {
+          "text": "8/15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 4/10 - 4/12.",
+      "answers": [
+        {
+          "text": "1/15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Berechne 1/5 + 3/3.",
+      "answers": [
+        {
+          "text": "6/5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Lena hat 4/3 Pizza, isst 2/6. Wie viel bleibt uebrig?",
+      "answers": [
+        {
+          "text": "1/1"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 1/12 * 2/12.",
+      "answers": [
+        {
+          "text": "1/72"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Tom trinkt 3/12 Liter Saft, Lena trinkt 5/12 Liter. Wie viel trinken sie zusammen?",
+      "answers": [
+        {
+          "text": "2/3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 3/8 * 1/6.",
+      "answers": [
+        {
+          "text": "1/16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 6/2 - 1/3.",
+      "answers": [
+        {
+          "text": "8/3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 2/3 * 3/15.",
+      "answers": [
+        {
+          "text": "2/15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-sub",
+      "text": "Berechne 5/5 - 1/3.",
+      "answers": [
+        {
+          "text": "2/3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-mul",
+      "text": "Berechne 4/8 * 4/6.",
+      "answers": [
+        {
+          "text": "1/3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A9-add",
+      "text": "Tom trinkt 3/2 Liter Saft, Lena trinkt 5/15 Liter. Wie viel trinken sie zusammen?",
+      "answers": [
+        {
+          "text": "11/6"
+        }
+      ]
+    }
+  ]
+}

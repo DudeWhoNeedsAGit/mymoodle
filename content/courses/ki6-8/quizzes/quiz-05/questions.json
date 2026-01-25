@@ -1,0 +1,165 @@
+{
+  "questions": [
+    {
+      "type": "multichoice",
+      "name": "Nicht teilen",
+      "text": "Was sollte man nie in eine KI eingeben?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Passwoerter",
+          "fraction": 1
+        },
+        {
+          "text": "Fantasienamen",
+          "fraction": 0
+        },
+        {
+          "text": "Ein neutrales Beispiel",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Sensible Daten",
+      "text": "Welche Daten gelten als sensibel?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Gesundheitsdaten",
+          "fraction": 1
+        },
+        {
+          "text": "Lieblingsfarbe",
+          "fraction": 0
+        },
+        {
+          "text": "Lieblingssport",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Anonymisieren",
+      "text": "Was bedeutet \"anonymisieren\"?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Personenbezogene Daten entfernen",
+          "fraction": 1
+        },
+        {
+          "text": "Mehr Daten hinzufuegen",
+          "fraction": 0
+        },
+        {
+          "text": "Den Text laenger machen",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Erlaubnis",
+      "text": "Was sollte man vor dem Nutzen von KI beachten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Regeln der Schule und Eltern",
+          "fraction": 1
+        },
+        {
+          "text": "Nur den Wetterbericht",
+          "fraction": 0
+        },
+        {
+          "text": "Nur die Schriftart",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Pseudonym",
+      "text": "Wozu dient ein Pseudonym?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Echte Daten schuetzen",
+          "fraction": 1
+        },
+        {
+          "text": "Daten teilen",
+          "fraction": 0
+        },
+        {
+          "text": "Passwoerter speichern",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Jailbreaking",
+      "text": "Warum ist Jailbreaking riskant?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Es umgeht Regeln und kann Schaden verursachen",
+          "fraction": 1
+        },
+        {
+          "text": "Es macht die KI schneller",
+          "fraction": 0
+        },
+        {
+          "text": "Es speichert Noten",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "Adresse ok",
+      "text": "Eine Schuladresse und voller Name sind ok fuer KI.",
+      "answer": false
+    },
+    {
+      "type": "truefalse",
+      "name": "Anonym",
+      "text": "Anonymisieren hilft, persoenliche Daten zu schuetzen.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "Sensible Daten",
+      "text": "Nenne ein Beispiel fuer sensible Daten.",
+      "answers": [
+        {
+          "text": "Adresse"
+        },
+        {
+          "text": "Gesundheitsdaten"
+        },
+        {
+          "text": "Telefonnummer"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "Verboten",
+      "text": "Nenne etwas, das man nie eingeben sollte.",
+      "answers": [
+        {
+          "text": "Passwort"
+        },
+        {
+          "text": "Adresse"
+        }
+      ]
+    }
+  ]
+}

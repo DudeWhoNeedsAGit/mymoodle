@@ -1,0 +1,956 @@
+{
+  "questions": [
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:200. 5 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "1000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:20. Wie lang ist eine reale Strecke von 100 cm im Plan?",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B10-3",
+      "text": "Massstab 1:100 bedeutet 1 cm im Plan sind 100 cm in echt.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:200. 6 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "1200"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:20. Wie lang ist eine reale Strecke von 60 cm im Plan?",
+      "answers": [
+        {
+          "text": "3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50. 4 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "200"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:50. Wie lang ist eine reale Strecke von 200 cm im Plan?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:1000. 5 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "5000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:50. Wie lang ist eine reale Strecke von 100 cm im Plan?",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:100. 2 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "200"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:100. Wie lang ist eine reale Strecke von 900 cm im Plan?",
+      "answers": [
+        {
+          "text": "9"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:500. 6 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "3000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:50. Wie lang ist eine reale Strecke von 450 cm im Plan?",
+      "answers": [
+        {
+          "text": "9"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50. 2 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "100"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:500. 3 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "1500"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:100. Wie lang ist eine reale Strecke von 500 cm im Plan?",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:500. 8 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "4000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:20. Wie lang ist eine reale Strecke von 140 cm im Plan?",
+      "answers": [
+        {
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50. 9 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "450"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50000. 3 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "150000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:100. Wie lang ist eine reale Strecke von 800 cm im Plan?",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:100. 3 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "300"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50. 6 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "300"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:1000. 2 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "2000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:100. Wie lang ist eine reale Strecke von 600 cm im Plan?",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50. 8 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "400"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50. 5 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "250"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:100. Wie lang ist eine reale Strecke von 400 cm im Plan?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:100. Wie lang ist eine reale Strecke von 700 cm im Plan?",
+      "answers": [
+        {
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:500. 2 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "1000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:50. Wie lang ist eine reale Strecke von 250 cm im Plan?",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:50. Wie lang ist eine reale Strecke von 300 cm im Plan?",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50000. 2 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "100000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:20. Wie lang ist eine reale Strecke von 120 cm im Plan?",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:100. 7 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "700"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:100. Wie lang ist eine reale Strecke von 300 cm im Plan?",
+      "answers": [
+        {
+          "text": "3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50000. 9 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "450000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:100. Wie lang ist eine reale Strecke von 200 cm im Plan?",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50. 3 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "150"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:1000. 3 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "3000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:20. Wie lang ist eine reale Strecke von 160 cm im Plan?",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:1000. 4 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "4000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50000. 4 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "200000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:20. Wie lang ist eine reale Strecke von 80 cm im Plan?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:1000. 9 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "9000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:1000. 6 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "6000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:20. Wie lang ist eine reale Strecke von 180 cm im Plan?",
+      "answers": [
+        {
+          "text": "9"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:200. 7 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "1400"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:50. Wie lang ist eine reale Strecke von 400 cm im Plan?",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:200. 2 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "400"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:1000. 7 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "7000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50. 7 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "350"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:100. 5 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "500"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:500. 9 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "4500"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:100. 6 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "600"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50000. 5 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "250000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:20. Wie lang ist eine reale Strecke von 40 cm im Plan?",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:200. 8 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "1600"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:200. 4 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "800"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:500. 7 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "3500"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:50. Wie lang ist eine reale Strecke von 350 cm im Plan?",
+      "answers": [
+        {
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:500. 4 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "2000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:100. 4 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "400"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50000. 8 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "400000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:1000. 8 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "8000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:100. 9 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "900"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:200. 9 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "1800"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:100. 8 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "800"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:50. Wie lang ist eine reale Strecke von 150 cm im Plan?",
+      "answers": [
+        {
+          "text": "3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:200. 3 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "600"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50000. 6 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "300000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:500. 5 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "2500"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50000. 7 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "350000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50000. 2 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "100000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:1000. 5 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "5000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:100. Wie lang ist eine reale Strecke von 400 cm im Plan?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:1000. 5 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "5000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:20. Wie lang ist eine reale Strecke von 120 cm im Plan?",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:500. 2 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "1000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:100. 9 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "900"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:50. Wie lang ist eine reale Strecke von 450 cm im Plan?",
+      "answers": [
+        {
+          "text": "9"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:500. 7 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "3500"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:20. Wie lang ist eine reale Strecke von 40 cm im Plan?",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:100. 9 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "900"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:1000. 5 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "5000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:1000. 8 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "8000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:100. Wie lang ist eine reale Strecke von 400 cm im Plan?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50000. 2 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "100000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50. 9 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "450"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:20. Wie lang ist eine reale Strecke von 120 cm im Plan?",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50. 7 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "350"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50000. 2 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "100000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-2",
+      "text": "Massstab 1:100. Wie lang ist eine reale Strecke von 800 cm im Plan?",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:50000. 9 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "450000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B10-1",
+      "text": "Ein Plan hat den Massstab 1:500. 7 cm im Plan entsprechen wie vielen cm in echt?",
+      "answers": [
+        {
+          "text": "3500"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B10-3",
+      "text": "Massstab 1:100 bedeutet 1 cm im Plan sind 100 cm in echt.",
+      "answer": true
+    }
+  ]
+}

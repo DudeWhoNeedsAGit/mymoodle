@@ -1,0 +1,964 @@
+{
+  "questions": [
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 3 + 2 * 6.",
+      "answers": [
+        {
+          "text": "15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (5 + 5) * 4.",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 33 - 2 * 2.",
+      "answers": [
+        {
+          "text": "29"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 3 + 8 * 2.",
+      "answers": [
+        {
+          "text": "19"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (2 + 3) * 5.",
+      "answers": [
+        {
+          "text": "25"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 17 - 6 * 2.",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 2 + 5 * 8.",
+      "answers": [
+        {
+          "text": "42"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (5 + 9) * 6.",
+      "answers": [
+        {
+          "text": "84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 35 - 8 * 2.",
+      "answers": [
+        {
+          "text": "19"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 2 + 4 * 8.",
+      "answers": [
+        {
+          "text": "34"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (7 + 6) * 4.",
+      "answers": [
+        {
+          "text": "52"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 16 - 8 * 2.",
+      "answers": [
+        {
+          "text": "0"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 7 + 3 * 3.",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (8 + 3) * 7.",
+      "answers": [
+        {
+          "text": "77"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 37 - 4 * 2.",
+      "answers": [
+        {
+          "text": "29"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 6 + 2 * 9.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (3 + 8) * 3.",
+      "answers": [
+        {
+          "text": "33"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 27 - 4 * 2.",
+      "answers": [
+        {
+          "text": "19"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 7 + 5 * 3.",
+      "answers": [
+        {
+          "text": "22"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (2 + 5) * 6.",
+      "answers": [
+        {
+          "text": "42"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 12 - 8 * 2.",
+      "answers": [
+        {
+          "text": "-4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 5 + 3 * 8.",
+      "answers": [
+        {
+          "text": "29"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (6 + 9) * 7.",
+      "answers": [
+        {
+          "text": "105"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 15 - 4 * 2.",
+      "answers": [
+        {
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 7 + 5 * 6.",
+      "answers": [
+        {
+          "text": "37"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (3 + 4) * 5.",
+      "answers": [
+        {
+          "text": "35"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 15 - 5 * 2.",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 8 + 6 * 5.",
+      "answers": [
+        {
+          "text": "38"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (7 + 2) * 5.",
+      "answers": [
+        {
+          "text": "45"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 36 - 2 * 2.",
+      "answers": [
+        {
+          "text": "32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 7 + 8 * 6.",
+      "answers": [
+        {
+          "text": "55"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (3 + 5) * 7.",
+      "answers": [
+        {
+          "text": "56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 16 - 7 * 2.",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 9 + 8 * 9.",
+      "answers": [
+        {
+          "text": "81"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (4 + 6) * 4.",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 17 - 7 * 2.",
+      "answers": [
+        {
+          "text": "3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 6 + 8 * 8.",
+      "answers": [
+        {
+          "text": "70"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (7 + 5) * 4.",
+      "answers": [
+        {
+          "text": "48"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 26 - 5 * 2.",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 3 + 2 * 3.",
+      "answers": [
+        {
+          "text": "9"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (4 + 4) * 8.",
+      "answers": [
+        {
+          "text": "64"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 29 - 2 * 2.",
+      "answers": [
+        {
+          "text": "25"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 8 + 8 * 9.",
+      "answers": [
+        {
+          "text": "80"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (6 + 2) * 3.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 31 - 6 * 2.",
+      "answers": [
+        {
+          "text": "19"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 6 + 7 * 3.",
+      "answers": [
+        {
+          "text": "27"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (6 + 8) * 4.",
+      "answers": [
+        {
+          "text": "56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 24 - 2 * 2.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 6 + 4 * 3.",
+      "answers": [
+        {
+          "text": "18"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (6 + 5) * 4.",
+      "answers": [
+        {
+          "text": "44"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 21 - 8 * 2.",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 4 + 2 * 7.",
+      "answers": [
+        {
+          "text": "18"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (9 + 2) * 3.",
+      "answers": [
+        {
+          "text": "33"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 39 - 4 * 2.",
+      "answers": [
+        {
+          "text": "31"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 6 + 5 * 2.",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (5 + 3) * 3.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 33 - 5 * 2.",
+      "answers": [
+        {
+          "text": "23"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 3 + 4 * 4.",
+      "answers": [
+        {
+          "text": "19"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (9 + 4) * 6.",
+      "answers": [
+        {
+          "text": "78"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 26 - 8 * 2.",
+      "answers": [
+        {
+          "text": "10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 8 + 5 * 5.",
+      "answers": [
+        {
+          "text": "33"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (6 + 8) * 7.",
+      "answers": [
+        {
+          "text": "98"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 24 - 6 * 2.",
+      "answers": [
+        {
+          "text": "12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 9 + 3 * 5.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (5 + 3) * 7.",
+      "answers": [
+        {
+          "text": "56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 10 - 6 * 2.",
+      "answers": [
+        {
+          "text": "-2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 5 + 5 * 2.",
+      "answers": [
+        {
+          "text": "15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (3 + 2) * 5.",
+      "answers": [
+        {
+          "text": "25"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 12 - 2 * 2.",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 7 + 3 * 5.",
+      "answers": [
+        {
+          "text": "22"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (6 + 9) * 5.",
+      "answers": [
+        {
+          "text": "75"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 27 - 3 * 2.",
+      "answers": [
+        {
+          "text": "21"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 9 + 5 * 9.",
+      "answers": [
+        {
+          "text": "54"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (8 + 5) * 3.",
+      "answers": [
+        {
+          "text": "39"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 13 - 7 * 2.",
+      "answers": [
+        {
+          "text": "-1"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 8 + 7 * 8.",
+      "answers": [
+        {
+          "text": "64"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (8 + 9) * 2.",
+      "answers": [
+        {
+          "text": "34"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 31 - 7 * 2.",
+      "answers": [
+        {
+          "text": "17"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 3 + 2 * 8.",
+      "answers": [
+        {
+          "text": "19"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (7 + 3) * 5.",
+      "answers": [
+        {
+          "text": "50"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 16 - 3 * 2.",
+      "answers": [
+        {
+          "text": "10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 9 + 4 * 8.",
+      "answers": [
+        {
+          "text": "41"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (4 + 6) * 9.",
+      "answers": [
+        {
+          "text": "90"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 17 - 8 * 2.",
+      "answers": [
+        {
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 3 + 9 * 3.",
+      "answers": [
+        {
+          "text": "30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (2 + 2) * 3.",
+      "answers": [
+        {
+          "text": "12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 39 - 8 * 2.",
+      "answers": [
+        {
+          "text": "23"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 5 + 4 * 8.",
+      "answers": [
+        {
+          "text": "37"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (9 + 9) * 5.",
+      "answers": [
+        {
+          "text": "90"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 37 - 5 * 2.",
+      "answers": [
+        {
+          "text": "27"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (2 + 8) * 6.",
+      "answers": [
+        {
+          "text": "60"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 9 + 6 * 8.",
+      "answers": [
+        {
+          "text": "57"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (9 + 4) * 5.",
+      "answers": [
+        {
+          "text": "65"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-3",
+      "text": "Berechne 19 - 3 * 2.",
+      "answers": [
+        {
+          "text": "13"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-1",
+      "text": "Berechne 2 + 2 * 7.",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A11-2",
+      "text": "Berechne (2 + 2) * 9.",
+      "answers": [
+        {
+          "text": "36"
+        }
+      ]
+    }
+  ]
+}

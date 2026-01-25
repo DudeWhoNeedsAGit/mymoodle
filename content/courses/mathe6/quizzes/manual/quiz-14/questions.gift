@@ -1,0 +1,149 @@
+
+// ==========================================================
+// LEKTION 14: DREISATZ
+// ==========================================================
+
+::L14_Q01:: 3 Eier kosten 0,90 €. Was kostet 1 Ei? {=0,30 €}
+
+::L14_Q02:: 5 Hefte kosten 10 €. Was kosten 8 Hefte? {=16 €}
+
+::L14_Q03:: 100g Käse kosten 1,50 €. Was kosten 300g? {=4,50 €}
+
+::L14_Q04:: Für 2 Liter Saft braucht man 10 Äpfel. Wie viele für 5 Liter? {=25}
+
+::L14_Q05:: Ein Auto braucht 6l auf 100km. Wie viel auf 500km? {=30l}
+
+::L14_Q06:: 4 Kugeln Eis kosten 6 €. Wie viel kosten 2 Kugeln? {=3 €}
+
+::L14_Q07:: 10 Arbeiter brauchen 5 Tage. Wie viele Tage braucht 1 Arbeiter? {=50 #Antiproportional!}
+
+::L14_Q08:: 2 Handtücher kosten 15 €. Was kosten 6 Handtücher? {=45 €}
+
+::L14_Q09:: Wie nennt man den ersten Schritt beim Dreisatz? {=Schluss auf die Einheit}
+
+::L14_Q10:: 1 kg Erdbeeren kostet 4 €. Was kosten 2,5 kg? {=10 €}
+
+::L14_Q11:: Wenn 12 Stifte 24 € kosten, was kostet dann ein halbes Dutzend? {=12 €}
+
+::L14_Q12:: Je mehr, desto mehr gilt bei der... {=proportionalen Zuordnung}
+
+::L14_Q13:: Je mehr, desto weniger gilt bei der... {=antiproportionalen Zuordnung}
+
+::L14_Q14:: 3 Pizza kosten 21 €. Wie viel kosten 5 Pizza? {=35 €}
+
+::L14_Q15:: 500m laufen in 2 min. Wie lange für 1500m? {=6 min}
+
+::L14_Q16:: 10 Min. telefonieren kosten 2 €. Wie viel kosten 30 Min.? {=6 €}
+
+::L14_Q17:: 2 kg Mehl reichen für 4 Kuchen. Wie viel Mehl für 10 Kuchen? {=5 kg}
+
+::L14_Q18:: 8 Stunden Arbeit kosten 160 €. Stundenlohn? {=20 €}
+
+::L14_Q19:: 1,5 kg Fleisch kosten 15 €. Was kostet 1 kg? {=10 €}
+
+::L14_Q20:: 4 Flaschen Wasser kosten 2,40 €. Was kosten 10 Flaschen? {=6 €}
+
+::L14_Q21:: Ein Rezept für 4 Personen braucht 500g Nudeln. Wie viel für 6? {=750g}
+
+::L14_Q22:: 60 km in einer Stunde. Wie weit in 15 Minuten? {=15 km}
+
+::L14_Q23:: 200 ml Milch haben 120 kcal. Wie viel haben 100 ml? {=60 kcal}
+
+::L14_Q24:: 5 Kinokarten kosten 45 €. Was kosten 3 Karten? {=27 €}
+
+// 1. Multiple Choice (Klassisch)
+::L14_Typ1_MC:: 5 kg Äpfel kosten 10 €. Wie viel kosten 2 kg? {
+    =4 € #Richtig: 1 kg kostet 2 €, also 2 kg = 4 €.
+    ~5 € #Falsch: Das wäre der Preis für 2,5 kg.
+    ~2 € #Falsch: Das ist der Preis für nur 1 kg.
+    ~8 € #Falsch: Das wäre der Preis für 4 kg.
+}
+
+// 2. Kurzantwort (Short Answer)
+::L14_Typ2_SA:: Ein Auto verbraucht 6 Liter Benzin auf 100 km. Wie viele Liter werden für eine Strecke von 350 km benötigt? {=21 #Rechnung: 6 * 3,5 = 21}
+
+// 3. Wahr/Falsch (True/False)
+::L14_Typ3_TF:: Wenn 3 Arbeiter 6 Stunden für eine Aufgabe brauchen, benötigen 6 Arbeiter (bei gleichem Tempo) 12 Stunden. {FALSE #Falsch: Das ist ein antiproportionaler Dreisatz. Mehr Arbeiter brauchen weniger Zeit (3 Stunden).}
+
+// 4. Numerische Antwort (mit Toleranzbereich)
+// Erlaubt kleine Abweichungen, nützlich bei Rundungen
+::L14_Typ4_Num:: Ein Drucker benötigt für 45 Seiten genau 1,5 Minuten. Wie viele Sekunden braucht er für eine einzige Seite? {=2:0.1 #2 Sekunden ist exakt, 0.1 ist die Toleranz.}
+
+// 5. Zuordnung (Matching)
+::L14_Typ5_Match:: Ordne die Preise den entsprechenden Mengen zu (Basis: 4 € pro kg). {
+    =500g -> 2 €
+    =250g -> 1 €
+    =2kg   -> 8 €
+    =1,5kg -> 6 €
+}
+
+// 6. Fehlendes Wort (Cloze/Missing Word)
+::L14_Typ6_MW:: Beim proportionalen Dreisatz gilt das Prinzip: Je mehr von der einen Größe, desto {=mehr ~weniger} von der anderen Größe.
+
+// ==========================================================
+// TEXTAUFGABEN MIT DETAILLIERTEM FEEDBACK
+// ==========================================================
+
+::L04_Text_01_Wochenmarkt::
+Herr Müller geht auf den Wochenmarkt. Er kauft 1,5 kg Äpfel (2,40 €/kg), 500g Kirschen (6,40 €/kg) und ein Netz Zwiebeln für 1,80 €. Er bezahlt mit einem 20-Euro-Schein. Wie viel Wechselgeld erhält er? {
+    =11,40 € #Richtig! Rechnung: Äpfel (3,60€) + Kirschen (3,20€) + Zwiebeln (1,80€) \= 8,60€. 20,00€ - 8,60€ \= 11,40€.
+    ~8,60 € #Das sind die Gesamtkosten des Einkaufs. Du musst diesen Betrag noch von den 20 € abziehen, um das Wechselgeld zu berechnen.
+    ~11,80 € #Hast du die Zwiebeln (1,80€) vergessen oder falsch verrechnet? Prüfe die Summe der Einzelposten noch einmal.
+    ~14,60 € #Vorsicht bei den Kirschen: 500g sind 0,5 kg. Hast du vielleicht mit dem Preis für ein ganzes Kilo gerechnet?
+}
+
+::L14_Text_02_Maler::
+Zwei Maler benötigen 8 Stunden, um eine Wohnung zu streichen. Nach 2 Stunden kommt ein dritter Maler mit gleicher Arbeitskraft hinzu. Wie lange brauchen die drei Maler insgesamt für die restliche Arbeit? {
+    =4 Stunden #Richtig! Nach 2 Std. bleibt Arbeit für 2 Maler für 6 Std. (insg. 12 Arbeitsstunden). 12 Std / 3 Maler = 4 Stunden.
+    ~6 Stunden #Das wäre die Restzeit, wenn kein dritter Maler hinzugekommen wäre.
+    ~2,67 Stunden #Hast du 8 Std / 3 gerechnet? Du musst beachten, dass die ersten 2 Stunden bereits von nur zwei Malern gearbeitet wurde.
+    ~5,33 Stunden #Prüfe, ob du versehentlich einen proportionalen Dreisatz angewendet hast. Bei mehr Malern sinkt die Zeit (antiproportional).
+}
+
+::L14_Text_03_Schulfest::
+Für das Schulfest plant die Klasse 6a den Verkauf von Limonade. Aus 4 kg Zitronen können sie 12 Liter Limonade herstellen. Sie erwarten 300 Gäste und rechnen mit 0,2 Litern pro Gast. Wie viele kg Zitronen müssen sie einkaufen? {
+    =20 kg #Richtig! 300 Gäste * 0,2 l \= 60 l Bedarf. Dreisatz: 12 l benötigen 4 kg -> 1 l benötigt 1/3 kg -> 60 l benötigen 20 kg.
+    ~100 kg #Hast du 0,2 l pro kg gerechnet? Berechne erst den Gesamtbedarf an Litern (300 * 0,2).
+    ~4 kg #Das reicht nur für 12 Liter. Du musst den Bedarf für 60 Liter decken.
+    ~15 kg #Überprüfe dein Verhältnis von Zitronen zu Litern. 1 kg Zitronen ergibt 3 Liter Limonade.
+}
+
+::L04_Text_04_Training::
+Eine Läuferin trainiert für einen Marathon. Sie läuft am Montag 12 km 500 m, am Mittwoch 8,4 km und am Freitag eine Strecke von 15.200 m. Wie viele Kilometer ist sie in dieser Woche insgesamt gelaufen? {
+    =36,1 km #Richtig! Umrechnung: 12,5 km + 8,4 km + 15,2 km = 36,1 km.
+    ~36100 km #Achte auf die Einheit! Das wären Meter. Die Frage fragt nach Kilometern.
+    ~24,1 km #Hast du die 12 km 500 m vielleicht als 12,005 km oder gar nicht mitgerechnet? 500 m sind 0,5 km.
+    ~35,6 km #Prüfe die Umrechnung von 15.200 m. Das sind 15,2 km, nicht 14,7 km.
+}
+
+// ==========================================================
+// REAL-LIFE SCENARIOS (KLASSE 6)
+// ==========================================================
+
+::L14_Life_01_Gaming::
+Ein neuer Gaming-PC verbraucht unter Volllast 450 Watt pro Stunde. Wenn du jeden Tag durchschnittlich 2,5 Stunden spielst und der Strompreis 0,40 € pro Kilowattstunde (1000 Watt = 1 kWh) beträgt, wie hoch sind deine Stromkosten für den Monat März (31 Tage)? {
+    =13,95 € #Richtig! 450W * 2,5h \= 1125 Wh pro Tag. 1,125 kWh * 31 Tage \= 34,875 kWh. 34,875 * 0,40€ \= 13,95€.
+    ~13,50 € #Hast du mit 30 Tagen gerechnet? Der März hat 31 Tage.
+    ~13950 € #Achte auf die Umrechnung von Watt in Kilowattstunden (durch 1000 teilen).
+}
+
+::L07_Life_02_Pizza_Party::
+Du veranstaltest eine Pizza-Party. Es kommen 10 Gäste. Jeder Gast isst erfahrungsgemäß 3/8 einer großen Pizza. Wie viele ganze Pizzas musst du mindestens bestellen, damit jeder satt wird, und wie viel bleibt am Ende übrig? {
+    =4 Pizzas (1/4 bleibt übrig) #Richtig! 10 * 3/8 \= 30/8 \= 3 6/8 (oder 3 3/4). Du musst 4 Pizzas bestellen. Rest: 4 - 3 3/4 \= 1/4.
+    ~3 Pizzas #Das reicht nicht ganz aus (3 3/4 werden benötigt).
+    ~5 Pizzas #Das wäre zu viel, 4 reichen aus, um den Hunger von 10 Gästen zu stillen.
+}
+
+::L14_Life_03_Smartphone_Akku::
+Dein Smartphone-Akku lädt in 15 Minuten von 10% auf 35%. Wenn die Ladegeschwindigkeit gleich bleibt, wie viele Minuten dauert es insgesamt, um den Akku von 10% auf volle 100% zu laden? {
+    =54 Minuten #Richtig! Differenz ist 25% in 15 Min. 1% dauert 15/25 \= 0,6 Min. Restbedarf sind 90%. 90 * 0,6 \= 54 Min.
+    ~60 Minuten #Hast du geschätzt? Rechne genau aus, wie lange 1% zum Laden braucht.
+    ~45 Minuten #Das wäre die Zeit für 75% Steigerung, du brauchst aber 90% (von 10 auf 100).
+}
+
+::L04_Life_04_Urlaubskasse::
+Du sparst für ein neues Fahrrad, das 349 € kostet. Du hast bereits 125,50 € gespart. Jeden Monat bekommst du 25 € Taschengeld und darfst davon 4/5 sparen. Wie viele volle Monate musst du noch sparen, bis du dir das Rad kaufen kannst? {
+    =12 Monate #Richtig! Sparrate: 4/5 von 25€ \= 20€/Monat. Restbetrag: 349€ - 125,50€ \= 223,50€. 223,50 / 20 \= 11,175 Monate. Also 12 volle Monate.
+    ~11 Monate #Nach 11 Monaten fehlen dir noch 3,50 €. Du brauchst den 12. Monat.
+    ~9 Monate #Hast du mit den vollen 25 € Sparrate gerechnet? Du darfst nur 4/5 davon sparen.
+}

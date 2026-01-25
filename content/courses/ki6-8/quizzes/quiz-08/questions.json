@@ -1,0 +1,165 @@
+{
+  "questions": [
+    {
+      "type": "multichoice",
+      "name": "Projektstart",
+      "text": "Was ist ein guter erster Schritt im Projekt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Idee waehlen und Zielgruppe festlegen",
+          "fraction": 1
+        },
+        {
+          "text": "Alles ungeprueft kopieren",
+          "fraction": 0
+        },
+        {
+          "text": "Echte Daten eingeben",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Prompts",
+      "text": "Was sollte man mit KI-Ergebnissen machen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Ergebnisse pruefen und verbessern",
+          "fraction": 1
+        },
+        {
+          "text": "Nie pruefen",
+          "fraction": 0
+        },
+        {
+          "text": "Nur kopieren",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Datenschutz",
+      "text": "Was gilt beim Projekt mit KI?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Keine persoenlichen Daten verwenden",
+          "fraction": 1
+        },
+        {
+          "text": "Alle echten Daten nutzen",
+          "fraction": 0
+        },
+        {
+          "text": "Passwoerter teilen",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Fairness",
+      "text": "Welche Regel ist Teil eines verantwortungsvollen Projekts?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Faire und respektvolle Sprache nutzen",
+          "fraction": 1
+        },
+        {
+          "text": "Stereotype wiederholen",
+          "fraction": 0
+        },
+        {
+          "text": "Keine Quellen beachten",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Reflexion",
+      "text": "Was gehoert zur Reflexion?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Was hat geholfen, was wuerde ich verbessern?",
+          "fraction": 1
+        },
+        {
+          "text": "Nur die Note notieren",
+          "fraction": 0
+        },
+        {
+          "text": "Nichts sagen",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Produkt",
+      "text": "Welches Produkt passt zum Projekt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "FAQ oder Poster zur KI-Nutzung",
+          "fraction": 1
+        },
+        {
+          "text": "Liste mit Passwoertern",
+          "fraction": 0
+        },
+        {
+          "text": "Nur ein Screenshot",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "Dokumentation",
+      "text": "Zum Projekt gehoert auch eine kurze Dokumentation des Prozesses.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "Ungeprueft",
+      "text": "Man sollte KI-Ergebnisse immer ungeprueft uebernehmen.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "Schritt",
+      "text": "Nenne einen Projektschritt.",
+      "answers": [
+        {
+          "text": "Idee waehlen"
+        },
+        {
+          "text": "Prompts planen"
+        },
+        {
+          "text": "Ergebnisse pruefen"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "Produktart",
+      "text": "Nenne ein moegliches Projektprodukt.",
+      "answers": [
+        {
+          "text": "Poster"
+        },
+        {
+          "text": "FAQ"
+        }
+      ]
+    }
+  ]
+}

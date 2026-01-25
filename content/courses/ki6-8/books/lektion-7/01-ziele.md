@@ -1,0 +1,3 @@
+- Ich nenne mindestens vier Kriterien zum Vergleich von KI-Tools.
+- Ich vergleiche zwei Antworten und begruende mein Urteil.
+- Ich treffe eine begruendete Tool-Auswahl.

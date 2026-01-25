@@ -1,0 +1,1054 @@
+{
+  "questions": [
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 854 * 34.",
+      "answers": [
+        {
+          "text": "29036"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 240 : 2.",
+      "answers": [
+        {
+          "text": "120"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 3006 : 10.",
+      "answers": [
+        {
+          "text": "300,6"
+        },
+        {
+          "text": "300.6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 342 * 33.",
+      "answers": [
+        {
+          "text": "11286"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 474 : 3.",
+      "answers": [
+        {
+          "text": "158"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 1260 : 10.",
+      "answers": [
+        {
+          "text": "126"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 295 * 47.",
+      "answers": [
+        {
+          "text": "13865"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 895 : 5.",
+      "answers": [
+        {
+          "text": "179"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 5931 : 10.",
+      "answers": [
+        {
+          "text": "593,1"
+        },
+        {
+          "text": "593.1"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 774 * 45.",
+      "answers": [
+        {
+          "text": "34830"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 848 : 8.",
+      "answers": [
+        {
+          "text": "106"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 4679 : 1000.",
+      "answers": [
+        {
+          "text": "4,68"
+        },
+        {
+          "text": "4.68"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 484 * 20.",
+      "answers": [
+        {
+          "text": "9680"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 632 : 4.",
+      "answers": [
+        {
+          "text": "158"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 3787 : 100.",
+      "answers": [
+        {
+          "text": "37,87"
+        },
+        {
+          "text": "37.87"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 359 * 47.",
+      "answers": [
+        {
+          "text": "16873"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 532 : 7.",
+      "answers": [
+        {
+          "text": "76"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 1759 : 100.",
+      "answers": [
+        {
+          "text": "17,59"
+        },
+        {
+          "text": "17.59"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 299 * 65.",
+      "answers": [
+        {
+          "text": "19435"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 819 : 7.",
+      "answers": [
+        {
+          "text": "117"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 7611 : 10.",
+      "answers": [
+        {
+          "text": "761,1"
+        },
+        {
+          "text": "761.1"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 670 * 88.",
+      "answers": [
+        {
+          "text": "58960"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 438 : 3.",
+      "answers": [
+        {
+          "text": "146"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 1645 : 1000.",
+      "answers": [
+        {
+          "text": "1,65"
+        },
+        {
+          "text": "1.65"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 500 * 66.",
+      "answers": [
+        {
+          "text": "33000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 335 : 5.",
+      "answers": [
+        {
+          "text": "67"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 1375 : 1000.",
+      "answers": [
+        {
+          "text": "1,38"
+        },
+        {
+          "text": "1.38"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 433 * 57.",
+      "answers": [
+        {
+          "text": "24681"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 327 : 3.",
+      "answers": [
+        {
+          "text": "109"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 8098 : 10.",
+      "answers": [
+        {
+          "text": "809,8"
+        },
+        {
+          "text": "809.8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 589 * 55.",
+      "answers": [
+        {
+          "text": "32395"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 1287 : 9.",
+      "answers": [
+        {
+          "text": "143"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 2332 : 100.",
+      "answers": [
+        {
+          "text": "23,32"
+        },
+        {
+          "text": "23.32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 563 * 46.",
+      "answers": [
+        {
+          "text": "25898"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 408 : 6.",
+      "answers": [
+        {
+          "text": "68"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 5990 : 1000.",
+      "answers": [
+        {
+          "text": "5,99"
+        },
+        {
+          "text": "5.99"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 375 * 88.",
+      "answers": [
+        {
+          "text": "33000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 455 : 5.",
+      "answers": [
+        {
+          "text": "91"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 4786 : 100.",
+      "answers": [
+        {
+          "text": "47,86"
+        },
+        {
+          "text": "47.86"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 476 * 48.",
+      "answers": [
+        {
+          "text": "22848"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 448 : 7.",
+      "answers": [
+        {
+          "text": "64"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 2876 : 10.",
+      "answers": [
+        {
+          "text": "287,6"
+        },
+        {
+          "text": "287.6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 523 * 71.",
+      "answers": [
+        {
+          "text": "37133"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 396 : 6.",
+      "answers": [
+        {
+          "text": "66"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 2728 : 1000.",
+      "answers": [
+        {
+          "text": "2,73"
+        },
+        {
+          "text": "2.73"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 522 * 47.",
+      "answers": [
+        {
+          "text": "24534"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 1359 : 9.",
+      "answers": [
+        {
+          "text": "151"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 8247 : 1000.",
+      "answers": [
+        {
+          "text": "8,25"
+        },
+        {
+          "text": "8.25"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 669 * 38.",
+      "answers": [
+        {
+          "text": "25422"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 510 : 6.",
+      "answers": [
+        {
+          "text": "85"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 3020 : 1000.",
+      "answers": [
+        {
+          "text": "3,02"
+        },
+        {
+          "text": "3.02"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 774 * 88.",
+      "answers": [
+        {
+          "text": "68112"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 1194 : 6.",
+      "answers": [
+        {
+          "text": "199"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 4509 : 1000.",
+      "answers": [
+        {
+          "text": "4,51"
+        },
+        {
+          "text": "4.51"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 608 * 66.",
+      "answers": [
+        {
+          "text": "40128"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 425 : 5.",
+      "answers": [
+        {
+          "text": "85"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 5174 : 100.",
+      "answers": [
+        {
+          "text": "51,74"
+        },
+        {
+          "text": "51.74"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 293 * 26.",
+      "answers": [
+        {
+          "text": "7618"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 267 : 3.",
+      "answers": [
+        {
+          "text": "89"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 6140 : 10.",
+      "answers": [
+        {
+          "text": "614"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 896 * 74.",
+      "answers": [
+        {
+          "text": "66304"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 444 : 3.",
+      "answers": [
+        {
+          "text": "148"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 4126 : 1000.",
+      "answers": [
+        {
+          "text": "4,13"
+        },
+        {
+          "text": "4.13"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 679 * 87.",
+      "answers": [
+        {
+          "text": "59073"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 1146 : 6.",
+      "answers": [
+        {
+          "text": "191"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 8051 : 10.",
+      "answers": [
+        {
+          "text": "805,1"
+        },
+        {
+          "text": "805.1"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 896 * 34.",
+      "answers": [
+        {
+          "text": "30464"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 822 : 6.",
+      "answers": [
+        {
+          "text": "137"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 1913 : 100.",
+      "answers": [
+        {
+          "text": "19,13"
+        },
+        {
+          "text": "19.13"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 645 * 40.",
+      "answers": [
+        {
+          "text": "25800"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 450 : 9.",
+      "answers": [
+        {
+          "text": "50"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 8813 : 1000.",
+      "answers": [
+        {
+          "text": "8,81"
+        },
+        {
+          "text": "8.81"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 469 * 84.",
+      "answers": [
+        {
+          "text": "39396"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 716 : 4.",
+      "answers": [
+        {
+          "text": "179"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 8476 : 10.",
+      "answers": [
+        {
+          "text": "847,6"
+        },
+        {
+          "text": "847.6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 840 * 58.",
+      "answers": [
+        {
+          "text": "48720"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 445 : 5.",
+      "answers": [
+        {
+          "text": "89"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 4063 : 10.",
+      "answers": [
+        {
+          "text": "406,3"
+        },
+        {
+          "text": "406.3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 752 * 87.",
+      "answers": [
+        {
+          "text": "65424"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 264 : 2.",
+      "answers": [
+        {
+          "text": "132"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 5002 : 10.",
+      "answers": [
+        {
+          "text": "500,2"
+        },
+        {
+          "text": "500.2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 314 * 66.",
+      "answers": [
+        {
+          "text": "20724"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 666 : 6.",
+      "answers": [
+        {
+          "text": "111"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 1474 : 10.",
+      "answers": [
+        {
+          "text": "147,4"
+        },
+        {
+          "text": "147.4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 780 * 30.",
+      "answers": [
+        {
+          "text": "23400"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 522 : 3.",
+      "answers": [
+        {
+          "text": "174"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 7684 : 10.",
+      "answers": [
+        {
+          "text": "768,4"
+        },
+        {
+          "text": "768.4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 745 * 36.",
+      "answers": [
+        {
+          "text": "26820"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 684 : 4.",
+      "answers": [
+        {
+          "text": "171"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 8756 : 1000.",
+      "answers": [
+        {
+          "text": "8,76"
+        },
+        {
+          "text": "8.76"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 369 * 53.",
+      "answers": [
+        {
+          "text": "19557"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 832 : 8.",
+      "answers": [
+        {
+          "text": "104"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 8609 : 1000.",
+      "answers": [
+        {
+          "text": "8,61"
+        },
+        {
+          "text": "8.61"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-1",
+      "text": "Berechne 405 * 59.",
+      "answers": [
+        {
+          "text": "23895"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-2",
+      "text": "Berechne 1160 : 8.",
+      "answers": [
+        {
+          "text": "145"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A3-3",
+      "text": "Berechne 4588 : 1000.",
+      "answers": [
+        {
+          "text": "4,59"
+        },
+        {
+          "text": "4.59"
+        }
+      ]
+    }
+  ]
+}

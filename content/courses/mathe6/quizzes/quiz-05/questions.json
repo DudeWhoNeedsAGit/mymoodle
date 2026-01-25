@@ -1,0 +1,1594 @@
+{
+  "questions": [
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 20 oder -13?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-20",
+          "fraction": 0
+        },
+        {
+          "text": "19",
+          "fraction": 0
+        },
+        {
+          "text": "22",
+          "fraction": 0
+        },
+        {
+          "text": "20",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat -5?",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist -6 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -12 oder -14?",
+      "single": true,
+      "answers": [
+        {
+          "text": "12",
+          "fraction": 0
+        },
+        {
+          "text": "-13",
+          "fraction": 0
+        },
+        {
+          "text": "-10",
+          "fraction": 0
+        },
+        {
+          "text": "-12",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat -18?",
+      "answers": [
+        {
+          "text": "18"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist -19 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "19"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -15 oder -7?",
+      "single": true,
+      "answers": [
+        {
+          "text": "7",
+          "fraction": 0
+        },
+        {
+          "text": "-7",
+          "fraction": 1
+        },
+        {
+          "text": "-5",
+          "fraction": 0
+        },
+        {
+          "text": "-8",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat 15?",
+      "answers": [
+        {
+          "text": "-15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist -8 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 14 oder 6?",
+      "single": true,
+      "answers": [
+        {
+          "text": "14",
+          "fraction": 1
+        },
+        {
+          "text": "16",
+          "fraction": 0
+        },
+        {
+          "text": "-14",
+          "fraction": 0
+        },
+        {
+          "text": "13",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat -20?",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist -10 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "10"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 7 oder 1?",
+      "single": true,
+      "answers": [
+        {
+          "text": "6",
+          "fraction": 0
+        },
+        {
+          "text": "-7",
+          "fraction": 0
+        },
+        {
+          "text": "7",
+          "fraction": 1
+        },
+        {
+          "text": "9",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat 1?",
+      "answers": [
+        {
+          "text": "-1"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist -14 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "14"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -15 oder 4?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-4",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat 18?",
+      "answers": [
+        {
+          "text": "-18"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist -4 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -18 oder 9?",
+      "single": true,
+      "answers": [
+        {
+          "text": "11",
+          "fraction": 0
+        },
+        {
+          "text": "-9",
+          "fraction": 0
+        },
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "9",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist -2 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 20 oder 19?",
+      "single": true,
+      "answers": [
+        {
+          "text": "19",
+          "fraction": 0
+        },
+        {
+          "text": "20",
+          "fraction": 1
+        },
+        {
+          "text": "-20",
+          "fraction": 0
+        },
+        {
+          "text": "22",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat -16?",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist -18 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "18"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -6 oder -2?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-3",
+          "fraction": 0
+        },
+        {
+          "text": "0",
+          "fraction": 0
+        },
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "-2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat 4?",
+      "answers": [
+        {
+          "text": "-4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist -3 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "3"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 9 oder 20?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-20",
+          "fraction": 0
+        },
+        {
+          "text": "19",
+          "fraction": 0
+        },
+        {
+          "text": "20",
+          "fraction": 1
+        },
+        {
+          "text": "22",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat 2?",
+      "answers": [
+        {
+          "text": "-2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist -7 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -3 oder -16?",
+      "single": true,
+      "answers": [
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "-3",
+          "fraction": 1
+        },
+        {
+          "text": "-1",
+          "fraction": 0
+        },
+        {
+          "text": "-4",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat -10?",
+      "answers": [
+        {
+          "text": "10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist 9 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "9"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 4 oder -3?",
+      "single": true,
+      "answers": [
+        {
+          "text": "4",
+          "fraction": 1
+        },
+        {
+          "text": "-4",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat -17?",
+      "answers": [
+        {
+          "text": "17"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -18 oder 0?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "0",
+          "fraction": 1
+        },
+        {
+          "text": "-1",
+          "fraction": 0
+        },
+        {
+          "text": "0",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat -7?",
+      "answers": [
+        {
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist 16 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 0 oder -7?",
+      "single": true,
+      "answers": [
+        {
+          "text": "0",
+          "fraction": 1
+        },
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "-1",
+          "fraction": 0
+        },
+        {
+          "text": "0",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat -11?",
+      "answers": [
+        {
+          "text": "11"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -12 oder -5?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-5",
+          "fraction": 1
+        },
+        {
+          "text": "-6",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "-3",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat 17?",
+      "answers": [
+        {
+          "text": "-17"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist 5 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 3 oder -6?",
+      "single": true,
+      "answers": [
+        {
+          "text": "3",
+          "fraction": 1
+        },
+        {
+          "text": "-3",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "2",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat -15?",
+      "answers": [
+        {
+          "text": "15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist -17 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "17"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -13 oder -11?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-11",
+          "fraction": 1
+        },
+        {
+          "text": "11",
+          "fraction": 0
+        },
+        {
+          "text": "-9",
+          "fraction": 0
+        },
+        {
+          "text": "-12",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist -16 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 18 oder 9?",
+      "single": true,
+      "answers": [
+        {
+          "text": "17",
+          "fraction": 0
+        },
+        {
+          "text": "18",
+          "fraction": 1
+        },
+        {
+          "text": "-18",
+          "fraction": 0
+        },
+        {
+          "text": "20",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat -13?",
+      "answers": [
+        {
+          "text": "13"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist 14 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "14"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -3 oder 1?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "0",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -20 oder -4?",
+      "single": true,
+      "answers": [
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "-4",
+          "fraction": 1
+        },
+        {
+          "text": "-2",
+          "fraction": 0
+        },
+        {
+          "text": "-5",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat 20?",
+      "answers": [
+        {
+          "text": "-20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist -1 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 20 oder 12?",
+      "single": true,
+      "answers": [
+        {
+          "text": "22",
+          "fraction": 0
+        },
+        {
+          "text": "-20",
+          "fraction": 0
+        },
+        {
+          "text": "20",
+          "fraction": 1
+        },
+        {
+          "text": "19",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 13 oder -20?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-13",
+          "fraction": 0
+        },
+        {
+          "text": "13",
+          "fraction": 1
+        },
+        {
+          "text": "12",
+          "fraction": 0
+        },
+        {
+          "text": "15",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist 3 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "3"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -1 oder -5?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "-1",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist 11 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "11"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -16 oder 14?",
+      "single": true,
+      "answers": [
+        {
+          "text": "16",
+          "fraction": 0
+        },
+        {
+          "text": "-14",
+          "fraction": 0
+        },
+        {
+          "text": "14",
+          "fraction": 1
+        },
+        {
+          "text": "13",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -4 oder 13?",
+      "single": true,
+      "answers": [
+        {
+          "text": "12",
+          "fraction": 0
+        },
+        {
+          "text": "15",
+          "fraction": 0
+        },
+        {
+          "text": "13",
+          "fraction": 1
+        },
+        {
+          "text": "-13",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat -1?",
+      "answers": [
+        {
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 3 oder 8?",
+      "single": true,
+      "answers": [
+        {
+          "text": "7",
+          "fraction": 0
+        },
+        {
+          "text": "10",
+          "fraction": 0
+        },
+        {
+          "text": "8",
+          "fraction": 1
+        },
+        {
+          "text": "-8",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat -6?",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 1 oder -19?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-1",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 1
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "0",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 20 oder -17?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-20",
+          "fraction": 0
+        },
+        {
+          "text": "22",
+          "fraction": 0
+        },
+        {
+          "text": "20",
+          "fraction": 1
+        },
+        {
+          "text": "19",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 12 oder -5?",
+      "single": true,
+      "answers": [
+        {
+          "text": "12",
+          "fraction": 1
+        },
+        {
+          "text": "11",
+          "fraction": 0
+        },
+        {
+          "text": "-12",
+          "fraction": 0
+        },
+        {
+          "text": "14",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -12 oder 16?",
+      "single": true,
+      "answers": [
+        {
+          "text": "18",
+          "fraction": 0
+        },
+        {
+          "text": "15",
+          "fraction": 0
+        },
+        {
+          "text": "16",
+          "fraction": 1
+        },
+        {
+          "text": "-16",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat 6?",
+      "answers": [
+        {
+          "text": "-6"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 7 oder 2?",
+      "single": true,
+      "answers": [
+        {
+          "text": "7",
+          "fraction": 1
+        },
+        {
+          "text": "9",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 0
+        },
+        {
+          "text": "-7",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -17 oder 5?",
+      "single": true,
+      "answers": [
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "-5",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 1
+        },
+        {
+          "text": "7",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat -8?",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 14 oder 8?",
+      "single": true,
+      "answers": [
+        {
+          "text": "16",
+          "fraction": 0
+        },
+        {
+          "text": "14",
+          "fraction": 1
+        },
+        {
+          "text": "-14",
+          "fraction": 0
+        },
+        {
+          "text": "13",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat -3?",
+      "answers": [
+        {
+          "text": "3"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -5 oder -16?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-6",
+          "fraction": 0
+        },
+        {
+          "text": "-5",
+          "fraction": 1
+        },
+        {
+          "text": "-3",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -20 oder -15?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-13",
+          "fraction": 0
+        },
+        {
+          "text": "15",
+          "fraction": 0
+        },
+        {
+          "text": "-15",
+          "fraction": 1
+        },
+        {
+          "text": "-16",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat 11?",
+      "answers": [
+        {
+          "text": "-11"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist 10 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "10"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -7 oder 5?",
+      "single": true,
+      "answers": [
+        {
+          "text": "7",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "-5",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist 4 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -4 oder 9?",
+      "single": true,
+      "answers": [
+        {
+          "text": "9",
+          "fraction": 1
+        },
+        {
+          "text": "-9",
+          "fraction": 0
+        },
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "11",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -2 oder -7?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-3",
+          "fraction": 0
+        },
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "0",
+          "fraction": 0
+        },
+        {
+          "text": "-2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat 0?",
+      "answers": [
+        {
+          "text": "0"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -17 oder 17?",
+      "single": true,
+      "answers": [
+        {
+          "text": "16",
+          "fraction": 0
+        },
+        {
+          "text": "17",
+          "fraction": 1
+        },
+        {
+          "text": "19",
+          "fraction": 0
+        },
+        {
+          "text": "-17",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist 12 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "12"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -15 oder -9?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-10",
+          "fraction": 0
+        },
+        {
+          "text": "9",
+          "fraction": 0
+        },
+        {
+          "text": "-7",
+          "fraction": 0
+        },
+        {
+          "text": "-9",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -13 oder 16?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-16",
+          "fraction": 0
+        },
+        {
+          "text": "16",
+          "fraction": 1
+        },
+        {
+          "text": "18",
+          "fraction": 0
+        },
+        {
+          "text": "15",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat 19?",
+      "answers": [
+        {
+          "text": "-19"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist -15 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "15"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: 6 oder 17?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-17",
+          "fraction": 0
+        },
+        {
+          "text": "17",
+          "fraction": 1
+        },
+        {
+          "text": "16",
+          "fraction": 0
+        },
+        {
+          "text": "19",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist -5 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -4 oder 5?",
+      "single": true,
+      "answers": [
+        {
+          "text": "5",
+          "fraction": 1
+        },
+        {
+          "text": "-5",
+          "fraction": 0
+        },
+        {
+          "text": "7",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-2",
+      "text": "Welche Gegenzahl hat 9?",
+      "answers": [
+        {
+          "text": "-9"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A5-3",
+      "text": "Wie weit ist 0 von 0 entfernt?",
+      "answers": [
+        {
+          "text": "0"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -16 oder -20?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-17",
+          "fraction": 0
+        },
+        {
+          "text": "-16",
+          "fraction": 1
+        },
+        {
+          "text": "-14",
+          "fraction": 0
+        },
+        {
+          "text": "16",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A5-1",
+      "text": "Welche Zahl ist groesser: -7 oder 12?",
+      "single": true,
+      "answers": [
+        {
+          "text": "-12",
+          "fraction": 0
+        },
+        {
+          "text": "11",
+          "fraction": 0
+        },
+        {
+          "text": "12",
+          "fraction": 1
+        },
+        {
+          "text": "14",
+          "fraction": 0
+        }
+      ]
+    }
+  ]
+}

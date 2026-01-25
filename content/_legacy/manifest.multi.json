@@ -1,0 +1,219 @@
+{
+  "courses": [
+    {
+      "course": {
+        "fullname": "KI im Alltag: Sicher und schlau lernen (Klasse 6-8)",
+        "shortname": "KI67",
+        "categoryid": 1,
+        "summaryfile": "/content/courses/ki6-8/course.md",
+        "format": "topics",
+        "numsections": 8
+      },
+      "sections": [
+        {
+          "number": 1,
+          "name": "Lektion 1: Was ist KI?",
+          "summaryfile": "/content/courses/ki6-8/sections/01-was-ist-ki.md",
+          "book": "lektion-1"
+        },
+        {
+          "number": 2,
+          "name": "Lektion 2: Wie Text-KI funktioniert",
+          "summaryfile": "/content/courses/ki6-8/sections/02-wie-text-ki-funktioniert.md",
+          "book": "lektion-2"
+        },
+        {
+          "number": 3,
+          "name": "Lektion 3: Gute Fragen (Prompts)",
+          "summaryfile": "/content/courses/ki6-8/sections/03-gute-fragen.md",
+          "book": "lektion-3"
+        },
+        {
+          "number": 4,
+          "name": "Lektion 4: Fakten pruefen",
+          "summaryfile": "/content/courses/ki6-8/sections/04-fakten-pruefen.md",
+          "book": "lektion-4"
+        },
+        {
+          "number": 5,
+          "name": "Lektion 5: Datenschutz & Sicherheit",
+          "summaryfile": "/content/courses/ki6-8/sections/05-datenschutz.md",
+          "book": "lektion-5"
+        },
+        {
+          "number": 6,
+          "name": "Lektion 6: Fairness & Vorurteile",
+          "summaryfile": "/content/courses/ki6-8/sections/06-fairness.md",
+          "book": "lektion-6"
+        },
+        {
+          "number": 7,
+          "name": "Lektion 7: Vergleich von KI-Systemen",
+          "summaryfile": "/content/courses/ki6-8/sections/07-vergleich.md",
+          "book": "lektion-7"
+        },
+        {
+          "number": 8,
+          "name": "Lektion 8: Projekt & Reflexion",
+          "summaryfile": "/content/courses/ki6-8/sections/08-projekt.md",
+          "book": "lektion-8"
+        }
+      ],
+      "books": [
+        {
+          "slug": "lektion-1",
+          "name": "Lektion 1: Was ist KI?",
+          "introfile": "/content/courses/ki6-8/books/lektion-1/intro.md",
+          "chapters": [
+            {
+              "title": "Ziele",
+              "file": "/content/courses/ki6-8/books/lektion-1/01-ziele.md",
+              "subchapter": 0
+            },
+            {
+              "title": "Kurzinfo",
+              "file": "/content/courses/ki6-8/books/lektion-1/02-kurzinfo.md",
+              "subchapter": 0
+            },
+            {
+              "title": "Beispiele",
+              "file": "/content/courses/ki6-8/books/lektion-1/03-beispiele.md",
+              "subchapter": 0
+            },
+            {
+              "title": "Ablauf (60 Min)",
+              "file": "/content/courses/ki6-8/books/lektion-1/04-ablauf.md",
+              "subchapter": 0
+            },
+            {
+              "title": "Arbeitsblatt",
+              "file": "/content/courses/ki6-8/books/lektion-1/05-arbeitsblatt.md",
+              "subchapter": 0
+            },
+            {
+              "title": "Mini-Quiz",
+              "file": "/content/courses/ki6-8/books/lektion-1/06-mini-quiz.md",
+              "subchapter": 0
+            }
+          ]
+        },
+        {
+          "slug": "lektion-2",
+          "name": "Lektion 2: Wie Text-KI funktioniert",
+          "introfile": "/content/courses/ki6-8/books/lektion-2/intro.md",
+          "chapters": [
+            {
+              "title": "Ziele",
+              "file": "/content/courses/ki6-8/books/lektion-2/01-ziele.md",
+              "subchapter": 0
+            }
+          ]
+        },
+        {
+          "slug": "lektion-3",
+          "name": "Lektion 3: Gute Fragen (Prompts)",
+          "introfile": "/content/courses/ki6-8/books/lektion-3/intro.md",
+          "chapters": [
+            {
+              "title": "Ziele",
+              "file": "/content/courses/ki6-8/books/lektion-3/01-ziele.md",
+              "subchapter": 0
+            }
+          ]
+        },
+        {
+          "slug": "lektion-4",
+          "name": "Lektion 4: Fakten pruefen",
+          "introfile": "/content/courses/ki6-8/books/lektion-4/intro.md",
+          "chapters": [
+            {
+              "title": "Ziele",
+              "file": "/content/courses/ki6-8/books/lektion-4/01-ziele.md",
+              "subchapter": 0
+            }
+          ]
+        },
+        {
+          "slug": "lektion-5",
+          "name": "Lektion 5: Datenschutz & Sicherheit",
+          "introfile": "/content/courses/ki6-8/books/lektion-5/intro.md",
+          "chapters": [
+            {
+              "title": "Ziele",
+              "file": "/content/courses/ki6-8/books/lektion-5/01-ziele.md",
+              "subchapter": 0
+            }
+          ]
+        },
+        {
+          "slug": "lektion-6",
+          "name": "Lektion 6: Fairness & Vorurteile",
+          "introfile": "/content/courses/ki6-8/books/lektion-6/intro.md",
+          "chapters": [
+            {
+              "title": "Ziele",
+              "file": "/content/courses/ki6-8/books/lektion-6/01-ziele.md",
+              "subchapter": 0
+            }
+          ]
+        },
+        {
+          "slug": "lektion-7",
+          "name": "Lektion 7: Vergleich von KI-Systemen",
+          "introfile": "/content/courses/ki6-8/books/lektion-7/intro.md",
+          "chapters": [
+            {
+              "title": "Ziele",
+              "file": "/content/courses/ki6-8/books/lektion-7/01-ziele.md",
+              "subchapter": 0
+            }
+          ]
+        },
+        {
+          "slug": "lektion-8",
+          "name": "Lektion 8: Projekt & Reflexion",
+          "introfile": "/content/courses/ki6-8/books/lektion-8/intro.md",
+          "chapters": [
+            {
+              "title": "Ziele",
+              "file": "/content/courses/ki6-8/books/lektion-8/01-ziele.md",
+              "subchapter": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "course": {
+        "fullname": "Informatik Grundlagen (Klasse 6-8)",
+        "shortname": "INF6-8",
+        "categoryid": 1,
+        "summaryfile": "/content/courses/inf6-8/course.md",
+        "format": "topics",
+        "numsections": 1
+      },
+      "sections": [
+        {
+          "number": 1,
+          "name": "Lektion 1: Was ist Informatik?",
+          "summaryfile": "/content/courses/inf6-8/sections/01-was-ist-informatik.md",
+          "book": "lektion-1"
+        }
+      ],
+      "books": [
+        {
+          "slug": "lektion-1",
+          "name": "Lektion 1: Was ist Informatik?",
+          "introfile": "/content/courses/inf6-8/books/lektion-1/intro.md",
+          "chapters": [
+            {
+              "title": "Ziele",
+              "file": "/content/courses/inf6-8/books/lektion-1/01-ziele.md",
+              "subchapter": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

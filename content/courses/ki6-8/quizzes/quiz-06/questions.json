@@ -1,0 +1,156 @@
+{
+  "questions": [
+    {
+      "type": "multichoice",
+      "name": "Bias",
+      "text": "Was bedeutet Bias?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Einseitige Verzerrung durch Daten",
+          "fraction": 1
+        },
+        {
+          "text": "Ein neutrales Ergebnis",
+          "fraction": 0
+        },
+        {
+          "text": "Eine feste Regel",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Ursache",
+      "text": "Wie entsteht Bias in KI-Systemen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Trainingsdaten sind einseitig",
+          "fraction": 1
+        },
+        {
+          "text": "Weil alle Daten gleich sind",
+          "fraction": 0
+        },
+        {
+          "text": "Weil KI keine Daten nutzt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Fair",
+      "text": "Was bedeutet Fairness bei KI?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Ergebnisse kritisch pruefen und verbessern",
+          "fraction": 1
+        },
+        {
+          "text": "Alle Antworten sind perfekt",
+          "fraction": 0
+        },
+        {
+          "text": "KI darf nie genutzt werden",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Stereotyp",
+      "text": "Welche Aussage ist fairer formuliert?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Programmieren kann jeder lernen",
+          "fraction": 1
+        },
+        {
+          "text": "Nur Maenner programmieren gut",
+          "fraction": 0
+        },
+        {
+          "text": "Nur Erwachsene koennen programmieren",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Pruefen",
+      "text": "Wie kann man Bias reduzieren?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Antworten kritisch pruefen und anpassen",
+          "fraction": 1
+        },
+        {
+          "text": "Alle Antworten ungeprueft uebernehmen",
+          "fraction": 0
+        },
+        {
+          "text": "Regeln entfernen",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Daten",
+      "text": "Warum sind Trainingsdaten wichtig fuer Fairness?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Sie beeinflussen die Ergebnisse",
+          "fraction": 1
+        },
+        {
+          "text": "Sie sind nur Dekoration",
+          "fraction": 0
+        },
+        {
+          "text": "Sie haben keinen Einfluss",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "Bias neutral",
+      "text": "Bias bedeutet, dass Ergebnisse verzerrt sein koennen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "Immer fair",
+      "text": "KI-Antworten sind immer fair und neutral.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "Beispiel fair",
+      "text": "Nenne eine faire Umformulierung.",
+      "answers": [
+        {
+          "text": "Programmieren kann jeder lernen"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "Bias Beispiel",
+      "text": "Nenne ein Beispiel fuer Bias.",
+      "answers": [
+        {
+          "text": "Stereotype Aussage"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+- Autokorrektur: sagt das naechste Wort voraus.
+- Empfehlungen: zeigt Videos, die aehnlich sind.
+- Navigation: berechnet die schnellste Route.

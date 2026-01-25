@@ -1,0 +1,9 @@
+$comment: Ersetze diese Beispiel-Frage durch LLM-Generierung.
+
+::LLM-Beispiel-22::
+Was ergibt 1 + 22? {
+    =23
+    ~22
+    ~23
+    ~44
+}

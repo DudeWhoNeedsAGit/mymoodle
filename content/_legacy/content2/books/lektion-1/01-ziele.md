@@ -1,0 +1,3 @@
+- Informatik erklaeren
+- Beispiele erkennen
+- Zwischen Mensch und Computer unterscheiden

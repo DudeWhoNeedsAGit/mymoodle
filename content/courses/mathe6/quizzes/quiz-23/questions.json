@@ -1,0 +1,1362 @@
+{
+  "questions": [
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=8 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "50,24"
+        },
+        {
+          "text": "50.24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=2 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "12,56"
+        },
+        {
+          "text": "12.56"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B9-3",
+      "text": "Wie haengen Durchmesser d und Radius r zusammen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "d = r^2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r/2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r",
+          "fraction": 0
+        },
+        {
+          "text": "d = 2r",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=2 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "12,56"
+        },
+        {
+          "text": "12.56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "113,04"
+        },
+        {
+          "text": "113.04"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=3 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "18,84"
+        },
+        {
+          "text": "18.84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=4 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "25,12"
+        },
+        {
+          "text": "25.12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=5 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "78,5"
+        },
+        {
+          "text": "78.5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=10 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "62,8"
+        },
+        {
+          "text": "62.8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=9 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "56,52"
+        },
+        {
+          "text": "56.52"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "37,68"
+        },
+        {
+          "text": "37.68"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=3 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "28,26"
+        },
+        {
+          "text": "28.26"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=7 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "43,96"
+        },
+        {
+          "text": "43.96"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=4 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "50,24"
+        },
+        {
+          "text": "50.24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=5 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "31,4"
+        },
+        {
+          "text": "31.4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=2 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "12,56"
+        },
+        {
+          "text": "12.56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "113,04"
+        },
+        {
+          "text": "113.04"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "113,04"
+        },
+        {
+          "text": "113.04"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=4 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "25,12"
+        },
+        {
+          "text": "25.12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=3 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "18,84"
+        },
+        {
+          "text": "18.84"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B9-3",
+      "text": "Wie haengen Durchmesser d und Radius r zusammen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "d = r^2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r/2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r",
+          "fraction": 0
+        },
+        {
+          "text": "d = 2r",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=10 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "62,8"
+        },
+        {
+          "text": "62.8"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B9-3",
+      "text": "Wie haengen Durchmesser d und Radius r zusammen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "d = r^2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r/2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r",
+          "fraction": 0
+        },
+        {
+          "text": "d = 2r",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=10 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "62,8"
+        },
+        {
+          "text": "62.8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=3 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "18,84"
+        },
+        {
+          "text": "18.84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "37,68"
+        },
+        {
+          "text": "37.68"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=3 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "18,84"
+        },
+        {
+          "text": "18.84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "37,68"
+        },
+        {
+          "text": "37.68"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=7 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "43,96"
+        },
+        {
+          "text": "43.96"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B9-3",
+      "text": "Wie haengen Durchmesser d und Radius r zusammen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "d = r^2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r/2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r",
+          "fraction": 0
+        },
+        {
+          "text": "d = 2r",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B9-3",
+      "text": "Wie haengen Durchmesser d und Radius r zusammen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "d = r^2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r/2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r",
+          "fraction": 0
+        },
+        {
+          "text": "d = 2r",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=2 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "12,56"
+        },
+        {
+          "text": "12.56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=2 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "12,56"
+        },
+        {
+          "text": "12.56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=9 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "56,52"
+        },
+        {
+          "text": "56.52"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=10 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "62,8"
+        },
+        {
+          "text": "62.8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=3 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "18,84"
+        },
+        {
+          "text": "18.84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "37,68"
+        },
+        {
+          "text": "37.68"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B9-3",
+      "text": "Wie haengen Durchmesser d und Radius r zusammen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "d = r^2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r/2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r",
+          "fraction": 0
+        },
+        {
+          "text": "d = 2r",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=7 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "43,96"
+        },
+        {
+          "text": "43.96"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "113,04"
+        },
+        {
+          "text": "113.04"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "113,04"
+        },
+        {
+          "text": "113.04"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=3 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "18,84"
+        },
+        {
+          "text": "18.84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=10 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "62,8"
+        },
+        {
+          "text": "62.8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=4 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "50,24"
+        },
+        {
+          "text": "50.24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=3 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "28,26"
+        },
+        {
+          "text": "28.26"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=10 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "62,8"
+        },
+        {
+          "text": "62.8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=4 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "50,24"
+        },
+        {
+          "text": "50.24"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B9-3",
+      "text": "Wie haengen Durchmesser d und Radius r zusammen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "d = r^2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r/2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r",
+          "fraction": 0
+        },
+        {
+          "text": "d = 2r",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "113,04"
+        },
+        {
+          "text": "113.04"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=4 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "25,12"
+        },
+        {
+          "text": "25.12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "113,04"
+        },
+        {
+          "text": "113.04"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=5 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "78,5"
+        },
+        {
+          "text": "78.5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=9 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "56,52"
+        },
+        {
+          "text": "56.52"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=4 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "25,12"
+        },
+        {
+          "text": "25.12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=5 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "78,5"
+        },
+        {
+          "text": "78.5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=4 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "25,12"
+        },
+        {
+          "text": "25.12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=3 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "28,26"
+        },
+        {
+          "text": "28.26"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=10 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "62,8"
+        },
+        {
+          "text": "62.8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=10 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "62,8"
+        },
+        {
+          "text": "62.8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=5 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "78,5"
+        },
+        {
+          "text": "78.5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "113,04"
+        },
+        {
+          "text": "113.04"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=10 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "62,8"
+        },
+        {
+          "text": "62.8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=3 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "28,26"
+        },
+        {
+          "text": "28.26"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=10 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "62,8"
+        },
+        {
+          "text": "62.8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "37,68"
+        },
+        {
+          "text": "37.68"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "37,68"
+        },
+        {
+          "text": "37.68"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "113,04"
+        },
+        {
+          "text": "113.04"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=10 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "62,8"
+        },
+        {
+          "text": "62.8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=3 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "18,84"
+        },
+        {
+          "text": "18.84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "37,68"
+        },
+        {
+          "text": "37.68"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B9-3",
+      "text": "Wie haengen Durchmesser d und Radius r zusammen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "d = r^2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r/2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r",
+          "fraction": 0
+        },
+        {
+          "text": "d = 2r",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=4 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "50,24"
+        },
+        {
+          "text": "50.24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=4 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "25,12"
+        },
+        {
+          "text": "25.12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=5 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "78,5"
+        },
+        {
+          "text": "78.5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=3 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "18,84"
+        },
+        {
+          "text": "18.84"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B9-3",
+      "text": "Wie haengen Durchmesser d und Radius r zusammen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "d = r^2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r/2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r",
+          "fraction": 0
+        },
+        {
+          "text": "d = 2r",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "37,68"
+        },
+        {
+          "text": "37.68"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=7 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "43,96"
+        },
+        {
+          "text": "43.96"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B9-3",
+      "text": "Wie haengen Durchmesser d und Radius r zusammen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "d = r^2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r/2",
+          "fraction": 0
+        },
+        {
+          "text": "d = r",
+          "fraction": 0
+        },
+        {
+          "text": "d = 2r",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "37,68"
+        },
+        {
+          "text": "37.68"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=3 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "28,26"
+        },
+        {
+          "text": "28.26"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=5 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "78,5"
+        },
+        {
+          "text": "78.5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "37,68"
+        },
+        {
+          "text": "37.68"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=7 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "43,96"
+        },
+        {
+          "text": "43.96"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=7 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "43,96"
+        },
+        {
+          "text": "43.96"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=3 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "18,84"
+        },
+        {
+          "text": "18.84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=3 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "18,84"
+        },
+        {
+          "text": "18.84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=10 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "62,8"
+        },
+        {
+          "text": "62.8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "37,68"
+        },
+        {
+          "text": "37.68"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=9 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "56,52"
+        },
+        {
+          "text": "56.52"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "113,04"
+        },
+        {
+          "text": "113.04"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=3 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "18,84"
+        },
+        {
+          "text": "18.84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-2",
+      "text": "Berechne die Flaeche eines Kreises mit r=6 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "113,04"
+        },
+        {
+          "text": "113.04"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=10 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "62,8"
+        },
+        {
+          "text": "62.8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=2 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "12,56"
+        },
+        {
+          "text": "12.56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B9-1",
+      "text": "Berechne den Umfang eines Kreises mit r=9 cm (pi=3,14).",
+      "answers": [
+        {
+          "text": "56,52"
+        },
+        {
+          "text": "56.52"
+        }
+      ]
+    }
+  ]
+}

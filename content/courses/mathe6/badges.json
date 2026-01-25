@@ -1,0 +1,377 @@
+{
+  "badges": [
+    {
+      "name": "Mathe 6 - Lektion 01 bestanden",
+      "shortname": "M6_L01_PASS",
+      "description": "Du hast die Lektion 01 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l01.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-01",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 02 bestanden",
+      "shortname": "M6_L02_PASS",
+      "description": "Du hast die Lektion 02 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l02.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-02",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 03 bestanden",
+      "shortname": "M6_L03_PASS",
+      "description": "Du hast die Lektion 03 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l03.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-03",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 04 bestanden",
+      "shortname": "M6_L04_PASS",
+      "description": "Du hast die Lektion 04 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l04.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-04",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 05 bestanden",
+      "shortname": "M6_L05_PASS",
+      "description": "Du hast die Lektion 05 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l05.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-05",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 06 bestanden",
+      "shortname": "M6_L06_PASS",
+      "description": "Du hast die Lektion 06 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l06.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-06",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 07 bestanden",
+      "shortname": "M6_L07_PASS",
+      "description": "Du hast die Lektion 07 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l07.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-07",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 08 bestanden",
+      "shortname": "M6_L08_PASS",
+      "description": "Du hast die Lektion 08 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l08.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-08",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 09 bestanden",
+      "shortname": "M6_L09_PASS",
+      "description": "Du hast die Lektion 09 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l09.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-09",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 10 bestanden",
+      "shortname": "M6_L10_PASS",
+      "description": "Du hast die Lektion 10 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l10.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-10",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 11 bestanden",
+      "shortname": "M6_L11_PASS",
+      "description": "Du hast die Lektion 11 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l11.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-11",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 12 bestanden",
+      "shortname": "M6_L12_PASS",
+      "description": "Du hast die Lektion 12 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l12.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-12",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 13 bestanden",
+      "shortname": "M6_L13_PASS",
+      "description": "Du hast die Lektion 13 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l13.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-13",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 14 bestanden",
+      "shortname": "M6_L14_PASS",
+      "description": "Du hast die Lektion 14 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l14.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-14",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 15 bestanden",
+      "shortname": "M6_L15_PASS",
+      "description": "Du hast die Lektion 15 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l15.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-15",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 16 bestanden",
+      "shortname": "M6_L16_PASS",
+      "description": "Du hast die Lektion 16 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l16.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-16",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 17 bestanden",
+      "shortname": "M6_L17_PASS",
+      "description": "Du hast die Lektion 17 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l17.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-17",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 18 bestanden",
+      "shortname": "M6_L18_PASS",
+      "description": "Du hast die Lektion 18 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l18.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-18",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 19 bestanden",
+      "shortname": "M6_L19_PASS",
+      "description": "Du hast die Lektion 19 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l19.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-19",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 20 bestanden",
+      "shortname": "M6_L20_PASS",
+      "description": "Du hast die Lektion 20 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l20.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-20",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 21 bestanden",
+      "shortname": "M6_L21_PASS",
+      "description": "Du hast die Lektion 21 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l21.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-21",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 22 bestanden",
+      "shortname": "M6_L22_PASS",
+      "description": "Du hast die Lektion 22 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l22.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-22",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 23 bestanden",
+      "shortname": "M6_L23_PASS",
+      "description": "Du hast die Lektion 23 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l23.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-23",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Lektion 24 bestanden",
+      "shortname": "M6_L24_PASS",
+      "description": "Du hast die Lektion 24 bestanden (Quiz bestanden).",
+      "image": "badges/m6_l24.png",
+      "criteria": [
+        {
+          "type": "quizgrade",
+          "activityshortname": "quiz-main-24",
+          "passinggrade": 80
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    },
+    {
+      "name": "Mathe 6 - Math Wizard",
+      "shortname": "M6_MATH_WIZARD",
+      "description": "Alle Inhalte von Mathe 6 abgeschlossen.",
+      "image": "badges/m6_math_wizard.png",
+      "criteria": [
+        {
+          "type": "coursecompletion"
+        }
+      ],
+      "autoissue": true,
+      "active": true
+    }
+  ]
+}

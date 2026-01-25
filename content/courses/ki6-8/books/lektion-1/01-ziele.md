@@ -1,0 +1,3 @@
+- Ich kann in 2 Saetzen erklaeren, was KI ist.
+- Ich nenne mindestens 3 KI-Beispiele aus dem Alltag.
+- Ich unterscheide KI von regelbasierten Programmen an 2 Merkmalen.

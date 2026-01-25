@@ -1,0 +1,156 @@
+{
+  "questions": [
+    {
+      "type": "multichoice",
+      "name": "Video-Tool",
+      "text": "Welches Tool erzeugt Videos?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Pika Labs",
+          "fraction": 1
+        },
+        {
+          "text": "DALL-E",
+          "fraction": 0
+        },
+        {
+          "text": "Copilot",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Prompt-Baustein",
+      "text": "Welche Info gehört zu einem guten Bildprompt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Szene und Stil",
+          "fraction": 1
+        },
+        {
+          "text": "Nur ein Wort",
+          "fraction": 0
+        },
+        {
+          "text": "Ein Passwort",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Deepfake-Fehler",
+      "text": "Was ist ein Warnzeichen für Deepfakes?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Unnatürliche Hände",
+          "fraction": 1
+        },
+        {
+          "text": "Perfekte Schatten",
+          "fraction": 0
+        },
+        {
+          "text": "Gleichmäßige Farben",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Fairness-Check",
+      "text": "Was macht ein Bild fairer?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Keine echten Personen verwenden",
+          "fraction": 1
+        },
+        {
+          "text": "Jede Farbe nutzen",
+          "fraction": 0
+        },
+        {
+          "text": "Duplikate teilen",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Bias vermeiden",
+      "text": "Was hilft, Bias zu erkennen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Mehrere Versionen vergleichen",
+          "fraction": 1
+        },
+        {
+          "text": "Nur eine Version nehmen",
+          "fraction": 0
+        },
+        {
+          "text": "Persönliche Daten hinzufügen",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Tool-Start",
+      "text": "Wie startest du sicher mit einem Tool?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Kostenlose Version nutzen, keine persönlichen Fotos",
+          "fraction": 1
+        },
+        {
+          "text": "Alle Bilder hochladen",
+          "fraction": 0
+        },
+        {
+          "text": "Passwörter teilen",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "Deepfake warnt",
+      "text": "Unklare Augen können ein Hinweis auf Deepfakes sein.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "Gefährliche Inhalte",
+      "text": "Ein KI-Video darf niemals Gewalt zeigen, auch nicht im Scherz.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "Prompt-Beispiel",
+      "text": "Nenne eine Szene für einen Bildprompt.",
+      "answers": [
+        {
+          "text": "Ein Drache über einem Schloss"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "Fairness-Frage",
+      "text": "Wie erklärst du Fairness bei KI-Bildern?",
+      "answers": [
+        {
+          "text": "Keine echten Personen verwenden und Bias prüfen"
+        }
+      ]
+    }
+  ]
+}

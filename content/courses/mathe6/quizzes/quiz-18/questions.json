@@ -1,0 +1,960 @@
+{
+  "questions": [
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=8 cm und b=3 cm.",
+      "answers": [
+        {
+          "text": "22"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=8 cm und b=3 cm.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B4-3",
+      "text": "Umfang und Flaeche haben unterschiedliche Einheiten.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=3 cm und b=8 cm.",
+      "answers": [
+        {
+          "text": "22"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=3 cm und b=8 cm.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=5 cm und b=4 cm.",
+      "answers": [
+        {
+          "text": "18"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=5 cm und b=4 cm.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=4 cm und b=4 cm.",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=4 cm und b=4 cm.",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=8 cm und b=8 cm.",
+      "answers": [
+        {
+          "text": "32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=8 cm und b=8 cm.",
+      "answers": [
+        {
+          "text": "64"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=7 cm und b=3 cm.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=7 cm und b=3 cm.",
+      "answers": [
+        {
+          "text": "21"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=7 cm und b=6 cm.",
+      "answers": [
+        {
+          "text": "26"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=7 cm und b=6 cm.",
+      "answers": [
+        {
+          "text": "42"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=3 cm und b=3 cm.",
+      "answers": [
+        {
+          "text": "12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=3 cm und b=3 cm.",
+      "answers": [
+        {
+          "text": "9"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=3 cm und b=4 cm.",
+      "answers": [
+        {
+          "text": "14"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=3 cm und b=4 cm.",
+      "answers": [
+        {
+          "text": "12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=4 cm und b=7 cm.",
+      "answers": [
+        {
+          "text": "22"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=4 cm und b=7 cm.",
+      "answers": [
+        {
+          "text": "28"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=7 cm und b=4 cm.",
+      "answers": [
+        {
+          "text": "22"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=7 cm und b=4 cm.",
+      "answers": [
+        {
+          "text": "28"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=8 cm und b=7 cm.",
+      "answers": [
+        {
+          "text": "30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=8 cm und b=7 cm.",
+      "answers": [
+        {
+          "text": "56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=6 cm und b=4 cm.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=6 cm und b=4 cm.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=6 cm und b=7 cm.",
+      "answers": [
+        {
+          "text": "26"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=6 cm und b=7 cm.",
+      "answers": [
+        {
+          "text": "42"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=5 cm und b=9 cm.",
+      "answers": [
+        {
+          "text": "28"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=5 cm und b=9 cm.",
+      "answers": [
+        {
+          "text": "45"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=9 cm und b=3 cm.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=9 cm und b=3 cm.",
+      "answers": [
+        {
+          "text": "27"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=9 cm und b=9 cm.",
+      "answers": [
+        {
+          "text": "36"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=9 cm und b=9 cm.",
+      "answers": [
+        {
+          "text": "81"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=4 cm und b=8 cm.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=4 cm und b=8 cm.",
+      "answers": [
+        {
+          "text": "32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=6 cm und b=5 cm.",
+      "answers": [
+        {
+          "text": "22"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=6 cm und b=5 cm.",
+      "answers": [
+        {
+          "text": "30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=4 cm und b=9 cm.",
+      "answers": [
+        {
+          "text": "26"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=4 cm und b=9 cm.",
+      "answers": [
+        {
+          "text": "36"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=5 cm und b=3 cm.",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=5 cm und b=3 cm.",
+      "answers": [
+        {
+          "text": "15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=3 cm und b=6 cm.",
+      "answers": [
+        {
+          "text": "18"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=3 cm und b=6 cm.",
+      "answers": [
+        {
+          "text": "18"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=3 cm und b=5 cm.",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=3 cm und b=5 cm.",
+      "answers": [
+        {
+          "text": "15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=9 cm und b=5 cm.",
+      "answers": [
+        {
+          "text": "28"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=9 cm und b=5 cm.",
+      "answers": [
+        {
+          "text": "45"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=7 cm und b=5 cm.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=7 cm und b=5 cm.",
+      "answers": [
+        {
+          "text": "35"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=8 cm und b=6 cm.",
+      "answers": [
+        {
+          "text": "28"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=8 cm und b=6 cm.",
+      "answers": [
+        {
+          "text": "48"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=6 cm und b=3 cm.",
+      "answers": [
+        {
+          "text": "18"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=6 cm und b=3 cm.",
+      "answers": [
+        {
+          "text": "18"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=9 cm und b=8 cm.",
+      "answers": [
+        {
+          "text": "34"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=9 cm und b=8 cm.",
+      "answers": [
+        {
+          "text": "72"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=7 cm und b=9 cm.",
+      "answers": [
+        {
+          "text": "32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=7 cm und b=9 cm.",
+      "answers": [
+        {
+          "text": "63"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=5 cm und b=7 cm.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=5 cm und b=7 cm.",
+      "answers": [
+        {
+          "text": "35"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=8 cm und b=4 cm.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=8 cm und b=4 cm.",
+      "answers": [
+        {
+          "text": "32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=3 cm und b=9 cm.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=3 cm und b=9 cm.",
+      "answers": [
+        {
+          "text": "27"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=5 cm und b=6 cm.",
+      "answers": [
+        {
+          "text": "22"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=5 cm und b=6 cm.",
+      "answers": [
+        {
+          "text": "30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=8 cm und b=9 cm.",
+      "answers": [
+        {
+          "text": "34"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=8 cm und b=9 cm.",
+      "answers": [
+        {
+          "text": "72"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=5 cm und b=5 cm.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=5 cm und b=5 cm.",
+      "answers": [
+        {
+          "text": "25"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=5 cm und b=8 cm.",
+      "answers": [
+        {
+          "text": "26"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=5 cm und b=8 cm.",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=3 cm und b=7 cm.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=3 cm und b=7 cm.",
+      "answers": [
+        {
+          "text": "21"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=7 cm und b=8 cm.",
+      "answers": [
+        {
+          "text": "30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=7 cm und b=8 cm.",
+      "answers": [
+        {
+          "text": "56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=6 cm und b=6 cm.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=6 cm und b=6 cm.",
+      "answers": [
+        {
+          "text": "36"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=6 cm und b=8 cm.",
+      "answers": [
+        {
+          "text": "28"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=6 cm und b=8 cm.",
+      "answers": [
+        {
+          "text": "48"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=7 cm und b=7 cm.",
+      "answers": [
+        {
+          "text": "28"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=7 cm und b=7 cm.",
+      "answers": [
+        {
+          "text": "49"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=4 cm und b=6 cm.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=4 cm und b=6 cm.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=8 cm und b=5 cm.",
+      "answers": [
+        {
+          "text": "26"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=8 cm und b=5 cm.",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=9 cm und b=7 cm.",
+      "answers": [
+        {
+          "text": "32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=9 cm und b=7 cm.",
+      "answers": [
+        {
+          "text": "63"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=4 cm und b=3 cm.",
+      "answers": [
+        {
+          "text": "14"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=4 cm und b=3 cm.",
+      "answers": [
+        {
+          "text": "12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=9 cm und b=4 cm.",
+      "answers": [
+        {
+          "text": "26"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=9 cm und b=4 cm.",
+      "answers": [
+        {
+          "text": "36"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=4 cm und b=5 cm.",
+      "answers": [
+        {
+          "text": "18"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-2",
+      "text": "Berechne den Flaecheninhalt eines Rechtecks mit a=4 cm und b=5 cm.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B4-1",
+      "text": "Berechne den Umfang eines Rechtecks mit a=9 cm und b=6 cm.",
+      "answers": [
+        {
+          "text": "30"
+        }
+      ]
+    }
+  ]
+}

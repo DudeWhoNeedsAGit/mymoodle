@@ -1,0 +1,2056 @@
+{
+  "questions": [
+    {
+      "type": "multichoice",
+      "name": "B5-1",
+      "text": "Wie viele Kanten hat ein Wuerfel?",
+      "single": true,
+      "answers": [
+        {
+          "text": "6",
+          "fraction": 0
+        },
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "12",
+          "fraction": 1
+        },
+        {
+          "text": "10",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B5-3",
+      "text": "Ein Zylinder hat zwei Kreisflaechen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B5-3",
+      "text": "Ein Zylinder hat zwei Kreisflaechen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B5-3",
+      "text": "Ein Zylinder hat zwei Kreisflaechen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B5-3",
+      "text": "Ein Zylinder hat zwei Kreisflaechen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B5-3",
+      "text": "Ein Zylinder hat zwei Kreisflaechen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B5-3",
+      "text": "Ein Zylinder hat zwei Kreisflaechen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B5-3",
+      "text": "Ein Zylinder hat zwei Kreisflaechen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B5-3",
+      "text": "Ein Zylinder hat zwei Kreisflaechen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-1",
+      "text": "Wie viele Kanten hat ein Wuerfel?",
+      "single": true,
+      "answers": [
+        {
+          "text": "6",
+          "fraction": 0
+        },
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "12",
+          "fraction": 1
+        },
+        {
+          "text": "10",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B5-3",
+      "text": "Ein Zylinder hat zwei Kreisflaechen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B5-3",
+      "text": "Ein Zylinder hat zwei Kreisflaechen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B5-3",
+      "text": "Ein Zylinder hat zwei Kreisflaechen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-1",
+      "text": "Wie viele Kanten hat ein Wuerfel?",
+      "single": true,
+      "answers": [
+        {
+          "text": "6",
+          "fraction": 0
+        },
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "12",
+          "fraction": 1
+        },
+        {
+          "text": "10",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B5-3",
+      "text": "Ein Zylinder hat zwei Kreisflaechen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B5-3",
+      "text": "Ein Zylinder hat zwei Kreisflaechen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B5-3",
+      "text": "Ein Zylinder hat zwei Kreisflaechen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-1",
+      "text": "Wie viele Kanten hat ein Wuerfel?",
+      "single": true,
+      "answers": [
+        {
+          "text": "6",
+          "fraction": 0
+        },
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "12",
+          "fraction": 1
+        },
+        {
+          "text": "10",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B5-2",
+      "text": "Wie viele Flaechen hat ein Quader?",
+      "single": true,
+      "answers": [
+        {
+          "text": "8",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 0
+        },
+        {
+          "text": "5",
+          "fraction": 0
+        },
+        {
+          "text": "6",
+          "fraction": 1
+        }
+      ]
+    }
+  ]
+}

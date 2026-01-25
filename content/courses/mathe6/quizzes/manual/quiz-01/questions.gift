@@ -1,0 +1,51 @@
+// ==========================================================
+// LEKTION 01: ZAHLVERSTÄNDNIS (NATÜRLICHE ZAHLEN)
+// ==========================================================
+
+::L01_Q01:: Welche Ziffer steht an der Zehntausenderstelle von 8.304.127? {=0}
+
+::L01_Q02:: Schreibe "Fünf Millionen zweitausendzehn" als Zahl. {=5002010}
+
+::L01_Q03:: Was ist die kleinste 5-stellige Zahl, die man aus den Ziffern 0, 2, 4, 7, 9 bilden kann? {=20479}
+
+::L01_Q04:: Welche Zahl liegt genau in der Mitte von 4500 und 5500? {=5000}
+
+::L01_Q05:: Runde 12.499 auf Tausender. {=12000}
+
+::L01_Q06:: Runde 7.892 auf Hunderter. {=7900}
+
+::L01_Q07:: Setze das passende Zeichen ein: 45.099 {=> < =} 45.100 {=<}
+
+::L01_Q08:: Wie viele Zehner stecken in der Zahl 450? {=45}
+
+::L01_Q09:: Was ist der Nachfolger der größten 6-stelligen Zahl? {=1000000}
+
+::L01_Q10:: Welche Zahl ist größer? {~126.739 =680.487}
+
+::L01_Q11:: Ergänze die Zahlenfolge: 125, 150, 175, ... {=200}
+
+::L01_Q12:: Wie viele Hunderter ergeben zehntausend? {=100}
+
+::L01_Q13:: Zerlege 405.020 in die Stellenwerte. {=4HT + 5T + 2Z}
+
+::L01_Q14:: Ist 0 eine natürliche Zahl? {TRUE}
+
+::L01_Q15:: Ordne von klein nach groß: 5055, 5505, 5005 {=5005 < 5055 < 5505}
+
+::L01_Q16:: Wie viele Stellen hat die Zahl "Eine Milliarde"? {=10}
+
+::L01_Q17:: Was ist der Vorgänger von 1.000.000? {=999999}
+
+::L01_Q18:: Schreibe die Zahl: 3 Millionen, 4 Zehntausender, 2 Einer. {=3040002}
+
+::L01_Q19:: Welche Ziffer hat in 45.678 den Wert 600? {=6}
+
+::L01_Q20:: Ist 4.500 gerundet auf Tausender 5.000? {TRUE}
+
+::L01_Q21:: Benenne die Stelle der Ziffer 7 in 7.000.400. {=Millionenstelle}
+
+::L01_Q22:: Welche Zahl ist 100 weniger als 10.000? {=9900}
+
+::L01_Q23:: Wie heißt die Zahl 10^3? {=1000}
+
+::L01_Q24:: Was ist die größte 4-stellige gerade Zahl? {=9998}

@@ -1,0 +1,3 @@
+- Ich erklaere, was Bias (Vorurteil) bedeutet.
+- Ich erkenne stereotype oder einseitige Aussagen.
+- Ich formuliere eine faire Alternative.

@@ -1,0 +1,1 @@
+KI sind Programme, die aus vielen Beispielen lernen und Muster erkennen. Sie sagen Wahrscheinlichkeiten voraus (z.B. das naechste Wort oder welches Bild passt). KI folgt nicht nur festen Regeln wie ein Taschenrechner, sondern passt sich an Daten an. Deshalb kann KI hilfreich sein, aber auch Fehler machen.

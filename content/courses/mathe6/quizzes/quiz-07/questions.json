@@ -1,0 +1,976 @@
+{
+  "questions": [
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/5 von 20.",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 20% von 80.",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-3",
+      "text": "Wie viel Prozent sind 1/4?",
+      "answers": [
+        {
+          "text": "25"
+        },
+        {
+          "text": "25%"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/10 von 20.",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 10% von 40.",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-3",
+      "text": "Wie viel Prozent sind 1/2?",
+      "answers": [
+        {
+          "text": "50"
+        },
+        {
+          "text": "50%"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/2 von 40.",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 75% von 80.",
+      "answers": [
+        {
+          "text": "60"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-3",
+      "text": "Wie viel Prozent sind 1/5?",
+      "answers": [
+        {
+          "text": "20"
+        },
+        {
+          "text": "20%"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/5 von 40.",
+      "answers": [
+        {
+          "text": "32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 10% von 80.",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/4 von 60.",
+      "answers": [
+        {
+          "text": "45"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 20% von 120.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/2 von 20.",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 25% von 120.",
+      "answers": [
+        {
+          "text": "30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-3",
+      "text": "Wie viel Prozent sind 3/4?",
+      "answers": [
+        {
+          "text": "75"
+        },
+        {
+          "text": "75%"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 50% von 40.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/4 von 100.",
+      "answers": [
+        {
+          "text": "75"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/4 von 60.",
+      "answers": [
+        {
+          "text": "15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 10% von 200.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/4 von 80.",
+      "answers": [
+        {
+          "text": "60"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/5 von 80.",
+      "answers": [
+        {
+          "text": "64"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/2 von 20.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 25% von 200.",
+      "answers": [
+        {
+          "text": "50"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/5 von 20.",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 20% von 200.",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/5 von 80.",
+      "answers": [
+        {
+          "text": "32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/10 von 100.",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 25% von 80.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/2 von 100.",
+      "answers": [
+        {
+          "text": "200"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/2 von 40.",
+      "answers": [
+        {
+          "text": "80"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 50% von 200.",
+      "answers": [
+        {
+          "text": "100"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/2 von 100.",
+      "answers": [
+        {
+          "text": "150"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 10% von 120.",
+      "answers": [
+        {
+          "text": "12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/10 von 20.",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/2 von 60.",
+      "answers": [
+        {
+          "text": "60"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 75% von 120.",
+      "answers": [
+        {
+          "text": "90"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/2 von 40.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/4 von 40.",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/5 von 100.",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 50% von 120.",
+      "answers": [
+        {
+          "text": "60"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/4 von 20.",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 50% von 80.",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/4 von 100.",
+      "answers": [
+        {
+          "text": "100"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/2 von 80.",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/4 von 20.",
+      "answers": [
+        {
+          "text": "10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 75% von 40.",
+      "answers": [
+        {
+          "text": "30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/10 von 40.",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/4 von 80.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/5 von 60.",
+      "answers": [
+        {
+          "text": "48"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/4 von 40.",
+      "answers": [
+        {
+          "text": "30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/4 von 100.",
+      "answers": [
+        {
+          "text": "25"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/5 von 80.",
+      "answers": [
+        {
+          "text": "48"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/4 von 60.",
+      "answers": [
+        {
+          "text": "60"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/5 von 40.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/5 von 100.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/5 von 60.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 75% von 200.",
+      "answers": [
+        {
+          "text": "150"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 25% von 40.",
+      "answers": [
+        {
+          "text": "10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/2 von 100.",
+      "answers": [
+        {
+          "text": "50"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/10 von 60.",
+      "answers": [
+        {
+          "text": "12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-2",
+      "text": "Berechne 20% von 40.",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/5 von 60.",
+      "answers": [
+        {
+          "text": "12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/4 von 40.",
+      "answers": [
+        {
+          "text": "10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/5 von 20.",
+      "answers": [
+        {
+          "text": "12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/5 von 20.",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/4 von 80.",
+      "answers": [
+        {
+          "text": "80"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/10 von 100.",
+      "answers": [
+        {
+          "text": "30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/10 von 80.",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/2 von 60.",
+      "answers": [
+        {
+          "text": "120"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/2 von 60.",
+      "answers": [
+        {
+          "text": "90"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/4 von 80.",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/10 von 60.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/10 von 80.",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/10 von 40.",
+      "answers": [
+        {
+          "text": "12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/5 von 40.",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/10 von 60.",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/10 von 100.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/2 von 20.",
+      "answers": [
+        {
+          "text": "30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/5 von 100.",
+      "answers": [
+        {
+          "text": "80"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/2 von 80.",
+      "answers": [
+        {
+          "text": "160"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/5 von 60.",
+      "answers": [
+        {
+          "text": "36"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/2 von 100.",
+      "answers": [
+        {
+          "text": "100"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/4 von 20.",
+      "answers": [
+        {
+          "text": "15"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/5 von 100.",
+      "answers": [
+        {
+          "text": "60"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/4 von 100.",
+      "answers": [
+        {
+          "text": "50"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/2 von 40.",
+      "answers": [
+        {
+          "text": "60"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/5 von 40.",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/10 von 40.",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/10 von 100.",
+      "answers": [
+        {
+          "text": "10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/10 von 60.",
+      "answers": [
+        {
+          "text": "18"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 4/10 von 80.",
+      "answers": [
+        {
+          "text": "32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 2/10 von 20.",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/10 von 80.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 1/5 von 80.",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A7-1",
+      "text": "Berechne 3/2 von 80.",
+      "answers": [
+        {
+          "text": "120"
+        }
+      ]
+    }
+  ]
+}

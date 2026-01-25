@@ -1,0 +1,3 @@
+- Ich formuliere einen Prompt mit Rolle, Aufgabe, Kontext und Format.
+- Ich verbessere einen Prompt in mindestens zwei Iterationen.
+- Ich erklaere, warum klare Kriterien die Antwortqualitaet erhoehen.

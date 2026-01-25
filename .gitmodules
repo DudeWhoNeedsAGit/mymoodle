@@ -1,0 +1,6 @@
+[submodule "plugins/blocks/xp"]
+	path = plugins/blocks/xp
+	url = https://github.com/FMCorz/moodle-block_xp.git
+[submodule "plugins/blocks/completion_progress"]
+	path = plugins/blocks/completion_progress
+	url = https://github.com/deraadt/moodle-block_completion_progress.git

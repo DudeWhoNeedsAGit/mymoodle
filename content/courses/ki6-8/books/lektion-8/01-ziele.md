@@ -1,0 +1,3 @@
+- Ich plane ein Projekt mit klaren Schritten und Zielgruppe.
+- Ich nutze KI verantwortungsvoll und dokumentiere meinen Prozess.
+- Ich reflektiere meine Ergebnisse und Verbesserungen.

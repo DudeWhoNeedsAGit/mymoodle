@@ -1,0 +1,168 @@
+{
+  "questions": [
+    {
+      "type": "multichoice",
+      "name": "Promptteile",
+      "text": "Welche vier Bausteine gehoeren zu einem guten Prompt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Rolle, Aufgabe, Kontext, Guidelines",
+          "fraction": 1
+        },
+        {
+          "text": "Farbe, Schrift, Emoji, Link",
+          "fraction": 0
+        },
+        {
+          "text": "Zeit, Ort, Wetter, Laune",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Rolle",
+      "text": "Was beschreibt der Prompt-Teil \"Rolle\"?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Wer die KI sein soll",
+          "fraction": 1
+        },
+        {
+          "text": "Wie lang die Antwort ist",
+          "fraction": 0
+        },
+        {
+          "text": "Welche Datei hochgeladen wird",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Aufgabe",
+      "text": "Welcher Satz ist eine klare Aufgabe?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Erklaere den Begriff \"Algorithmus\" in 5 Saetzen",
+          "fraction": 1
+        },
+        {
+          "text": "Du bist nett",
+          "fraction": 0
+        },
+        {
+          "text": "Vielleicht irgendwas zu KI",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Kontext",
+      "text": "Warum hilft Kontext in einem Prompt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Die Antwort wird zielgerichteter",
+          "fraction": 1
+        },
+        {
+          "text": "Die KI wird schneller",
+          "fraction": 0
+        },
+        {
+          "text": "Die KI speichert alles dauerhaft",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Guidelines",
+      "text": "Was sind Guidelines im Prompt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Regeln zur Antwort (Laenge, Sprache, Format)",
+          "fraction": 1
+        },
+        {
+          "text": "Der Name der KI",
+          "fraction": 0
+        },
+        {
+          "text": "Ein Passwort",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Meta-Prompt",
+      "text": "Wozu dient ein Meta-Prompt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Die KI erstellt bessere Prompts",
+          "fraction": 1
+        },
+        {
+          "text": "Die KI uebernimmt die Note",
+          "fraction": 0
+        },
+        {
+          "text": "Die KI laedt Dateien hoch",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "Klare Prompts",
+      "text": "Klare Prompts sparen Zeit und verbessern die Antwortqualitaet.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "Prompt egal",
+      "text": "Die Qualitaet eines Prompts spielt keine Rolle.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "Baustein nennen",
+      "text": "Nenne einen Prompt-Baustein.",
+      "answers": [
+        {
+          "text": "Rolle"
+        },
+        {
+          "text": "Aufgabe"
+        },
+        {
+          "text": "Kontext"
+        },
+        {
+          "text": "Guidelines"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "Vorteil",
+      "text": "Nenne einen Vorteil guter Prompts.",
+      "answers": [
+        {
+          "text": "Bessere Antworten"
+        },
+        {
+          "text": "Klarere Ergebnisse"
+        }
+      ]
+    }
+  ]
+}

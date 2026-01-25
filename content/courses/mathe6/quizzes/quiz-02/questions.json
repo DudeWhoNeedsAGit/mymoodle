@@ -1,0 +1,1412 @@
+{
+  "questions": [
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 754 + 214.",
+      "answers": [
+        {
+          "text": "968"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 225 - 199.",
+      "answers": [
+        {
+          "text": "26"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 90 * 5.",
+      "single": true,
+      "answers": [
+        {
+          "text": "460",
+          "fraction": 0
+        },
+        {
+          "text": "360",
+          "fraction": 0
+        },
+        {
+          "text": "450",
+          "fraction": 1
+        },
+        {
+          "text": "455",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 792 + 858.",
+      "answers": [
+        {
+          "text": "1650"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 758 - 32.",
+      "answers": [
+        {
+          "text": "726"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 171 * 8.",
+      "single": true,
+      "answers": [
+        {
+          "text": "1376",
+          "fraction": 0
+        },
+        {
+          "text": "1197",
+          "fraction": 0
+        },
+        {
+          "text": "1378",
+          "fraction": 0
+        },
+        {
+          "text": "1368",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 323 + 338.",
+      "answers": [
+        {
+          "text": "661"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 717 - 164.",
+      "answers": [
+        {
+          "text": "553"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 26 * 5.",
+      "single": true,
+      "answers": [
+        {
+          "text": "104",
+          "fraction": 0
+        },
+        {
+          "text": "135",
+          "fraction": 0
+        },
+        {
+          "text": "130",
+          "fraction": 1
+        },
+        {
+          "text": "140",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 703 + 384.",
+      "answers": [
+        {
+          "text": "1087"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 206 - 50.",
+      "answers": [
+        {
+          "text": "156"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 198 * 8.",
+      "single": true,
+      "answers": [
+        {
+          "text": "1594",
+          "fraction": 0
+        },
+        {
+          "text": "1584",
+          "fraction": 1
+        },
+        {
+          "text": "1592",
+          "fraction": 0
+        },
+        {
+          "text": "1386",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 320 + 881.",
+      "answers": [
+        {
+          "text": "1201"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 544 - 36.",
+      "answers": [
+        {
+          "text": "508"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 43 * 8.",
+      "single": true,
+      "answers": [
+        {
+          "text": "354",
+          "fraction": 0
+        },
+        {
+          "text": "301",
+          "fraction": 0
+        },
+        {
+          "text": "352",
+          "fraction": 0
+        },
+        {
+          "text": "344",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 718 + 370.",
+      "answers": [
+        {
+          "text": "1088"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 244 - 196.",
+      "answers": [
+        {
+          "text": "48"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 137 * 3.",
+      "single": true,
+      "answers": [
+        {
+          "text": "274",
+          "fraction": 0
+        },
+        {
+          "text": "414",
+          "fraction": 0
+        },
+        {
+          "text": "411",
+          "fraction": 1
+        },
+        {
+          "text": "421",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 743 + 733.",
+      "answers": [
+        {
+          "text": "1476"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 570 - 157.",
+      "answers": [
+        {
+          "text": "413"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 69 * 3.",
+      "single": true,
+      "answers": [
+        {
+          "text": "210",
+          "fraction": 0
+        },
+        {
+          "text": "217",
+          "fraction": 0
+        },
+        {
+          "text": "138",
+          "fraction": 0
+        },
+        {
+          "text": "207",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 891 + 396.",
+      "answers": [
+        {
+          "text": "1287"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 281 - 69.",
+      "answers": [
+        {
+          "text": "212"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 45 * 8.",
+      "single": true,
+      "answers": [
+        {
+          "text": "360",
+          "fraction": 1
+        },
+        {
+          "text": "370",
+          "fraction": 0
+        },
+        {
+          "text": "368",
+          "fraction": 0
+        },
+        {
+          "text": "315",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 266 + 479.",
+      "answers": [
+        {
+          "text": "745"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 563 - 63.",
+      "answers": [
+        {
+          "text": "500"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 191 * 6.",
+      "single": true,
+      "answers": [
+        {
+          "text": "1152",
+          "fraction": 0
+        },
+        {
+          "text": "1156",
+          "fraction": 0
+        },
+        {
+          "text": "955",
+          "fraction": 0
+        },
+        {
+          "text": "1146",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 646 + 846.",
+      "answers": [
+        {
+          "text": "1492"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 450 - 51.",
+      "answers": [
+        {
+          "text": "399"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 138 * 8.",
+      "single": true,
+      "answers": [
+        {
+          "text": "1112",
+          "fraction": 0
+        },
+        {
+          "text": "1104",
+          "fraction": 1
+        },
+        {
+          "text": "1114",
+          "fraction": 0
+        },
+        {
+          "text": "966",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 801 + 432.",
+      "answers": [
+        {
+          "text": "1233"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 986 - 24.",
+      "answers": [
+        {
+          "text": "962"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 78 * 2.",
+      "single": true,
+      "answers": [
+        {
+          "text": "156",
+          "fraction": 1
+        },
+        {
+          "text": "166",
+          "fraction": 0
+        },
+        {
+          "text": "158",
+          "fraction": 0
+        },
+        {
+          "text": "78",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 167 + 316.",
+      "answers": [
+        {
+          "text": "483"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 780 - 193.",
+      "answers": [
+        {
+          "text": "587"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 100 * 5.",
+      "single": true,
+      "answers": [
+        {
+          "text": "500",
+          "fraction": 1
+        },
+        {
+          "text": "400",
+          "fraction": 0
+        },
+        {
+          "text": "505",
+          "fraction": 0
+        },
+        {
+          "text": "510",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 246 + 371.",
+      "answers": [
+        {
+          "text": "617"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 342 - 73.",
+      "answers": [
+        {
+          "text": "269"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 163 * 6.",
+      "single": true,
+      "answers": [
+        {
+          "text": "978",
+          "fraction": 1
+        },
+        {
+          "text": "984",
+          "fraction": 0
+        },
+        {
+          "text": "815",
+          "fraction": 0
+        },
+        {
+          "text": "988",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 470 + 324.",
+      "answers": [
+        {
+          "text": "794"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 341 - 140.",
+      "answers": [
+        {
+          "text": "201"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 146 * 3.",
+      "single": true,
+      "answers": [
+        {
+          "text": "441",
+          "fraction": 0
+        },
+        {
+          "text": "292",
+          "fraction": 0
+        },
+        {
+          "text": "448",
+          "fraction": 0
+        },
+        {
+          "text": "438",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 742 + 263.",
+      "answers": [
+        {
+          "text": "1005"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 896 - 118.",
+      "answers": [
+        {
+          "text": "778"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 172 * 3.",
+      "single": true,
+      "answers": [
+        {
+          "text": "516",
+          "fraction": 1
+        },
+        {
+          "text": "344",
+          "fraction": 0
+        },
+        {
+          "text": "519",
+          "fraction": 0
+        },
+        {
+          "text": "526",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 641 + 357.",
+      "answers": [
+        {
+          "text": "998"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 766 - 12.",
+      "answers": [
+        {
+          "text": "754"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 194 * 3.",
+      "single": true,
+      "answers": [
+        {
+          "text": "582",
+          "fraction": 1
+        },
+        {
+          "text": "585",
+          "fraction": 0
+        },
+        {
+          "text": "592",
+          "fraction": 0
+        },
+        {
+          "text": "388",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 214 + 400.",
+      "answers": [
+        {
+          "text": "614"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 645 - 50.",
+      "answers": [
+        {
+          "text": "595"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 136 * 2.",
+      "single": true,
+      "answers": [
+        {
+          "text": "274",
+          "fraction": 0
+        },
+        {
+          "text": "272",
+          "fraction": 1
+        },
+        {
+          "text": "282",
+          "fraction": 0
+        },
+        {
+          "text": "136",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 619 + 208.",
+      "answers": [
+        {
+          "text": "827"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 840 - 86.",
+      "answers": [
+        {
+          "text": "754"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 183 * 5.",
+      "single": true,
+      "answers": [
+        {
+          "text": "732",
+          "fraction": 0
+        },
+        {
+          "text": "915",
+          "fraction": 1
+        },
+        {
+          "text": "925",
+          "fraction": 0
+        },
+        {
+          "text": "920",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 652 + 897.",
+      "answers": [
+        {
+          "text": "1549"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 743 - 10.",
+      "answers": [
+        {
+          "text": "733"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 173 * 7.",
+      "single": true,
+      "answers": [
+        {
+          "text": "1218",
+          "fraction": 0
+        },
+        {
+          "text": "1038",
+          "fraction": 0
+        },
+        {
+          "text": "1211",
+          "fraction": 1
+        },
+        {
+          "text": "1221",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 471 + 414.",
+      "answers": [
+        {
+          "text": "885"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 445 - 24.",
+      "answers": [
+        {
+          "text": "421"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 81 * 3.",
+      "single": true,
+      "answers": [
+        {
+          "text": "253",
+          "fraction": 0
+        },
+        {
+          "text": "246",
+          "fraction": 0
+        },
+        {
+          "text": "162",
+          "fraction": 0
+        },
+        {
+          "text": "243",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 170 + 878.",
+      "answers": [
+        {
+          "text": "1048"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 745 - 42.",
+      "answers": [
+        {
+          "text": "703"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 52 * 9.",
+      "single": true,
+      "answers": [
+        {
+          "text": "468",
+          "fraction": 1
+        },
+        {
+          "text": "416",
+          "fraction": 0
+        },
+        {
+          "text": "478",
+          "fraction": 0
+        },
+        {
+          "text": "477",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 316 + 652.",
+      "answers": [
+        {
+          "text": "968"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 973 - 196.",
+      "answers": [
+        {
+          "text": "777"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 196 * 5.",
+      "single": true,
+      "answers": [
+        {
+          "text": "980",
+          "fraction": 1
+        },
+        {
+          "text": "990",
+          "fraction": 0
+        },
+        {
+          "text": "985",
+          "fraction": 0
+        },
+        {
+          "text": "784",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 548 + 629.",
+      "answers": [
+        {
+          "text": "1177"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 662 - 40.",
+      "answers": [
+        {
+          "text": "622"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 83 * 5.",
+      "single": true,
+      "answers": [
+        {
+          "text": "332",
+          "fraction": 0
+        },
+        {
+          "text": "425",
+          "fraction": 0
+        },
+        {
+          "text": "420",
+          "fraction": 0
+        },
+        {
+          "text": "415",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 702 + 667.",
+      "answers": [
+        {
+          "text": "1369"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 435 - 160.",
+      "answers": [
+        {
+          "text": "275"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 76 * 2.",
+      "single": true,
+      "answers": [
+        {
+          "text": "154",
+          "fraction": 0
+        },
+        {
+          "text": "162",
+          "fraction": 0
+        },
+        {
+          "text": "76",
+          "fraction": 0
+        },
+        {
+          "text": "152",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 334 + 169.",
+      "answers": [
+        {
+          "text": "503"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 232 - 94.",
+      "answers": [
+        {
+          "text": "138"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 38 * 5.",
+      "single": true,
+      "answers": [
+        {
+          "text": "190",
+          "fraction": 1
+        },
+        {
+          "text": "195",
+          "fraction": 0
+        },
+        {
+          "text": "200",
+          "fraction": 0
+        },
+        {
+          "text": "152",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 319 + 652.",
+      "answers": [
+        {
+          "text": "971"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 335 - 195.",
+      "answers": [
+        {
+          "text": "140"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 166 * 9.",
+      "single": true,
+      "answers": [
+        {
+          "text": "1494",
+          "fraction": 1
+        },
+        {
+          "text": "1328",
+          "fraction": 0
+        },
+        {
+          "text": "1504",
+          "fraction": 0
+        },
+        {
+          "text": "1503",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 294 + 196.",
+      "answers": [
+        {
+          "text": "490"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 299 - 178.",
+      "answers": [
+        {
+          "text": "121"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 130 * 7.",
+      "single": true,
+      "answers": [
+        {
+          "text": "910",
+          "fraction": 1
+        },
+        {
+          "text": "780",
+          "fraction": 0
+        },
+        {
+          "text": "917",
+          "fraction": 0
+        },
+        {
+          "text": "920",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 846 + 155.",
+      "answers": [
+        {
+          "text": "1001"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 889 - 177.",
+      "answers": [
+        {
+          "text": "712"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 185 * 3.",
+      "single": true,
+      "answers": [
+        {
+          "text": "565",
+          "fraction": 0
+        },
+        {
+          "text": "370",
+          "fraction": 0
+        },
+        {
+          "text": "558",
+          "fraction": 0
+        },
+        {
+          "text": "555",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 211 + 354.",
+      "answers": [
+        {
+          "text": "565"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 396 - 58.",
+      "answers": [
+        {
+          "text": "338"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 157 * 9.",
+      "single": true,
+      "answers": [
+        {
+          "text": "1256",
+          "fraction": 0
+        },
+        {
+          "text": "1413",
+          "fraction": 1
+        },
+        {
+          "text": "1423",
+          "fraction": 0
+        },
+        {
+          "text": "1422",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 385 + 573.",
+      "answers": [
+        {
+          "text": "958"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 455 - 29.",
+      "answers": [
+        {
+          "text": "426"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 133 * 3.",
+      "single": true,
+      "answers": [
+        {
+          "text": "402",
+          "fraction": 0
+        },
+        {
+          "text": "409",
+          "fraction": 0
+        },
+        {
+          "text": "266",
+          "fraction": 0
+        },
+        {
+          "text": "399",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 195 + 871.",
+      "answers": [
+        {
+          "text": "1066"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 442 - 52.",
+      "answers": [
+        {
+          "text": "390"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 124 * 9.",
+      "single": true,
+      "answers": [
+        {
+          "text": "992",
+          "fraction": 0
+        },
+        {
+          "text": "1125",
+          "fraction": 0
+        },
+        {
+          "text": "1116",
+          "fraction": 1
+        },
+        {
+          "text": "1126",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-1",
+      "text": "Berechne 160 + 268.",
+      "answers": [
+        {
+          "text": "428"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A2-2",
+      "text": "Berechne 588 - 10.",
+      "answers": [
+        {
+          "text": "578"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A2-3",
+      "text": "Berechne 119 * 6.",
+      "single": true,
+      "answers": [
+        {
+          "text": "714",
+          "fraction": 1
+        },
+        {
+          "text": "595",
+          "fraction": 0
+        },
+        {
+          "text": "720",
+          "fraction": 0
+        },
+        {
+          "text": "724",
+          "fraction": 0
+        }
+      ]
+    }
+  ]
+}

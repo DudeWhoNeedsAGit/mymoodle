@@ -1,0 +1,3 @@
+- Ich erklaere das Prinzip der Wortvorhersage in eigenen Worten.
+- Ich beschreibe, wie Kontext die Antwort beeinflusst.
+- Ich nenne zwei Gruende, warum Text-KI Fehler machen kann.

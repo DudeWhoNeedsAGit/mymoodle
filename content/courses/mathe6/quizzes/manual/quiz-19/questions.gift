@@ -1,0 +1,9 @@
+$comment: Ersetze diese Beispiel-Frage durch LLM-Generierung.
+
+::LLM-Beispiel-19::
+Was ergibt 1 + 19? {
+    =20
+    ~19
+    ~20
+    ~38
+}

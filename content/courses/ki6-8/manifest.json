@@ -1,0 +1,451 @@
+{
+  "import": {
+    "set_completion": "quiz,assign,book,page,forum,label",
+    "quiz_gradepass": 2,
+    "assign_grademax": 10,
+    "assign_gradepass": 2,
+    "clean_duplicate_answers": 1
+  },
+  "course": {
+    "fullname": "KI im Alltag: Sicher und schlau lernen (Klasse 6-8)",
+    "shortname": "KI67",
+    "categoryid": 1,
+    "summaryfile": "/content/courses/ki6-8/course.md",
+    "format": "topics",
+    "numsections": 8
+  },
+  "sections": [
+    {
+      "number": 1,
+      "name": "Lektion 1: Was ist KI?",
+      "summaryfile": "/content/courses/ki6-8/sections/01-was-ist-ki.md",
+      "book": "lektion-1",
+      "bookpurpose": "Extended narrative and worksheets live inside the book; sections stay lean.",
+      "activities": [
+        {
+          "type": "quiz",
+          "quiz": "quiz-01"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Lektion 2: Wie Text-KI funktioniert",
+      "summaryfile": "/content/courses/ki6-8/sections/02-wie-text-ki-funktioniert.md",
+      "book": "lektion-2",
+      "bookpurpose": "Extended narrative and worksheets live inside the book; sections stay lean.",
+      "activities": [
+        {
+          "type": "quiz",
+          "quiz": "quiz-02"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Lektion 3: Gute Fragen (Prompts)",
+      "summaryfile": "/content/courses/ki6-8/sections/03-gute-fragen.md",
+      "book": "lektion-3",
+      "bookpurpose": "Extended narrative and worksheets live inside the book; sections stay lean.",
+      "activities": [
+        {
+          "type": "quiz",
+          "quiz": "quiz-03"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Lektion 4: Fakten pruefen",
+      "summaryfile": "/content/courses/ki6-8/sections/04-fakten-pruefen.md",
+      "book": "lektion-4",
+      "bookpurpose": "Extended narrative and worksheets live inside the book; sections stay lean.",
+      "activities": [
+        {
+          "type": "quiz",
+          "quiz": "quiz-04"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "name": "Lektion 5: Datenschutz & Sicherheit",
+      "summaryfile": "/content/courses/ki6-8/sections/05-datenschutz.md",
+      "book": "lektion-5",
+      "bookpurpose": "Extended narrative and worksheets live inside the book; sections stay lean.",
+      "activities": [
+        {
+          "type": "quiz",
+          "quiz": "quiz-05"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Lektion 6: Fairness & Vorurteile",
+      "summaryfile": "/content/courses/ki6-8/sections/06-fairness.md",
+      "book": "lektion-6",
+      "bookpurpose": "Extended narrative and worksheets live inside the book; sections stay lean.",
+      "activities": [
+        {
+          "type": "quiz",
+          "quiz": "quiz-06"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "name": "Lektion 7: Vergleich von KI-Systemen",
+      "summaryfile": "/content/courses/ki6-8/sections/07-vergleich.md",
+      "book": "lektion-7",
+      "bookpurpose": "Extended narrative and worksheets live inside the book; sections stay lean.",
+      "activities": [
+        {
+          "type": "quiz",
+          "quiz": "quiz-07"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "name": "Lektion 8: Projekt & Reflexion",
+      "summaryfile": "/content/courses/ki6-8/sections/08-projekt.md",
+      "book": "lektion-8",
+      "bookpurpose": "Extended narrative and worksheets live inside the book; sections stay lean.",
+      "activities": [
+        {
+          "type": "quiz",
+          "quiz": "quiz-08"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "name": "Lektion 9: KI-Tools für Bilder und Videos",
+      "summaryfile": "/content/courses/ki6-8/sections/09-ki-tools-bilder-videos.md",
+      "book": "lektion-9",
+      "bookpurpose": "Extended narrative and worksheets live inside the book; sections stay lean."
+    },
+    {
+      "number": 10,
+      "name": "Lektion 10: KI-Hilfe beim Programmieren",
+      "summaryfile": "/content/courses/ki6-8/sections/10-ki-hilfe-programmieren.md",
+      "book": "lektion-10",
+      "bookpurpose": "Extended narrative and worksheets live inside the book; sections stay lean."
+    },
+    {
+      "number": 11,
+      "name": "Lektion 11: Von Sand zur KI: Deployment und Inference",
+      "summaryfile": "/content/courses/ki6-8/sections/11-sand-zur-ki.md",
+      "book": "lektion-11",
+      "bookpurpose": "Extended narrative and worksheets live inside the book; sections stay lean."
+    }
+  ],
+  "books": [
+    {
+      "slug": "lektion-1",
+      "name": "Lektion 1: Was ist KI?",
+      "introfile": "/content/courses/ki6-8/books/lektion-1/intro.md",
+      "chapters": [
+        {
+          "title": "Ziele",
+          "file": "/content/courses/ki6-8/books/lektion-1/01-ziele.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Kurzinfo",
+          "file": "/content/courses/ki6-8/books/lektion-1/02-kurzinfo.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Beispiele",
+          "file": "/content/courses/ki6-8/books/lektion-1/03-beispiele.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Ablauf (60 Min)",
+          "file": "/content/courses/ki6-8/books/lektion-1/04-ablauf.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Arbeitsblatt",
+          "file": "/content/courses/ki6-8/books/lektion-1/05-arbeitsblatt.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Mini-Quiz",
+          "file": "/content/courses/ki6-8/books/lektion-1/06-mini-quiz.md",
+          "subchapter": 0
+        }
+      ]
+    },
+    {
+      "slug": "lektion-2",
+      "name": "Lektion 2: Wie Text-KI funktioniert",
+      "introfile": "/content/courses/ki6-8/books/lektion-2/intro.md",
+      "chapters": [
+        {
+          "title": "Ziele",
+          "file": "/content/courses/ki6-8/books/lektion-2/01-ziele.md",
+          "subchapter": 0
+        }
+      ]
+    },
+    {
+      "slug": "lektion-3",
+      "name": "Lektion 3: Gute Fragen (Prompts)",
+      "introfile": "/content/courses/ki6-8/books/lektion-3/intro.md",
+      "chapters": [
+        {
+          "title": "Ziele",
+          "file": "/content/courses/ki6-8/books/lektion-3/01-ziele.md",
+          "subchapter": 0
+        }
+      ]
+    },
+    {
+      "slug": "lektion-4",
+      "name": "Lektion 4: Fakten pruefen",
+      "introfile": "/content/courses/ki6-8/books/lektion-4/intro.md",
+      "chapters": [
+        {
+          "title": "Ziele",
+          "file": "/content/courses/ki6-8/books/lektion-4/01-ziele.md",
+          "subchapter": 0
+        }
+      ]
+    },
+    {
+      "slug": "lektion-5",
+      "name": "Lektion 5: Datenschutz & Sicherheit",
+      "introfile": "/content/courses/ki6-8/books/lektion-5/intro.md",
+      "chapters": [
+        {
+          "title": "Ziele",
+          "file": "/content/courses/ki6-8/books/lektion-5/01-ziele.md",
+          "subchapter": 0
+        }
+      ]
+    },
+    {
+      "slug": "lektion-6",
+      "name": "Lektion 6: Fairness & Vorurteile",
+      "introfile": "/content/courses/ki6-8/books/lektion-6/intro.md",
+      "chapters": [
+        {
+          "title": "Ziele",
+          "file": "/content/courses/ki6-8/books/lektion-6/01-ziele.md",
+          "subchapter": 0
+        }
+      ]
+    },
+    {
+      "slug": "lektion-7",
+      "name": "Lektion 7: Vergleich von KI-Systemen",
+      "introfile": "/content/courses/ki6-8/books/lektion-7/intro.md",
+      "chapters": [
+        {
+          "title": "Ziele",
+          "file": "/content/courses/ki6-8/books/lektion-7/01-ziele.md",
+          "subchapter": 0
+        }
+      ]
+    },
+    {
+      "slug": "lektion-8",
+      "name": "Lektion 8: Projekt & Reflexion",
+      "introfile": "/content/courses/ki6-8/books/lektion-8/intro.md",
+      "chapters": [
+        {
+          "title": "Ziele",
+          "file": "/content/courses/ki6-8/books/lektion-8/01-ziele.md",
+          "subchapter": 0
+        }
+      ]
+    },
+    {
+      "slug": "lektion-9",
+      "name": "Lektion 9: KI-Tools für Bilder und Videos",
+      "introfile": "/content/courses/ki6-8/books/lektion-9/intro.md",
+      "chapters": [
+        {
+          "title": "Ziele",
+          "file": "/content/courses/ki6-8/books/lektion-9/01-ziele.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Kurzinfo",
+          "file": "/content/courses/ki6-8/books/lektion-9/02-kurzinfo.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Beispiele",
+          "file": "/content/courses/ki6-8/books/lektion-9/03-beispiele.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Ablauf (60 Min)",
+          "file": "/content/courses/ki6-8/books/lektion-9/04-ablauf.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Arbeitsblatt",
+          "file": "/content/courses/ki6-8/books/lektion-9/05-arbeitsblatt.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Mini-Quiz",
+          "file": "/content/courses/ki6-8/books/lektion-9/06-mini-quiz.md",
+          "subchapter": 0
+        }
+      ]
+    },
+    {
+      "slug": "lektion-10",
+      "name": "Lektion 10: KI-Hilfe beim Programmieren",
+      "introfile": "/content/courses/ki6-8/books/lektion-10/intro.md",
+      "chapters": [
+        {
+          "title": "Ziele",
+          "file": "/content/courses/ki6-8/books/lektion-10/01-ziele.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Kurzinfo",
+          "file": "/content/courses/ki6-8/books/lektion-10/02-kurzinfo.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Beispiele",
+          "file": "/content/courses/ki6-8/books/lektion-10/03-beispiele.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Ablauf (60 Min)",
+          "file": "/content/courses/ki6-8/books/lektion-10/04-ablauf.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Arbeitsblatt",
+          "file": "/content/courses/ki6-8/books/lektion-10/05-arbeitsblatt.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Mini-Quiz",
+          "file": "/content/courses/ki6-8/books/lektion-10/06-mini-quiz.md",
+          "subchapter": 0
+        }
+      ]
+    },
+    {
+      "slug": "lektion-11",
+      "name": "Lektion 11: Von Sand zur KI: Deployment und Inference",
+      "introfile": "/content/courses/ki6-8/books/lektion-11/intro.md",
+      "chapters": [
+        {
+          "title": "Ziele",
+          "file": "/content/courses/ki6-8/books/lektion-11/01-ziele.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Kurzinfo",
+          "file": "/content/courses/ki6-8/books/lektion-11/02-kurzinfo.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Beispiele",
+          "file": "/content/courses/ki6-8/books/lektion-11/03-beispiele.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Ablauf (60 Min)",
+          "file": "/content/courses/ki6-8/books/lektion-11/04-ablauf.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Arbeitsblatt",
+          "file": "/content/courses/ki6-8/books/lektion-11/05-arbeitsblatt.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Training vs. Inference",
+          "file": "/content/courses/ki6-8/books/lektion-11/07-training-inference.md",
+          "subchapter": 0
+        },
+        {
+          "title": "Mini-Quiz",
+          "file": "/content/courses/ki6-8/books/lektion-11/06-mini-quiz.md",
+          "subchapter": 0
+        }
+      ]
+    }
+  ],
+  "quizzes": [
+    {
+      "slug": "quiz-01",
+      "name": "Quiz Lektion 01: KI-Grundlagen Was ist KI?",
+      "introfile": "/content/courses/ki6-8/quizzes/quiz-01/intro.md",
+      "questionsfile": "/content/courses/ki6-8/quizzes/quiz-01/questions.json"
+    },
+    {
+      "slug": "quiz-02",
+      "name": "Quiz Lektion 02: Text-KI Wie Text-KI funktioniert",
+      "introfile": "/content/courses/ki6-8/quizzes/quiz-02/intro.md",
+      "questionsfile": "/content/courses/ki6-8/quizzes/quiz-02/questions.json"
+    },
+    {
+      "slug": "quiz-03",
+      "name": "Quiz Lektion 03: Prompts Gute Fragen stellen",
+      "introfile": "/content/courses/ki6-8/quizzes/quiz-03/intro.md",
+      "questionsfile": "/content/courses/ki6-8/quizzes/quiz-03/questions.json"
+    },
+    {
+      "slug": "quiz-04",
+      "name": "Quiz Lektion 04: Faktencheck Fakten pruefen",
+      "introfile": "/content/courses/ki6-8/quizzes/quiz-04/intro.md",
+      "questionsfile": "/content/courses/ki6-8/quizzes/quiz-04/questions.json"
+    },
+    {
+      "slug": "quiz-05",
+      "name": "Quiz Lektion 05: Datenschutz Datenschutz & Sicherheit",
+      "introfile": "/content/courses/ki6-8/quizzes/quiz-05/intro.md",
+      "questionsfile": "/content/courses/ki6-8/quizzes/quiz-05/questions.json"
+    },
+    {
+      "slug": "quiz-06",
+      "name": "Quiz Lektion 06: Fairness Fairness & Vorurteile",
+      "introfile": "/content/courses/ki6-8/quizzes/quiz-06/intro.md",
+      "questionsfile": "/content/courses/ki6-8/quizzes/quiz-06/questions.json"
+    },
+    {
+      "slug": "quiz-07",
+      "name": "Quiz Lektion 07: Vergleich KI-Systeme vergleichen",
+      "introfile": "/content/courses/ki6-8/quizzes/quiz-07/intro.md",
+      "questionsfile": "/content/courses/ki6-8/quizzes/quiz-07/questions.json"
+    },
+    {
+      "slug": "quiz-08",
+      "name": "Quiz Lektion 08: Projekt Projekt & Reflexion",
+      "introfile": "/content/courses/ki6-8/quizzes/quiz-08/intro.md",
+      "questionsfile": "/content/courses/ki6-8/quizzes/quiz-08/questions.json"
+    },
+    {
+      "slug": "quiz-09",
+      "name": "Quiz Lektion 09: KI-Tools für Bilder und Videos",
+      "introfile": "/content/courses/ki6-8/quizzes/quiz-09/intro.md",
+      "questionsfile": "/content/courses/ki6-8/quizzes/quiz-09/questions.json"
+    },
+    {
+      "slug": "quiz-10",
+      "name": "Quiz Lektion 10: KI-Hilfe beim Programmieren",
+      "introfile": "/content/courses/ki6-8/quizzes/quiz-10/intro.md",
+      "questionsfile": "/content/courses/ki6-8/quizzes/quiz-10/questions.json"
+    },
+    {
+      "slug": "quiz-11",
+      "name": "Quiz Lektion 11: Von Sand zur KI: Deployment und Inference",
+      "introfile": "/content/courses/ki6-8/quizzes/quiz-11/intro.md",
+      "questionsfile": "/content/courses/ki6-8/quizzes/quiz-11/questions.json"
+    }
+  ]
+}

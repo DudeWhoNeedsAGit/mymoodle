@@ -1,0 +1,3 @@
+- Ich erkenne persoenliche und sensible Daten.
+- Ich nenne drei Dinge, die ich nie in eine KI eingebe.
+- Ich anonymisiere einen kurzen Text.

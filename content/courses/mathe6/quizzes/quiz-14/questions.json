@@ -1,0 +1,1021 @@
+{
+  "questions": [
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "7 Hefte kosten 14 Euro. Was kosten 9 Hefte?",
+      "answers": [
+        {
+          "text": "18"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 8 km brauchst du 40 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 3 kg 4 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "1,33"
+        },
+        {
+          "text": "1.33"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "3 Hefte kosten 12 Euro. Was kosten 5 Hefte?",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 8 km brauchst du 48 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 6 kg 3 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "0,5"
+        },
+        {
+          "text": "0.5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "6 Hefte kosten 18 Euro. Was kosten 8 Hefte?",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 3 km brauchst du 12 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "6 Hefte kosten 24 Euro. Was kosten 8 Hefte?",
+      "answers": [
+        {
+          "text": "32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 7 km brauchst du 28 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 6 kg 6 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "3 Hefte kosten 9 Euro. Was kosten 9 Hefte?",
+      "answers": [
+        {
+          "text": "27"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 5 km brauchst du 20 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 3 kg 8 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "2,67"
+        },
+        {
+          "text": "2.67"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "5 Hefte kosten 15 Euro. Was kosten 9 Hefte?",
+      "answers": [
+        {
+          "text": "27"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 4 km brauchst du 16 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 4 kg 3 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "0,75"
+        },
+        {
+          "text": "0.75"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "2 Hefte kosten 6 Euro. Was kosten 4 Hefte?",
+      "answers": [
+        {
+          "text": "12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 5 km brauchst du 25 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 6 kg 5 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "0,83"
+        },
+        {
+          "text": "0.83"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "8 Hefte kosten 16 Euro. Was kosten 13 Hefte?",
+      "answers": [
+        {
+          "text": "26"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 5 kg 3 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "0,6"
+        },
+        {
+          "text": "0.6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "6 Hefte kosten 18 Euro. Was kosten 12 Hefte?",
+      "answers": [
+        {
+          "text": "36"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 9 km brauchst du 45 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 6 kg 4 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "0,67"
+        },
+        {
+          "text": "0.67"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 8 km brauchst du 32 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "8 Hefte kosten 16 Euro. Was kosten 10 Hefte?",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 6 km brauchst du 30 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 5 kg 8 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "1,6"
+        },
+        {
+          "text": "1.6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "8 Hefte kosten 24 Euro. Was kosten 11 Hefte?",
+      "answers": [
+        {
+          "text": "33"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "4 Hefte kosten 16 Euro. Was kosten 6 Hefte?",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 7 km brauchst du 42 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 3 kg 7 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "2,33"
+        },
+        {
+          "text": "2.33"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "7 Hefte kosten 14 Euro. Was kosten 10 Hefte?",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 4 kg 8 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "7 Hefte kosten 28 Euro. Was kosten 10 Hefte?",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 2 kg 4 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "8 Hefte kosten 16 Euro. Was kosten 12 Hefte?",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "6 Hefte kosten 24 Euro. Was kosten 10 Hefte?",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 4 km brauchst du 24 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 5 kg 6 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "1,2"
+        },
+        {
+          "text": "1.2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "7 Hefte kosten 21 Euro. Was kosten 10 Hefte?",
+      "answers": [
+        {
+          "text": "30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 5 kg 7 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "1,4"
+        },
+        {
+          "text": "1.4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "5 Hefte kosten 15 Euro. Was kosten 8 Hefte?",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "5 Hefte kosten 20 Euro. Was kosten 7 Hefte?",
+      "answers": [
+        {
+          "text": "28"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 9 km brauchst du 36 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 2 kg 8 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "6 Hefte kosten 18 Euro. Was kosten 10 Hefte?",
+      "answers": [
+        {
+          "text": "30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 3 km brauchst du 15 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 5 kg 4 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "0,8"
+        },
+        {
+          "text": "0.8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "5 Hefte kosten 10 Euro. Was kosten 9 Hefte?",
+      "answers": [
+        {
+          "text": "18"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "8 Hefte kosten 32 Euro. Was kosten 12 Hefte?",
+      "answers": [
+        {
+          "text": "48"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 9 km brauchst du 54 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 6 kg 7 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "1,17"
+        },
+        {
+          "text": "1.17"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "3 Hefte kosten 6 Euro. Was kosten 7 Hefte?",
+      "answers": [
+        {
+          "text": "14"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "2 Hefte kosten 8 Euro. Was kosten 6 Hefte?",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 6 km brauchst du 24 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 2 kg 5 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "2,5"
+        },
+        {
+          "text": "2.5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "2 Hefte kosten 8 Euro. Was kosten 7 Hefte?",
+      "answers": [
+        {
+          "text": "28"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "3 Hefte kosten 12 Euro. Was kosten 8 Hefte?",
+      "answers": [
+        {
+          "text": "32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 4 kg 7 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "1,75"
+        },
+        {
+          "text": "1.75"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "8 Hefte kosten 32 Euro. Was kosten 13 Hefte?",
+      "answers": [
+        {
+          "text": "52"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "4 Hefte kosten 12 Euro. Was kosten 8 Hefte?",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 6 km brauchst du 36 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "3 Hefte kosten 6 Euro. Was kosten 5 Hefte?",
+      "answers": [
+        {
+          "text": "10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "3 Hefte kosten 12 Euro. Was kosten 6 Hefte?",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "2 Hefte kosten 4 Euro. Was kosten 6 Hefte?",
+      "answers": [
+        {
+          "text": "12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 3 km brauchst du 18 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 3 kg 5 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "1,67"
+        },
+        {
+          "text": "1.67"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "5 Hefte kosten 10 Euro. Was kosten 10 Hefte?",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 3 kg 3 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "8 Hefte kosten 32 Euro. Was kosten 10 Hefte?",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 2 kg 3 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "1,5"
+        },
+        {
+          "text": "1.5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "5 Hefte kosten 20 Euro. Was kosten 9 Hefte?",
+      "answers": [
+        {
+          "text": "36"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 4 km brauchst du 20 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "5 Hefte kosten 10 Euro. Was kosten 7 Hefte?",
+      "answers": [
+        {
+          "text": "14"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "7 Hefte kosten 28 Euro. Was kosten 9 Hefte?",
+      "answers": [
+        {
+          "text": "36"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 3 kg 6 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 4 kg 6 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "1,5"
+        },
+        {
+          "text": "1.5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "7 Hefte kosten 28 Euro. Was kosten 13 Hefte?",
+      "answers": [
+        {
+          "text": "52"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "3 Hefte kosten 9 Euro. Was kosten 6 Hefte?",
+      "answers": [
+        {
+          "text": "18"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "7 Hefte kosten 21 Euro. Was kosten 9 Hefte?",
+      "answers": [
+        {
+          "text": "27"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "8 Hefte kosten 32 Euro. Was kosten 11 Hefte?",
+      "answers": [
+        {
+          "text": "44"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "2 Hefte kosten 8 Euro. Was kosten 4 Hefte?",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "6 Hefte kosten 12 Euro. Was kosten 12 Hefte?",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "5 Hefte kosten 20 Euro. Was kosten 11 Hefte?",
+      "answers": [
+        {
+          "text": "44"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-3",
+      "text": "Wenn 4 kg 5 Euro kosten, was kosten 1 kg?",
+      "answers": [
+        {
+          "text": "1,25"
+        },
+        {
+          "text": "1.25"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "3 Hefte kosten 12 Euro. Was kosten 7 Hefte?",
+      "answers": [
+        {
+          "text": "28"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "7 Hefte kosten 28 Euro. Was kosten 11 Hefte?",
+      "answers": [
+        {
+          "text": "44"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "6 Hefte kosten 18 Euro. Was kosten 9 Hefte?",
+      "answers": [
+        {
+          "text": "27"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "4 Hefte kosten 8 Euro. Was kosten 9 Hefte?",
+      "answers": [
+        {
+          "text": "18"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "8 Hefte kosten 32 Euro. Was kosten 14 Hefte?",
+      "answers": [
+        {
+          "text": "56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "6 Hefte kosten 12 Euro. Was kosten 10 Hefte?",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 5 km brauchst du 30 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-1",
+      "text": "4 Hefte kosten 8 Euro. Was kosten 8 Hefte?",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A14-2",
+      "text": "Fuer 7 km brauchst du 35 min. Wie lange fuer 1 km?",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    }
+  ]
+}

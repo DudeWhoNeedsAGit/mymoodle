@@ -1,0 +1,1102 @@
+{
+  "questions": [
+    {
+      "type": "shortanswer",
+      "name": "A4-1",
+      "text": "Wandle 2 km in Meter um.",
+      "answers": [
+        {
+          "text": "2000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 609 g in kg um.",
+      "answers": [
+        {
+          "text": "0,61"
+        },
+        {
+          "text": "0.61"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 27 min?",
+      "answers": [
+        {
+          "text": "207"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-1",
+      "text": "Wandle 4 km in Meter um.",
+      "answers": [
+        {
+          "text": "4000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 3857 g in kg um.",
+      "answers": [
+        {
+          "text": "3,86"
+        },
+        {
+          "text": "3.86"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 1 h 16 min?",
+      "answers": [
+        {
+          "text": "76"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-1",
+      "text": "Wandle 9 km in Meter um.",
+      "answers": [
+        {
+          "text": "9000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 1624 g in kg um.",
+      "answers": [
+        {
+          "text": "1,62"
+        },
+        {
+          "text": "1.62"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 37 min?",
+      "answers": [
+        {
+          "text": "217"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-1",
+      "text": "Wandle 1 km in Meter um.",
+      "answers": [
+        {
+          "text": "1000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 688 g in kg um.",
+      "answers": [
+        {
+          "text": "0,69"
+        },
+        {
+          "text": "0.69"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 1 h 23 min?",
+      "answers": [
+        {
+          "text": "83"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 8479 g in kg um.",
+      "answers": [
+        {
+          "text": "8,48"
+        },
+        {
+          "text": "8.48"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 11 min?",
+      "answers": [
+        {
+          "text": "191"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 3457 g in kg um.",
+      "answers": [
+        {
+          "text": "3,46"
+        },
+        {
+          "text": "3.46"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 44 min?",
+      "answers": [
+        {
+          "text": "224"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-1",
+      "text": "Wandle 7 km in Meter um.",
+      "answers": [
+        {
+          "text": "7000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 3811 g in kg um.",
+      "answers": [
+        {
+          "text": "3,81"
+        },
+        {
+          "text": "3.81"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 2 h 47 min?",
+      "answers": [
+        {
+          "text": "167"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-1",
+      "text": "Wandle 5 km in Meter um.",
+      "answers": [
+        {
+          "text": "5000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 306 g in kg um.",
+      "answers": [
+        {
+          "text": "0,31"
+        },
+        {
+          "text": "0.31"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 1 h 37 min?",
+      "answers": [
+        {
+          "text": "97"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-1",
+      "text": "Wandle 6 km in Meter um.",
+      "answers": [
+        {
+          "text": "6000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 4752 g in kg um.",
+      "answers": [
+        {
+          "text": "4,75"
+        },
+        {
+          "text": "4.75"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 1874 g in kg um.",
+      "answers": [
+        {
+          "text": "1,87"
+        },
+        {
+          "text": "1.87"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 1 h 34 min?",
+      "answers": [
+        {
+          "text": "94"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 6081 g in kg um.",
+      "answers": [
+        {
+          "text": "6,08"
+        },
+        {
+          "text": "6.08"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 2 h 48 min?",
+      "answers": [
+        {
+          "text": "168"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 911 g in kg um.",
+      "answers": [
+        {
+          "text": "0,91"
+        },
+        {
+          "text": "0.91"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 39 min?",
+      "answers": [
+        {
+          "text": "219"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 2245 g in kg um.",
+      "answers": [
+        {
+          "text": "2,25"
+        },
+        {
+          "text": "2.25"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 2 h 15 min?",
+      "answers": [
+        {
+          "text": "135"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 5003 g in kg um.",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 49 min?",
+      "answers": [
+        {
+          "text": "229"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 3350 g in kg um.",
+      "answers": [
+        {
+          "text": "3,35"
+        },
+        {
+          "text": "3.35"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 14 min?",
+      "answers": [
+        {
+          "text": "194"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 3933 g in kg um.",
+      "answers": [
+        {
+          "text": "3,93"
+        },
+        {
+          "text": "3.93"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 1854 g in kg um.",
+      "answers": [
+        {
+          "text": "1,85"
+        },
+        {
+          "text": "1.85"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 2 h 27 min?",
+      "answers": [
+        {
+          "text": "147"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-1",
+      "text": "Wandle 8 km in Meter um.",
+      "answers": [
+        {
+          "text": "8000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 6177 g in kg um.",
+      "answers": [
+        {
+          "text": "6,18"
+        },
+        {
+          "text": "6.18"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 1 h 33 min?",
+      "answers": [
+        {
+          "text": "93"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 3632 g in kg um.",
+      "answers": [
+        {
+          "text": "3,63"
+        },
+        {
+          "text": "3.63"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 3003 g in kg um.",
+      "answers": [
+        {
+          "text": "3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 25 min?",
+      "answers": [
+        {
+          "text": "205"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-1",
+      "text": "Wandle 3 km in Meter um.",
+      "answers": [
+        {
+          "text": "3000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 7773 g in kg um.",
+      "answers": [
+        {
+          "text": "7,77"
+        },
+        {
+          "text": "7.77"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 3798 g in kg um.",
+      "answers": [
+        {
+          "text": "3,8"
+        },
+        {
+          "text": "3.8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 30 min?",
+      "answers": [
+        {
+          "text": "210"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 3952 g in kg um.",
+      "answers": [
+        {
+          "text": "3,95"
+        },
+        {
+          "text": "3.95"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 1 h 30 min?",
+      "answers": [
+        {
+          "text": "90"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 4586 g in kg um.",
+      "answers": [
+        {
+          "text": "4,59"
+        },
+        {
+          "text": "4.59"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 3683 g in kg um.",
+      "answers": [
+        {
+          "text": "3,68"
+        },
+        {
+          "text": "3.68"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 41 min?",
+      "answers": [
+        {
+          "text": "221"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 7717 g in kg um.",
+      "answers": [
+        {
+          "text": "7,72"
+        },
+        {
+          "text": "7.72"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 1 h 26 min?",
+      "answers": [
+        {
+          "text": "86"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 4240 g in kg um.",
+      "answers": [
+        {
+          "text": "4,24"
+        },
+        {
+          "text": "4.24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 45 min?",
+      "answers": [
+        {
+          "text": "225"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 4504 g in kg um.",
+      "answers": [
+        {
+          "text": "4,5"
+        },
+        {
+          "text": "4.5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 47 min?",
+      "answers": [
+        {
+          "text": "227"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 6743 g in kg um.",
+      "answers": [
+        {
+          "text": "6,74"
+        },
+        {
+          "text": "6.74"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 2 h 24 min?",
+      "answers": [
+        {
+          "text": "144"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 8548 g in kg um.",
+      "answers": [
+        {
+          "text": "8,55"
+        },
+        {
+          "text": "8.55"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 1996 g in kg um.",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 1 h 50 min?",
+      "answers": [
+        {
+          "text": "110"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 7116 g in kg um.",
+      "answers": [
+        {
+          "text": "7,12"
+        },
+        {
+          "text": "7.12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 6452 g in kg um.",
+      "answers": [
+        {
+          "text": "6,45"
+        },
+        {
+          "text": "6.45"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 4319 g in kg um.",
+      "answers": [
+        {
+          "text": "4,32"
+        },
+        {
+          "text": "4.32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 10 min?",
+      "answers": [
+        {
+          "text": "190"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 8997 g in kg um.",
+      "answers": [
+        {
+          "text": "9"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 2 h 31 min?",
+      "answers": [
+        {
+          "text": "151"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 5008 g in kg um.",
+      "answers": [
+        {
+          "text": "5,01"
+        },
+        {
+          "text": "5.01"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 2 h 20 min?",
+      "answers": [
+        {
+          "text": "140"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 253 g in kg um.",
+      "answers": [
+        {
+          "text": "0,25"
+        },
+        {
+          "text": "0.25"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 26 min?",
+      "answers": [
+        {
+          "text": "206"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 3127 g in kg um.",
+      "answers": [
+        {
+          "text": "3,13"
+        },
+        {
+          "text": "3.13"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 16 min?",
+      "answers": [
+        {
+          "text": "196"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 8517 g in kg um.",
+      "answers": [
+        {
+          "text": "8,52"
+        },
+        {
+          "text": "8.52"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 22 min?",
+      "answers": [
+        {
+          "text": "202"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 6326 g in kg um.",
+      "answers": [
+        {
+          "text": "6,33"
+        },
+        {
+          "text": "6.33"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 1 h 44 min?",
+      "answers": [
+        {
+          "text": "104"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 209 g in kg um.",
+      "answers": [
+        {
+          "text": "0,21"
+        },
+        {
+          "text": "0.21"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 519 g in kg um.",
+      "answers": [
+        {
+          "text": "0,52"
+        },
+        {
+          "text": "0.52"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 4123 g in kg um.",
+      "answers": [
+        {
+          "text": "4,12"
+        },
+        {
+          "text": "4.12"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 1 h 25 min?",
+      "answers": [
+        {
+          "text": "85"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 1603 g in kg um.",
+      "answers": [
+        {
+          "text": "1,6"
+        },
+        {
+          "text": "1.6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 8927 g in kg um.",
+      "answers": [
+        {
+          "text": "8,93"
+        },
+        {
+          "text": "8.93"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 1 h 18 min?",
+      "answers": [
+        {
+          "text": "78"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 2905 g in kg um.",
+      "answers": [
+        {
+          "text": "2,9"
+        },
+        {
+          "text": "2.9"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 2 h 43 min?",
+      "answers": [
+        {
+          "text": "163"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 3670 g in kg um.",
+      "answers": [
+        {
+          "text": "3,67"
+        },
+        {
+          "text": "3.67"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 6737 g in kg um.",
+      "answers": [
+        {
+          "text": "6,74"
+        },
+        {
+          "text": "6.74"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 3 h 33 min?",
+      "answers": [
+        {
+          "text": "213"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 8679 g in kg um.",
+      "answers": [
+        {
+          "text": "8,68"
+        },
+        {
+          "text": "8.68"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-3",
+      "text": "Wie viele Minuten sind 2 h 17 min?",
+      "answers": [
+        {
+          "text": "137"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A4-2",
+      "text": "Wandle 3881 g in kg um.",
+      "answers": [
+        {
+          "text": "3,88"
+        },
+        {
+          "text": "3.88"
+        }
+      ]
+    }
+  ]
+}

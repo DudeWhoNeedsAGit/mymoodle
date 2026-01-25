@@ -1,0 +1,2023 @@
+{
+  "questions": [
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 150 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 1
+        },
+        {
+          "text": "spitz",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B7-2",
+      "text": "Wie gross ist ein rechter Winkel?",
+      "answers": [
+        {
+          "text": "90"
+        },
+        {
+          "text": "90 Grad"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B7-3",
+      "text": "Ein spitzer Winkel ist kleiner als 90 Grad.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 45 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 90 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "spitz",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 120 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "spitz",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 45 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 90 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "spitz",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 45 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B7-3",
+      "text": "Ein spitzer Winkel ist kleiner als 90 Grad.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 90 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "spitz",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 90 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "spitz",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 45 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 45 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B7-3",
+      "text": "Ein spitzer Winkel ist kleiner als 90 Grad.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B7-3",
+      "text": "Ein spitzer Winkel ist kleiner als 90 Grad.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "B7-2",
+      "text": "Wie gross ist ein rechter Winkel?",
+      "answers": [
+        {
+          "text": "90"
+        },
+        {
+          "text": "90 Grad"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 150 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 1
+        },
+        {
+          "text": "spitz",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B7-3",
+      "text": "Ein spitzer Winkel ist kleiner als 90 Grad.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 90 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "spitz",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B7-3",
+      "text": "Ein spitzer Winkel ist kleiner als 90 Grad.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 90 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "spitz",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 90 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "spitz",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B7-3",
+      "text": "Ein spitzer Winkel ist kleiner als 90 Grad.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 120 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "spitz",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 150 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 1
+        },
+        {
+          "text": "spitz",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 45 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 45 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B7-3",
+      "text": "Ein spitzer Winkel ist kleiner als 90 Grad.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B7-3",
+      "text": "Ein spitzer Winkel ist kleiner als 90 Grad.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B7-3",
+      "text": "Ein spitzer Winkel ist kleiner als 90 Grad.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 150 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 1
+        },
+        {
+          "text": "spitz",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B7-3",
+      "text": "Ein spitzer Winkel ist kleiner als 90 Grad.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 90 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "spitz",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B7-2",
+      "text": "Wie gross ist ein rechter Winkel?",
+      "answers": [
+        {
+          "text": "90"
+        },
+        {
+          "text": "90 Grad"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 90 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "spitz",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 45 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 120 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "spitz",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 45 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 120 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "spitz",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B7-3",
+      "text": "Ein spitzer Winkel ist kleiner als 90 Grad.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 45 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B7-3",
+      "text": "Ein spitzer Winkel ist kleiner als 90 Grad.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 90 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "recht",
+          "fraction": 1
+        },
+        {
+          "text": "spitz",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B7-3",
+      "text": "Ein spitzer Winkel ist kleiner als 90 Grad.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 60 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 30 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 0
+        },
+        {
+          "text": "spitz",
+          "fraction": 1
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B7-1",
+      "text": "Ein Winkel mit 120 Grad ist ...",
+      "single": true,
+      "answers": [
+        {
+          "text": "spitz",
+          "fraction": 0
+        },
+        {
+          "text": "stumpf",
+          "fraction": 1
+        },
+        {
+          "text": "recht",
+          "fraction": 0
+        },
+        {
+          "text": "gestreckt",
+          "fraction": 0
+        }
+      ]
+    }
+  ]
+}

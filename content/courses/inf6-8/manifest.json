@@ -1,0 +1,39 @@
+{
+  "import": {
+    "set_completion": "quiz,assign,book,page,forum,label",
+    "quiz_gradepass": 2,
+    "assign_grademax": 10,
+    "assign_gradepass": 2,
+    "clean_duplicate_answers": 1
+  },
+  "course": {
+    "fullname": "Informatik Grundlagen (Klasse 6-8)",
+    "shortname": "INF6-8",
+    "categoryid": 1,
+    "summaryfile": "/content/courses/inf6-8/course.md",
+    "format": "topics",
+    "numsections": 1
+  },
+  "sections": [
+    {
+      "number": 1,
+      "name": "Lektion 1: Was ist Informatik?",
+      "summaryfile": "/content/courses/inf6-8/sections/01-was-ist-informatik.md",
+      "book": "lektion-1"
+    }
+  ],
+  "books": [
+    {
+      "slug": "lektion-1",
+      "name": "Lektion 1: Was ist Informatik?",
+      "introfile": "/content/courses/inf6-8/books/lektion-1/intro.md",
+      "chapters": [
+        {
+          "title": "Ziele",
+          "file": "/content/courses/inf6-8/books/lektion-1/01-ziele.md",
+          "subchapter": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+- Ich nenne drei KI-Tools für Bilder oder Videos.
+- Ich formuliere einen Prompt mit Stil, Szene und Details.
+- Ich erkenne Deepfake-Fehler und erkläre den Safe-Use-Check.

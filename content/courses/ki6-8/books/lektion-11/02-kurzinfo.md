@@ -1,0 +1,1 @@
+KI-Chips brauchen extreme Präzision. Der Schlüssel: EUV-Lithografie von ASML. Superschwaches violettes Licht „druckt“ winzige Muster auf Silizium. Ohne ASML gäbe es keine 3 nm- oder 2 nm-Chips für NVIDIA-GPUs oder AI-Training.

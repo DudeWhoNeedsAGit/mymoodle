@@ -1,0 +1,3 @@
+- Ich nenne drei Tools mit IDE-Support.
+- Ich generiere oder debugge Code mit einem Tool.
+- Ich prüfe Ergebnisse und finde eigene Fehler.

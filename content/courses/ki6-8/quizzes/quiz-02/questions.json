@@ -1,0 +1,159 @@
+{
+  "questions": [
+    {
+      "type": "multichoice",
+      "name": "Vorhersage",
+      "text": "Was macht Text-KI hauptsaechlich?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Sie sagt das naechste Wort voraus",
+          "fraction": 1
+        },
+        {
+          "text": "Sie sucht immer live im Internet",
+          "fraction": 0
+        },
+        {
+          "text": "Sie fragt Menschen im Hintergrund",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Token",
+      "text": "Woraus wird Text fuer die KI zerlegt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "In kleinere Einheiten (Token)",
+          "fraction": 1
+        },
+        {
+          "text": "In Bilder",
+          "fraction": 0
+        },
+        {
+          "text": "In Tonspuren",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Kontext",
+      "text": "Was beeinflusst die Antwort der Text-KI?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Prompt und Chat-Kontext",
+          "fraction": 1
+        },
+        {
+          "text": "Nur der letzte Buchstabe",
+          "fraction": 0
+        },
+        {
+          "text": "Nur der Nutzername",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Wissen",
+      "text": "Warum klingt Text-KI oft sicher, kann aber falsch sein?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Sie erzeugt plausible Antworten, kein Wissen",
+          "fraction": 1
+        },
+        {
+          "text": "Sie prueft jede Antwort in Echtzeit",
+          "fraction": 0
+        },
+        {
+          "text": "Sie kennt jede Quelle",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Training",
+      "text": "Womit wird Text-KI trainiert?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Mit vielen Textbeispielen",
+          "fraction": 1
+        },
+        {
+          "text": "Mit Handzeichnungen",
+          "fraction": 0
+        },
+        {
+          "text": "Mit Zufallszahlen",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Beispiel",
+      "text": "Welches Beispiel passt zur Wortvorhersage?",
+      "single": true,
+      "answers": [
+        {
+          "text": "\"Die Hauptstadt von Frankreich ist\" -> \"Paris\"",
+          "fraction": 1
+        },
+        {
+          "text": "\"2+2\" -> \"4\" als feste Regel",
+          "fraction": 0
+        },
+        {
+          "text": "\"Wasser ist nass\" -> Kameraaufnahme",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "Internet",
+      "text": "Text-KI sucht standardmaessig live im Internet.",
+      "answer": false
+    },
+    {
+      "type": "truefalse",
+      "name": "Kontext wirkt",
+      "text": "Der Chat-Verlauf kann die Antwort beeinflussen.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "Fehlergrund",
+      "text": "Nenne einen Grund, warum Text-KI falsche Fakten liefern kann.",
+      "answers": [
+        {
+          "text": "Sie sagt Wahrscheinlichkeiten voraus"
+        },
+        {
+          "text": "Training enthaelt Fehler"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "Token",
+      "text": "Wie heissen die kleinen Texteinheiten bei Text-KI?",
+      "answers": [
+        {
+          "text": "Token"
+        }
+      ]
+    }
+  ]
+}

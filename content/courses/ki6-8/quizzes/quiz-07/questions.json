@@ -1,0 +1,165 @@
+{
+  "questions": [
+    {
+      "type": "multichoice",
+      "name": "Kriterium",
+      "text": "Welches ist ein gutes Vergleichskriterium fuer KI-Tools?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Datenschutz",
+          "fraction": 1
+        },
+        {
+          "text": "Schriftart im Browser",
+          "fraction": 0
+        },
+        {
+          "text": "Lieblingsfarbe",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Transparenz",
+      "text": "Warum ist Transparenz wichtig?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Man kann Quellen und Hinweise pruefen",
+          "fraction": 1
+        },
+        {
+          "text": "Man sieht nur das Logo",
+          "fraction": 0
+        },
+        {
+          "text": "Sie macht KI schneller",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Genauigkeit",
+      "text": "Welches Kriterium passt zu Faktenfragen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Genauigkeit der Antworten",
+          "fraction": 1
+        },
+        {
+          "text": "Anzahl der Emojis",
+          "fraction": 0
+        },
+        {
+          "text": "Hintergrundfarbe",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Bedienung",
+      "text": "Warum ist Bedienbarkeit ein Kriterium?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Das Tool muss altersangemessen nutzbar sein",
+          "fraction": 1
+        },
+        {
+          "text": "Das Tool muss schwer zu finden sein",
+          "fraction": 0
+        },
+        {
+          "text": "Das Tool muss nur fuer Experten sein",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Quellen",
+      "text": "Was hilft bei der Bewertung von Antworten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Quellen oder Hinweise",
+          "fraction": 1
+        },
+        {
+          "text": "Nur die Laenge",
+          "fraction": 0
+        },
+        {
+          "text": "Nur die Schriftgroesse",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Datenschutz",
+      "text": "Welches Kriterium betrifft den Schutz der Daten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Datenschutz und Nutzungsbedingungen",
+          "fraction": 1
+        },
+        {
+          "text": "Farben im Logo",
+          "fraction": 0
+        },
+        {
+          "text": "Wetter",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "Vergleich",
+      "text": "Man sollte KI-Tools nach Kriterien vergleichen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "Alles gleich",
+      "text": "Alle KI-Tools liefern immer gleiche Qualitaet.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "Nenne Kriterium",
+      "text": "Nenne ein Vergleichskriterium.",
+      "answers": [
+        {
+          "text": "Datenschutz"
+        },
+        {
+          "text": "Genauigkeit"
+        },
+        {
+          "text": "Transparenz"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "Wichtigstes",
+      "text": "Nenne ein Kriterium, das dir wichtig ist.",
+      "answers": [
+        {
+          "text": "Datenschutz"
+        },
+        {
+          "text": "Genauigkeit"
+        }
+      ]
+    }
+  ]
+}

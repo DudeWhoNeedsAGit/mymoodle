@@ -1,0 +1,960 @@
+{
+  "questions": [
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 73 Grad und 76 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "31"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-2",
+      "text": "Wie gross ist die Winkelsumme im Viereck?",
+      "answers": [
+        {
+          "text": "360"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B8-3",
+      "text": "Ein gleichseitiges Dreieck hat drei gleiche Winkel.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 37 Grad und 61 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "82"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 63 Grad und 52 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "65"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 40 Grad und 39 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "101"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 37 Grad und 35 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "108"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 53 Grad und 76 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "51"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 65 Grad und 58 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "57"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 35 Grad und 65 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "80"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 47 Grad und 50 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "83"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 40 Grad und 43 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "97"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 53 Grad und 72 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "55"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 47 Grad und 77 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 41 Grad und 57 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "82"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 62 Grad und 59 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "59"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 46 Grad und 47 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "87"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 73 Grad und 71 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "36"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 73 Grad und 61 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "46"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 33 Grad und 37 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "110"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 61 Grad und 42 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "77"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 71 Grad und 40 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "69"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 71 Grad und 73 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "36"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 31 Grad und 74 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "75"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 63 Grad und 56 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "61"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 80 Grad und 51 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "49"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 77 Grad und 39 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "64"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 44 Grad und 58 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "78"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 59 Grad und 58 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "63"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 38 Grad und 66 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "76"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 57 Grad und 55 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "68"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 73 Grad und 50 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "57"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 56 Grad und 42 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "82"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 42 Grad und 59 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "79"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 30 Grad und 37 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "113"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 47 Grad und 33 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "100"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 71 Grad und 32 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "77"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 78 Grad und 70 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 74 Grad und 52 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "54"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 39 Grad und 58 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "83"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 64 Grad und 34 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "82"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 31 Grad und 53 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "96"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 50 Grad und 71 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "59"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 63 Grad und 72 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "45"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 32 Grad und 32 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "116"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 31 Grad und 39 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "110"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 60 Grad und 73 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "47"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 41 Grad und 76 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "63"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 38 Grad und 34 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "108"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 49 Grad und 41 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "90"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 50 Grad und 59 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "71"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 72 Grad und 42 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "66"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 37 Grad und 57 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "86"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 31 Grad und 68 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "81"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 49 Grad und 44 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "87"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 66 Grad und 74 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 80 Grad und 37 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "63"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 79 Grad und 43 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "58"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 78 Grad und 55 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "47"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 63 Grad und 70 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "47"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 74 Grad und 35 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "71"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 61 Grad und 40 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "79"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 32 Grad und 42 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "106"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 37 Grad und 42 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "101"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 54 Grad und 69 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "57"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 52 Grad und 52 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "76"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 75 Grad und 39 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "66"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 63 Grad und 79 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "38"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 55 Grad und 41 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 76 Grad und 31 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "73"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 68 Grad und 71 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "41"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 41 Grad und 66 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "73"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 76 Grad und 70 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "34"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 61 Grad und 80 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "39"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 45 Grad und 52 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "83"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 38 Grad und 76 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "66"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 53 Grad und 69 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "58"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 52 Grad und 72 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 73 Grad und 43 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "64"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 45 Grad und 39 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "96"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 70 Grad und 74 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "36"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 79 Grad und 58 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "43"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 44 Grad und 74 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "62"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 69 Grad und 42 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "69"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 63 Grad und 68 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "49"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 68 Grad und 41 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "71"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 30 Grad und 48 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "102"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 53 Grad und 60 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "67"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 74 Grad und 74 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 80 Grad und 44 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 80 Grad und 52 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "48"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 44 Grad und 38 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "98"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 44 Grad und 57 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "79"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 57 Grad und 35 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "88"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 62 Grad und 52 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "66"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B8-1",
+      "text": "In einem Dreieck sind zwei Winkel 32 Grad und 60 Grad. Wie gross ist der dritte Winkel?",
+      "answers": [
+        {
+          "text": "88"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1318 @@
+{
+  "questions": [
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-3",
+      "text": "Welche Figur ist achsensymmetrisch?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Zickzacklinie",
+          "fraction": 0
+        },
+        {
+          "text": "unregelmaessiges Vieleck",
+          "fraction": 0
+        },
+        {
+          "text": "Schmetterling",
+          "fraction": 1
+        },
+        {
+          "text": "Wolke",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-3",
+      "text": "Welche Figur ist achsensymmetrisch?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Zickzacklinie",
+          "fraction": 0
+        },
+        {
+          "text": "unregelmaessiges Vieleck",
+          "fraction": 0
+        },
+        {
+          "text": "Schmetterling",
+          "fraction": 1
+        },
+        {
+          "text": "Wolke",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-3",
+      "text": "Welche Figur ist achsensymmetrisch?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Zickzacklinie",
+          "fraction": 0
+        },
+        {
+          "text": "unregelmaessiges Vieleck",
+          "fraction": 0
+        },
+        {
+          "text": "Schmetterling",
+          "fraction": 1
+        },
+        {
+          "text": "Wolke",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-3",
+      "text": "Welche Figur ist achsensymmetrisch?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Zickzacklinie",
+          "fraction": 0
+        },
+        {
+          "text": "unregelmaessiges Vieleck",
+          "fraction": 0
+        },
+        {
+          "text": "Schmetterling",
+          "fraction": 1
+        },
+        {
+          "text": "Wolke",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-3",
+      "text": "Welche Figur ist achsensymmetrisch?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Zickzacklinie",
+          "fraction": 0
+        },
+        {
+          "text": "unregelmaessiges Vieleck",
+          "fraction": 0
+        },
+        {
+          "text": "Schmetterling",
+          "fraction": 1
+        },
+        {
+          "text": "Wolke",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "B1-2",
+      "text": "Ein Rechteck hat zwei Symmetrieachsen.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B1-1",
+      "text": "Wie viele Symmetrieachsen hat ein Quadrat?",
+      "single": true,
+      "answers": [
+        {
+          "text": "2",
+          "fraction": 0
+        },
+        {
+          "text": "1",
+          "fraction": 0
+        },
+        {
+          "text": "3",
+          "fraction": 0
+        },
+        {
+          "text": "4",
+          "fraction": 1
+        }
+      ]
+    }
+  ]
+}

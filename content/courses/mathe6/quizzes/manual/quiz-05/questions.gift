@@ -1,0 +1,52 @@
+
+// ==========================================================
+// LEKTION 05: ZAHLVERSTÄNDNIS (GANZE ZAHLEN)
+// ==========================================================
+
+::L05_Q01:: Welche Zahl liegt weiter links auf dem Zahlenstrahl: -5 oder -2? {=-5}
+
+::L05_Q02:: Was ist der Betrag von -12? {=12}
+
+::L05_Q03:: Welche Temperatur ist kälter: -8°C oder -10°C? {=-10°C}
+
+::L05_Q04:: Was ist die Gegenzahl von 7? {=-7}
+
+::L05_Q05:: Liegt -3 rechts oder links von 0? {=links}
+
+::L05_Q06:: Welche Ganze Zahl liegt genau zwischen -2 und 2? {=0}
+
+::L05_Q07:: Ist -15 > -10? {FALSE}
+
+::L05_Q08:: Notiere die Zahl: 5 Einheiten unter Null. {=-5}
+
+::L05_Q09:: Was ist der Betrag von 0? {=0}
+
+::L05_Q10:: Welche Zahl ist der Nachfolger von -1? {=0}
+
+::L05_Q11:: Welche Zahl ist der Vorgänger von -1? {=-2}
+
+::L05_Q12:: Ordne: -5, 2, 0, -1 (kleinstes zuerst). {=-5 < -1 < 0 < 2}
+
+::L05_Q13:: Wie nennt man die Menge der natürlichen Zahlen plus ihre Gegenzahlen? {=Ganze Zahlen}
+
+::L05_Q14:: Hat -4 einen größeren Betrag als 3? {TRUE}
+
+::L05_Q15:: Wie viele Einheiten ist -7 von der Null entfernt? {=7}
+
+::L05_Q16:: Welche Zahl ist die Gegenzahl von -100? {=100}
+
+::L05_Q17:: Kann ein Betrag negativ sein? {FALSE}
+
+::L05_Q18:: Schreibe als Ganze Zahl: 200 € Schulden. {=-200}
+
+::L05_Q19:: Schreibe als Ganze Zahl: 3000 m über dem Meeresspiegel. {=3000}
+
+::L05_Q20:: Was ist größer: -1000 oder 1? {=1}
+
+::L05_Q21:: Welche Zahlen haben den Betrag 5? {=-5 und 5}
+
+::L05_Q22:: Ist jede natürliche Zahl auch eine ganze Zahl? {TRUE}
+
+::L05_Q23:: Wo befinden sich negative Zahlen am Thermometer? {=unter Null}
+
+::L05_Q24:: Wie viel Grad Unterschied sind zwischen -2°C und +3°C? {=5}

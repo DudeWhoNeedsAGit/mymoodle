@@ -1,0 +1,184 @@
+Lektion 9: Lektion 9: KI-Tools für Bilder und Videos
+Lernziele (SMART)
+
+Ich nenne mindestens drei gängige Tools für Bild- und Video-Generierung.
+Ich formuliere einen Prompt für ein Bild oder Video und erkläre, warum er gut ist.
+Ich teste ein Tool sicher und prüfe das Ergebnis auf Fairness.
+
+[Moodle Page] Einstieg: KI malt und filmt
+KI kann Bilder und Videos aus Text erzeugen – cool für Stories oder Präsentationen. Aber achte auf Datenschutz und dass es nicht täuscht.
+[Moodle Page] Kerninhalt: Gängige Tools
+
+Bilder: Grok Image (xAI, kostenlos), DALL-E (OpenAI, in ChatGPT), Midjourney (Discord-basiert), Adobe Firefly (sicher für Kreatives), Google's Gemini (einfach im Browser).
+Videos: Runway (einfache Clips), Pika Labs (schnell und kostenlos), Luma AI (realistische Szenen), OpenAI Sora (hochwertig, aber limitiert).
+Tipps: Starte mit kostenlosen Versionen, lade keine persönlichen Fotos hoch, prüfe auf Bias (z.B. Stereotype in Gesichtern).
+
+[Moodle Page] Beispiele und Anleitungen
+Bild-Beispiel mit Grok: Prompt "Zeichne einen roten Drachen, der über eine Burg fliegt, im Cartoon-Stil für Kinder." – Warum gut: Beschreibt Stil, Szene, Zielgruppe.
+Video-Beispiel mit Pika: Prompt "Ein Hund rennt durch einen Park, 10 Sekunden, realistisch." – Starte in ihrem Web-Tool: Registriere dich (mit Schul-Email), tippe Prompt, generiere.
+World-Class-Example: Für Midjourney: "/imagine prompt: Ein futuristisches Auto rast durch eine Stadt bei Nacht, cyberpunk-Stil, detailliert." – Erzeugt epische Bilder; teste in Discord-Server.
+[Moodle Page] Optional: Transfer
+Generiere ein Bild zu einem Schulthema (z.B. Geschichte) und teile es (anonymisiert).
+[Forum]
+Welches Tool hast du ausprobiert? Beschreibe dein Ergebnis und einen Tipp.
+[Assignment]
+Erstelle ein Bild oder kurzes Video mit einem Tool. Gib den Prompt an, das Ergebnis (Link oder Beschreibung) und warum es fair ist.
+Buch: Lektion 9: KI-Tools für Bilder und Videos
+Hier checkst du Tools, die aus Text Bilder oder Videos machen. Du lernst, gute Prompts zu bauen und sicher zu nutzen.
+Ziele
+
+Ich nenne drei Tools für Bilder/Videos.
+Ich baue einen Prompt mit Details (Stil, Länge, Szene).
+Ich prüfe Generiertes auf Fehler oder Bias.
+
+Kurzinfo
+Tools lernen aus Bildern/Videos und erzeugen Neues. Aber sie können Deepfakes machen – immer prüfen!
+Beispiele
+Bild-Tools
+
+Grok: Prompt "Ein Baumhaus im Wald, Abenteuer-Stil." – Kostenlos, schnell.
+DALL-E: In ChatGPT: "Generiere ein Bild von einem Roboter, der malt."
+Video-Tools
+Pika: Prompt "Ein Vogel fliegt über Berge, 5 Sekunden."
+Runway: "Ein Auto fährt durch Regen, actionreich."
+
+Ablauf (60 Min)
+0-5: Einstieg - Welche Bilder/Videos hast du von KI gesehen?
+5-20: Input - Tools vorstellen, Prompts bauen.
+20-40: Übung - Eigenes Bild/Video generieren.
+40-50: Diskussion - Fairness checken.
+50-55: Mini-Quiz.
+55-60: Abschluss - Tipps sichern.
+Arbeitsblatt
+
+Nenne zwei Bild-Tools und ein Video-Tool.
+Schreibe einen Prompt für ein Video.
+Warum Datenschutz bei Bildern wichtig?
+
+Mini-Quiz
+
+MC: Welches Tool ist für Videos? A) DALL-E B) Pika C) Taschenrechner (B)
+Short Answer: Nenne einen guten Prompt-Baustein.
+
+Lektion 10: Lektion 10: KI-Hilfe beim Programmieren
+Lernziele (SMART)
+
+Ich nenne mindestens drei KI-Tools für Code-Hilfe mit IDE-Integration.
+Ich nutze ein Tool, um einfachen Code zu generieren oder zu debuggen.
+Ich erkläre, warum man Code immer selbst prüft.
+
+[Moodle Page] Einstieg: KI als Code-Buddy
+KI hilft beim Programmieren – erklärt Code, fixxt Fehler, schlägt vor. Gut für Anfänger, aber du bleibst der Boss.
+[Moodle Page] Kerninhalt: Gängige Tools
+
+GitHub Copilot (in VS Code: Autovervollständigung, Chat für Erklärungen).
+Cursor (IDE mit Claude AI: Ganzer Code schreiben, refactoren).
+Gemini Code Assist (Google: Integriert in Android Studio oder Browser).
+PlayCode AI (einfach online, für Web-Code).
+Augment Code (für komplexe Projekte, aber basic starten).
+Tipps: Installiere VS Code (kostenlos), aktiviere Copilot (mit GitHub-Account), teste in sicheren Umgebungen.
+
+[Moodle Page] Beispiele und Anleitungen
+Einfaches Beispiel mit Copilot: In VS Code tippe "Schreibe eine Funktion, die Hallo Welt ausgibt" – KI spuckt Code aus.
+World-Class-Example: Cursor für ein Spiel: Prompt "Baue ein simples Tic-Tac-Toe in Python, mit GUI." – Erzeugt vollen Code; debugge mit "Fix diesen Fehler: Variable undefiniert."
+Anleitung: Lade VS Code runter, installiere Copilot-Extension, logge ein, starte neues File.
+[Moodle Page] Optional: Transfer
+Code ein simples Programm (z.B. Rechner) mit KI-Hilfe.
+[Forum]
+Welchen Code hast du mit KI gemacht? Teile einen Snippet und was du gelernt hast.
+[Assignment]
+Generiere Code für eine Aufgabe (z.B. Liste sortieren). Gib den Prompt, den Code und deine Prüfung an.
+Buch: Lektion 10: KI-Hilfe beim Programmieren
+Diese Lektion zeigt KI-Tools, die Code schreiben oder fixen. Du integrierst sie in IDEs und checkst immer selbst.
+Ziele
+
+Ich nenne drei Tools mit IDE-Support.
+Ich generiere/debugge Code mit einem Tool.
+Ich prüfe Code auf Fehler.
+
+Kurzinfo
+KI lernt aus Code-Repos und schlägt vor, aber kann bugs einbauen – immer testen!
+Beispiele
+Tools
+
+Copilot: In VS Code: "Erkläre diesen Loop."
+Cursor: "Schreibe ein Chatbot-Skript."
+
+Ablauf (60 Min)
+0-5: Einstieg - Hast du schon programmiert?
+5-20: Input - Tools setuppen.
+20-40: Übung - Code bauen.
+40-50: Debug-Session.
+50-55: Mini-Quiz.
+55-60: Abschluss - Warnungen.
+Arbeitsblatt
+
+Nenne zwei IDE-Tools.
+Schreibe einen Code-Prompt.
+Warum Code prüfen?
+
+Mini-Quiz
+
+MC: Welches Tool in VS Code? A) Copilot B) Wecker (A)
+Short Answer: Nenne einen Debug-Prompt.
+
+Lektion 11: Lektion 11: Von Sand zur KI: Deployment und Inference
+Lernziele (SMART)
+
+Ich erkläre in 4 Schritten, wie KI-Chips entstehen.
+Ich nenne Orte, wo Chips gebaut werden, und warum Datencenter wichtig sind.
+Ich unterscheide Training von Inference.
+
+[Moodle Page] Einstieg: KI kommt nicht aus der Luft
+KI braucht Hardware – von Sand bis Server. Wir gucken die Kette an.
+[Moodle Page] Kerninhalt: Die Supply Chain
+
+Silizium-Extraktion: Aus Sand/Quarz gegraben (z.B. in USA, Australien), gereinigt zu purem Silizium.
+Chip-Produktion: In Fabs (Fabriken) zu Wafern verarbeitet. Große Fabs: TSMC (Taiwan, Arizona/USA), Intel (USA, Irland), Samsung (Korea), NVIDIA (Texas/USA mit Partnern).
+Chips in Hardware: In GPUs (z.B. NVIDIA) für Grafikkarten oder Server.
+Datencenter: Riesige Hallen mit Tausenden GPUs (z.B. AWS in USA, Google global) – bauen, kühlen, Strom fressen.
+Training: Modelle lernen aus Daten (braucht massiven Compute, Wochen/Monate).
+Deployment/Inference: Fertiges Model läuft (z.B. in Apps, schnell und effizient).
+
+[Moodle Page] Beispiel
+Von Sand zu ChatGPT: Sand → Silizium → TSMC-Fab in Arizona → NVIDIA-GPU → OpenAI-Datencenter → Du chattest (Inference).
+[Moodle Page] Optional: Transfer
+Zeichne eine einfache Kette für ein KI-Tool.
+[Forum]
+Welcher Schritt überrascht dich? Warum?
+[Assignment]
+Erstelle eine Mindmap oder Liste der Kette. Ergänze einen Ort für Fabs.
+Buch: Lektion 11: Von Sand zur KI: Deployment und Inference
+Hier siehst du, wie KI-Hardware entsteht und läuft – von Rohstoff bis App.
+Ziele
+
+Ich liste 4 Schritte der Chip-Herstellung.
+Ich nenne 3 Fab-Orte.
+Ich erkläre Training vs. Inference.
+
+Kurzinfo
+KI braucht Power: Training frisst Energie, Inference ist der Alltag-Lauf.
+Beispiele
+Kette
+
+Extraktion: Sand abbauen.
+Fabs: TSMC in Taiwan.
+Datencenter: Microsoft Azure.
+
+Ablauf (60 Min)
+0-5: Einstieg - Woher kommt dein Handy-Chip?
+5-25: Input - Kette erklären.
+25-40: Beispiele zeichnen.
+40-50: Training/Inference unterscheiden.
+50-55: Mini-Quiz.
+55-60: Abschluss - Umwelt-Impact (kurz).
+Arbeitsblatt
+
+Was ist Silizium?
+Nenne eine Fab-Stadt.
+Unterschied Training/Inference.
+
+Mini-Quiz
+
+MC: Wo sind viele Fabs? A) Taiwan B) Mond (A)
+Short Answer: Was ist Inference?

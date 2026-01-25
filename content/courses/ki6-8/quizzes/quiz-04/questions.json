@@ -1,0 +1,162 @@
+{
+  "questions": [
+    {
+      "type": "multichoice",
+      "name": "Schritt 1",
+      "text": "Was ist der erste Schritt beim Faktencheck?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Behauptung klar benennen",
+          "fraction": 1
+        },
+        {
+          "text": "Sofort teilen",
+          "fraction": 0
+        },
+        {
+          "text": "Nur eine Quelle nutzen",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Quellenzahl",
+      "text": "Wie viele Quellen sollte man mindestens vergleichen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Zwei",
+          "fraction": 1
+        },
+        {
+          "text": "Eine",
+          "fraction": 0
+        },
+        {
+          "text": "Keine",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Datum",
+      "text": "Warum ist das Datum einer Quelle wichtig?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Es zeigt, ob Infos aktuell sind",
+          "fraction": 1
+        },
+        {
+          "text": "Es sieht schoen aus",
+          "fraction": 0
+        },
+        {
+          "text": "Es ist immer egal",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Autor",
+      "text": "Worauf sollte man bei einer Quelle achten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Autor und Nachweise",
+          "fraction": 1
+        },
+        {
+          "text": "Nur bunte Bilder",
+          "fraction": 0
+        },
+        {
+          "text": "Nur die Ueberschrift",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Fehlerquelle",
+      "text": "Warum kann KI falsche Fakten liefern?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Sie erzeugt plausible, aber falsche Aussagen",
+          "fraction": 1
+        },
+        {
+          "text": "Sie fragt immer Experten",
+          "fraction": 0
+        },
+        {
+          "text": "Sie prueft alles automatisch",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Check",
+      "text": "Welche Quelle ist fuer einen Faktencheck am besten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Schulbuch oder offizielle Seite",
+          "fraction": 1
+        },
+        {
+          "text": "Beliebiger Kommentar",
+          "fraction": 0
+        },
+        {
+          "text": "Unbekannter Blog ohne Autor",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "Faktencheck",
+      "text": "Ein Faktencheck vergleicht mehrere Quellen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "Nur KI",
+      "text": "Man kann KI-Antworten immer ungeprueft uebernehmen.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "Schritte",
+      "text": "Nenne einen Schritt des Faktenchecks.",
+      "answers": [
+        {
+          "text": "Behauptung benennen"
+        },
+        {
+          "text": "Quellen vergleichen"
+        },
+        {
+          "text": "Datum pruefen"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "Zwei Quellen",
+      "text": "Wie viele Quellen solltest du mindestens nutzen?",
+      "answers": [
+        {
+          "text": "Zwei"
+        }
+      ]
+    }
+  ]
+}

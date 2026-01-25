@@ -1,0 +1,836 @@
+{
+  "questions": [
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 20 + -13.",
+      "answers": [
+        {
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -19 - -3.",
+      "answers": [
+        {
+          "text": "-16"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-3 + -3 ist negativ.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne -12 + -14.",
+      "answers": [
+        {
+          "text": "-26"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne 14 - -15.",
+      "answers": [
+        {
+          "text": "29"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "8 + 3 ist negativ.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne -18 + -19.",
+      "answers": [
+        {
+          "text": "-37"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -15 - -7.",
+      "answers": [
+        {
+          "text": "-8"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-3 + 6 ist negativ.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 18 + -19.",
+      "answers": [
+        {
+          "text": "-1"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne 15 - -8.",
+      "answers": [
+        {
+          "text": "23"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "10 + 7 ist negativ.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 6 + -6.",
+      "answers": [
+        {
+          "text": "0"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne 8 - 17.",
+      "answers": [
+        {
+          "text": "-9"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-2 + -10 ist negativ.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne -10 + 7.",
+      "answers": [
+        {
+          "text": "-3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne 1 - -3.",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-6 + -4 ist negativ.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 1 + -14.",
+      "answers": [
+        {
+          "text": "-13"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -15 - 4.",
+      "answers": [
+        {
+          "text": "-19"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-7 + 1 ist negativ.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 2 + 18.",
+      "answers": [
+        {
+          "text": "20"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -4 - -18.",
+      "answers": [
+        {
+          "text": "14"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "4 + 7 ist negativ.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne -13 + 4.",
+      "answers": [
+        {
+          "text": "-9"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -15 - 15.",
+      "answers": [
+        {
+          "text": "-30"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-1 + 10 ist negativ.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 19 + 3.",
+      "answers": [
+        {
+          "text": "22"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne 16 - -8.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-8 + -9 ist negativ.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne -6 + -2.",
+      "answers": [
+        {
+          "text": "-8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -15 - -6.",
+      "answers": [
+        {
+          "text": "-9"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-7 + 2 ist negativ.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne -3 + 9.",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne 20 - 3.",
+      "answers": [
+        {
+          "text": "17"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-5 + 1 ist negativ.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 2 + -7.",
+      "answers": [
+        {
+          "text": "-5"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -3 - -16.",
+      "answers": [
+        {
+          "text": "13"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "9 + 10 ist negativ.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne -10 + 14.",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -5 - -10.",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "4 + 2 ist negativ.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne -3 + 20.",
+      "answers": [
+        {
+          "text": "17"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne 15 - -6.",
+      "answers": [
+        {
+          "text": "21"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "0 + -9 ist negativ.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne -6 + -18.",
+      "answers": [
+        {
+          "text": "-24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne 0 - 5.",
+      "answers": [
+        {
+          "text": "-5"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-2 + -8 ist negativ.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne -7 + 16.",
+      "answers": [
+        {
+          "text": "9"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne 0 - -7.",
+      "answers": [
+        {
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "10 + 5 ist negativ.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 5 + 9.",
+      "answers": [
+        {
+          "text": "14"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -11 - -4.",
+      "answers": [
+        {
+          "text": "-7"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-6 + -3 ist negativ.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 15 + 14.",
+      "answers": [
+        {
+          "text": "29"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -4 - 17.",
+      "answers": [
+        {
+          "text": "-21"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "3 + 8 ist negativ.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 5 + 3.",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -6 - -12.",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "6 + 5 ist negativ.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne -15 + -17.",
+      "answers": [
+        {
+          "text": "-32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -13 - -11.",
+      "answers": [
+        {
+          "text": "-2"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "10 + -5 ist negativ.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 7 + 18.",
+      "answers": [
+        {
+          "text": "25"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -16 - 4.",
+      "answers": [
+        {
+          "text": "-20"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "2 + 9 ist negativ.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 9 + 13.",
+      "answers": [
+        {
+          "text": "22"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -4 - 15.",
+      "answers": [
+        {
+          "text": "-19"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-10 + -7 ist negativ.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 14 + -3.",
+      "answers": [
+        {
+          "text": "11"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne 1 - -13.",
+      "answers": [
+        {
+          "text": "14"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-1 + 3 ist negativ.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne -10 + 9.",
+      "answers": [
+        {
+          "text": "-1"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -20 - -4.",
+      "answers": [
+        {
+          "text": "-16"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "6 + -5 ist negativ.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 12 + -14.",
+      "answers": [
+        {
+          "text": "-2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne 20 - -1.",
+      "answers": [
+        {
+          "text": "21"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "10 + 6 ist negativ.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 18 + -8.",
+      "answers": [
+        {
+          "text": "10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -11 - 3.",
+      "answers": [
+        {
+          "text": "-14"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-5 + 7 ist negativ.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 13 + -20.",
+      "answers": [
+        {
+          "text": "-7"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne 18 - 0.",
+      "answers": [
+        {
+          "text": "18"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "5 + -10 ist negativ.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne -13 + 3.",
+      "answers": [
+        {
+          "text": "-10"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -1 - -5.",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-9 + -3 ist negativ.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 16 + -15.",
+      "answers": [
+        {
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne -15 - 11.",
+      "answers": [
+        {
+          "text": "-26"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-8 + 7 ist negativ.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne -12 + -12.",
+      "answers": [
+        {
+          "text": "-24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne 10 - 15.",
+      "answers": [
+        {
+          "text": "-5"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "-5 + -2 ist negativ.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-1",
+      "text": "Berechne 13 + 18.",
+      "answers": [
+        {
+          "text": "31"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A6-2",
+      "text": "Berechne 7 - -7.",
+      "answers": [
+        {
+          "text": "14"
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "A6-3",
+      "text": "7 + -4 ist negativ.",
+      "answer": false
+    }
+  ]
+}

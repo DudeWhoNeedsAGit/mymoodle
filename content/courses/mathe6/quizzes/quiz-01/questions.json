@@ -1,0 +1,1412 @@
+{
+  "questions": [
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 680487 oder 126739?",
+      "single": true,
+      "answers": [
+        {
+          "text": "680497",
+          "fraction": 0
+        },
+        {
+          "text": "680488",
+          "fraction": 0
+        },
+        {
+          "text": "680486",
+          "fraction": 0
+        },
+        {
+          "text": "680487",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 266787 auf Tausender.",
+      "answers": [
+        {
+          "text": "267000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Zehner-Stelle von 244053?",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 782246 oder 117473?",
+      "single": true,
+      "answers": [
+        {
+          "text": "782256",
+          "fraction": 0
+        },
+        {
+          "text": "782247",
+          "fraction": 0
+        },
+        {
+          "text": "782245",
+          "fraction": 0
+        },
+        {
+          "text": "782246",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 43326 auf Tausender.",
+      "answers": [
+        {
+          "text": "43000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Zehner-Stelle von 41244?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 239258 oder 253962?",
+      "single": true,
+      "answers": [
+        {
+          "text": "239259",
+          "fraction": 0
+        },
+        {
+          "text": "253972",
+          "fraction": 0
+        },
+        {
+          "text": "239257",
+          "fraction": 0
+        },
+        {
+          "text": "253962",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 760800 auf Tausender.",
+      "answers": [
+        {
+          "text": "761000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Tausender-Stelle von 691453?",
+      "answers": [
+        {
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 581412 oder 449898?",
+      "single": true,
+      "answers": [
+        {
+          "text": "581412",
+          "fraction": 1
+        },
+        {
+          "text": "581411",
+          "fraction": 0
+        },
+        {
+          "text": "581422",
+          "fraction": 0
+        },
+        {
+          "text": "581413",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 858749 auf Tausender.",
+      "answers": [
+        {
+          "text": "859000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Zehner-Stelle von 921527?",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 805667 oder 854962?",
+      "single": true,
+      "answers": [
+        {
+          "text": "854962",
+          "fraction": 1
+        },
+        {
+          "text": "854972",
+          "fraction": 0
+        },
+        {
+          "text": "805666",
+          "fraction": 0
+        },
+        {
+          "text": "805668",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 366778 auf Tausender.",
+      "answers": [
+        {
+          "text": "367000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Zehner-Stelle von 301369?",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 235772 oder 810581?",
+      "single": true,
+      "answers": [
+        {
+          "text": "235773",
+          "fraction": 0
+        },
+        {
+          "text": "810591",
+          "fraction": 0
+        },
+        {
+          "text": "810581",
+          "fraction": 1
+        },
+        {
+          "text": "235771",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 408382 auf Tausender.",
+      "answers": [
+        {
+          "text": "408000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Hunderter-Stelle von 111414?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 898662 oder 370663?",
+      "single": true,
+      "answers": [
+        {
+          "text": "898672",
+          "fraction": 0
+        },
+        {
+          "text": "898663",
+          "fraction": 0
+        },
+        {
+          "text": "898662",
+          "fraction": 1
+        },
+        {
+          "text": "898661",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 572275 auf Tausender.",
+      "answers": [
+        {
+          "text": "572000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Hunderter-Stelle von 140889?",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 92627 oder 588856?",
+      "single": true,
+      "answers": [
+        {
+          "text": "588856",
+          "fraction": 1
+        },
+        {
+          "text": "92628",
+          "fraction": 0
+        },
+        {
+          "text": "588866",
+          "fraction": 0
+        },
+        {
+          "text": "92626",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 615397 auf Tausender.",
+      "answers": [
+        {
+          "text": "615000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Tausender-Stelle von 211629?",
+      "answers": [
+        {
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 82933 oder 58050?",
+      "single": true,
+      "answers": [
+        {
+          "text": "82932",
+          "fraction": 0
+        },
+        {
+          "text": "82933",
+          "fraction": 1
+        },
+        {
+          "text": "82943",
+          "fraction": 0
+        },
+        {
+          "text": "82934",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 906865 auf Tausender.",
+      "answers": [
+        {
+          "text": "907000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Zehner-Stelle von 254098?",
+      "answers": [
+        {
+          "text": "9"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 408591 oder 301476?",
+      "single": true,
+      "answers": [
+        {
+          "text": "408591",
+          "fraction": 1
+        },
+        {
+          "text": "408592",
+          "fraction": 0
+        },
+        {
+          "text": "408590",
+          "fraction": 0
+        },
+        {
+          "text": "408601",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 180555 auf Tausender.",
+      "answers": [
+        {
+          "text": "181000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Hunderter-Stelle von 398162?",
+      "answers": [
+        {
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 229684 oder 712729?",
+      "single": true,
+      "answers": [
+        {
+          "text": "229685",
+          "fraction": 0
+        },
+        {
+          "text": "712729",
+          "fraction": 1
+        },
+        {
+          "text": "712739",
+          "fraction": 0
+        },
+        {
+          "text": "229683",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 648720 auf Tausender.",
+      "answers": [
+        {
+          "text": "649000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Zehner-Stelle von 675822?",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 570086 oder 774544?",
+      "single": true,
+      "answers": [
+        {
+          "text": "570085",
+          "fraction": 0
+        },
+        {
+          "text": "774554",
+          "fraction": 0
+        },
+        {
+          "text": "774544",
+          "fraction": 1
+        },
+        {
+          "text": "570087",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 407887 auf Tausender.",
+      "answers": [
+        {
+          "text": "408000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Tausender-Stelle von 293060?",
+      "answers": [
+        {
+          "text": "3"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 731590 oder 594004?",
+      "single": true,
+      "answers": [
+        {
+          "text": "731590",
+          "fraction": 1
+        },
+        {
+          "text": "731600",
+          "fraction": 0
+        },
+        {
+          "text": "731589",
+          "fraction": 0
+        },
+        {
+          "text": "731591",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 893794 auf Tausender.",
+      "answers": [
+        {
+          "text": "894000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Zehner-Stelle von 815635?",
+      "answers": [
+        {
+          "text": "3"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 250174 oder 871722?",
+      "single": true,
+      "answers": [
+        {
+          "text": "871732",
+          "fraction": 0
+        },
+        {
+          "text": "250173",
+          "fraction": 0
+        },
+        {
+          "text": "250175",
+          "fraction": 0
+        },
+        {
+          "text": "871722",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 290746 auf Tausender.",
+      "answers": [
+        {
+          "text": "291000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Zehner-Stelle von 79403?",
+      "answers": [
+        {
+          "text": "0"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 604731 oder 762787?",
+      "single": true,
+      "answers": [
+        {
+          "text": "762797",
+          "fraction": 0
+        },
+        {
+          "text": "604732",
+          "fraction": 0
+        },
+        {
+          "text": "762787",
+          "fraction": 1
+        },
+        {
+          "text": "604730",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 424850 auf Tausender.",
+      "answers": [
+        {
+          "text": "425000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Tausender-Stelle von 937657?",
+      "answers": [
+        {
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 491141 oder 159811?",
+      "single": true,
+      "answers": [
+        {
+          "text": "491142",
+          "fraction": 0
+        },
+        {
+          "text": "491151",
+          "fraction": 0
+        },
+        {
+          "text": "491141",
+          "fraction": 1
+        },
+        {
+          "text": "491140",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 791177 auf Tausender.",
+      "answers": [
+        {
+          "text": "791000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Tausender-Stelle von 598637?",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 285504 oder 793300?",
+      "single": true,
+      "answers": [
+        {
+          "text": "793300",
+          "fraction": 1
+        },
+        {
+          "text": "285505",
+          "fraction": 0
+        },
+        {
+          "text": "285503",
+          "fraction": 0
+        },
+        {
+          "text": "793310",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 389580 auf Tausender.",
+      "answers": [
+        {
+          "text": "390000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Zehner-Stelle von 239974?",
+      "answers": [
+        {
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 544277 oder 527488?",
+      "single": true,
+      "answers": [
+        {
+          "text": "544278",
+          "fraction": 0
+        },
+        {
+          "text": "544276",
+          "fraction": 0
+        },
+        {
+          "text": "544287",
+          "fraction": 0
+        },
+        {
+          "text": "544277",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 170265 auf Tausender.",
+      "answers": [
+        {
+          "text": "170000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Zehner-Stelle von 667924?",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 840555 oder 723536?",
+      "single": true,
+      "answers": [
+        {
+          "text": "840556",
+          "fraction": 0
+        },
+        {
+          "text": "840555",
+          "fraction": 1
+        },
+        {
+          "text": "840554",
+          "fraction": 0
+        },
+        {
+          "text": "840565",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 413457 auf Tausender.",
+      "answers": [
+        {
+          "text": "413000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Tausender-Stelle von 410156?",
+      "answers": [
+        {
+          "text": "0"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 500785 oder 564816?",
+      "single": true,
+      "answers": [
+        {
+          "text": "500786",
+          "fraction": 0
+        },
+        {
+          "text": "564816",
+          "fraction": 1
+        },
+        {
+          "text": "564826",
+          "fraction": 0
+        },
+        {
+          "text": "500784",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 723328 auf Tausender.",
+      "answers": [
+        {
+          "text": "723000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Zehner-Stelle von 765731?",
+      "answers": [
+        {
+          "text": "3"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 724825 oder 573054?",
+      "single": true,
+      "answers": [
+        {
+          "text": "724825",
+          "fraction": 1
+        },
+        {
+          "text": "724826",
+          "fraction": 0
+        },
+        {
+          "text": "724835",
+          "fraction": 0
+        },
+        {
+          "text": "724824",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 126970 auf Tausender.",
+      "answers": [
+        {
+          "text": "127000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Hunderter-Stelle von 317757?",
+      "answers": [
+        {
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 175840 oder 485763?",
+      "single": true,
+      "answers": [
+        {
+          "text": "485773",
+          "fraction": 0
+        },
+        {
+          "text": "175841",
+          "fraction": 0
+        },
+        {
+          "text": "175839",
+          "fraction": 0
+        },
+        {
+          "text": "485763",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 534902 auf Tausender.",
+      "answers": [
+        {
+          "text": "535000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Zehner-Stelle von 808975?",
+      "answers": [
+        {
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 542342 oder 121579?",
+      "single": true,
+      "answers": [
+        {
+          "text": "542343",
+          "fraction": 0
+        },
+        {
+          "text": "542342",
+          "fraction": 1
+        },
+        {
+          "text": "542352",
+          "fraction": 0
+        },
+        {
+          "text": "542341",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 170263 auf Tausender.",
+      "answers": [
+        {
+          "text": "170000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Zehner-Stelle von 402077?",
+      "answers": [
+        {
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 575579 oder 826449?",
+      "single": true,
+      "answers": [
+        {
+          "text": "826459",
+          "fraction": 0
+        },
+        {
+          "text": "575580",
+          "fraction": 0
+        },
+        {
+          "text": "575578",
+          "fraction": 0
+        },
+        {
+          "text": "826449",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 522340 auf Tausender.",
+      "answers": [
+        {
+          "text": "522000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Zehner-Stelle von 30422?",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 390612 oder 882064?",
+      "single": true,
+      "answers": [
+        {
+          "text": "390613",
+          "fraction": 0
+        },
+        {
+          "text": "882074",
+          "fraction": 0
+        },
+        {
+          "text": "882064",
+          "fraction": 1
+        },
+        {
+          "text": "390611",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 262572 auf Tausender.",
+      "answers": [
+        {
+          "text": "263000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Tausender-Stelle von 930659?",
+      "answers": [
+        {
+          "text": "0"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 92582 oder 99814?",
+      "single": true,
+      "answers": [
+        {
+          "text": "92583",
+          "fraction": 0
+        },
+        {
+          "text": "92581",
+          "fraction": 0
+        },
+        {
+          "text": "99814",
+          "fraction": 1
+        },
+        {
+          "text": "99824",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 144628 auf Tausender.",
+      "answers": [
+        {
+          "text": "145000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Hunderter-Stelle von 701798?",
+      "answers": [
+        {
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 586510 oder 183148?",
+      "single": true,
+      "answers": [
+        {
+          "text": "586510",
+          "fraction": 1
+        },
+        {
+          "text": "586511",
+          "fraction": 0
+        },
+        {
+          "text": "586520",
+          "fraction": 0
+        },
+        {
+          "text": "586509",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 232086 auf Tausender.",
+      "answers": [
+        {
+          "text": "232000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Tausender-Stelle von 984036?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 801952 oder 775388?",
+      "single": true,
+      "answers": [
+        {
+          "text": "801952",
+          "fraction": 1
+        },
+        {
+          "text": "801962",
+          "fraction": 0
+        },
+        {
+          "text": "801951",
+          "fraction": 0
+        },
+        {
+          "text": "801953",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 428373 auf Tausender.",
+      "answers": [
+        {
+          "text": "428000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Tausender-Stelle von 714314?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 401559 oder 469381?",
+      "single": true,
+      "answers": [
+        {
+          "text": "401560",
+          "fraction": 0
+        },
+        {
+          "text": "401558",
+          "fraction": 0
+        },
+        {
+          "text": "469381",
+          "fraction": 1
+        },
+        {
+          "text": "469391",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 245612 auf Tausender.",
+      "answers": [
+        {
+          "text": "246000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Hunderter-Stelle von 77136?",
+      "answers": [
+        {
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 32056 oder 626886?",
+      "single": true,
+      "answers": [
+        {
+          "text": "626896",
+          "fraction": 0
+        },
+        {
+          "text": "626886",
+          "fraction": 1
+        },
+        {
+          "text": "32055",
+          "fraction": 0
+        },
+        {
+          "text": "32057",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 17540 auf Tausender.",
+      "answers": [
+        {
+          "text": "18000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Tausender-Stelle von 84441?",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 671759 oder 71733?",
+      "single": true,
+      "answers": [
+        {
+          "text": "671769",
+          "fraction": 0
+        },
+        {
+          "text": "671758",
+          "fraction": 0
+        },
+        {
+          "text": "671759",
+          "fraction": 1
+        },
+        {
+          "text": "671760",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 911393 auf Tausender.",
+      "answers": [
+        {
+          "text": "911000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Zehner-Stelle von 356479?",
+      "answers": [
+        {
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "A1-1",
+      "text": "Welche Zahl ist groesser: 549131 oder 259565?",
+      "single": true,
+      "answers": [
+        {
+          "text": "549131",
+          "fraction": 1
+        },
+        {
+          "text": "549132",
+          "fraction": 0
+        },
+        {
+          "text": "549141",
+          "fraction": 0
+        },
+        {
+          "text": "549130",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-2",
+      "text": "Runde 234643 auf Tausender.",
+      "answers": [
+        {
+          "text": "235000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "A1-3",
+      "text": "Welche Ziffer steht an der Zehner-Stelle von 575427?",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    }
+  ]
+}

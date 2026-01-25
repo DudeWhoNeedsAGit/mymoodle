@@ -1,0 +1,3 @@
+- Ich nenne vier Stationen der Chip-Herstellung.
+- Ich erkenne mindestens drei Fab-Standorte.
+- Ich erkläre Training vs. Inference.

@@ -1,0 +1,1897 @@
+{
+  "questions": [
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-2",
+      "text": "Wandle 3 500 cm^2 in m^2 um.",
+      "answers": [
+        {
+          "text": "0,35"
+        },
+        {
+          "text": "0.35"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-2",
+      "text": "Wandle 3 500 cm^2 in m^2 um.",
+      "answers": [
+        {
+          "text": "0,35"
+        },
+        {
+          "text": "0.35"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-2",
+      "text": "Wandle 3 500 cm^2 in m^2 um.",
+      "answers": [
+        {
+          "text": "0,35"
+        },
+        {
+          "text": "0.35"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B3-1",
+      "text": "Wandle 2 m^2 in cm^2 um.",
+      "answers": [
+        {
+          "text": "20000"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B3-3",
+      "text": "Welche Einheit passt zu einer Flaeche?",
+      "single": true,
+      "answers": [
+        {
+          "text": "m",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "ml",
+          "fraction": 0
+        },
+        {
+          "text": "cm^2",
+          "fraction": 1
+        }
+      ]
+    }
+  ]
+}

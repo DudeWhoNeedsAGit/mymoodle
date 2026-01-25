@@ -1,0 +1,2218 @@
+{
+  "questions": [
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B2-3",
+      "text": "Ein Rechteck hat vier rechte Winkel.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B2-3",
+      "text": "Ein Rechteck hat vier rechte Winkel.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B2-3",
+      "text": "Ein Rechteck hat vier rechte Winkel.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B2-3",
+      "text": "Ein Rechteck hat vier rechte Winkel.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "B2-3",
+      "text": "Ein Rechteck hat vier rechte Winkel.",
+      "answer": true
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-2",
+      "text": "Wie nennt man eine Strecke mit Anfangspunkt und ohne Endpunkt?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Winkel",
+          "fraction": 0
+        },
+        {
+          "text": "Strecke",
+          "fraction": 0
+        },
+        {
+          "text": "Halbgerade",
+          "fraction": 1
+        },
+        {
+          "text": "Gerade",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B2-1",
+      "text": "Welche Figur hat genau drei Seiten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Fuenfeck",
+          "fraction": 0
+        },
+        {
+          "text": "Viereck",
+          "fraction": 0
+        },
+        {
+          "text": "Kreis",
+          "fraction": 0
+        },
+        {
+          "text": "Dreieck",
+          "fraction": 1
+        }
+      ]
+    }
+  ]
+}

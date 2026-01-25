@@ -1,0 +1,20 @@
+data/
+!.gitkeep
+*.mbz
+users.csv
+.env
+restore_all.log
+restore_done.log
+restore_errors.log
+moodle_mobile_user_fucntions
+moodle_src/
+.venv/
+__pycache__/
+scripts/__pycache__/
+backups/
+.venv/
+__pycache__/
+scripts/__pycache__/
+
+# Generated Mathe6 badges
+content/courses/mathe6/badges/*.png

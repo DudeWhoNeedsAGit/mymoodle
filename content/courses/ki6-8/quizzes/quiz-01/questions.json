@@ -1,0 +1,162 @@
+{
+  "questions": [
+    {
+      "type": "multichoice",
+      "name": "Was ist KI",
+      "text": "Was beschreibt KI am besten?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Programme, die aus Beispielen lernen und Muster erkennen",
+          "fraction": 1
+        },
+        {
+          "text": "Programme, die nur feste Regeln ausfuehren",
+          "fraction": 0
+        },
+        {
+          "text": "Programme, die nie Fehler machen",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "KI-Beispiel",
+      "text": "Was ist ein typisches KI-Beispiel?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Autokorrektur",
+          "fraction": 1
+        },
+        {
+          "text": "Taschenrechner",
+          "fraction": 0
+        },
+        {
+          "text": "Wecker",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Kein KI",
+      "text": "Welche Anwendung ist eher kein KI-System?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Taschenrechner",
+          "fraction": 1
+        },
+        {
+          "text": "Empfehlungs-Feed",
+          "fraction": 0
+        },
+        {
+          "text": "Foto-App mit Gesichtserkennung",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "KI-Fehler",
+      "text": "Warum kann KI Fehler machen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Sie sagt Wahrscheinlichkeiten voraus, nicht Wahrheit",
+          "fraction": 1
+        },
+        {
+          "text": "Sie kennt alle Fakten",
+          "fraction": 0
+        },
+        {
+          "text": "Sie rechnet immer exakt",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Daten",
+      "text": "Woraus lernt eine KI?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Aus vielen Beispielen (Daten)",
+          "fraction": 1
+        },
+        {
+          "text": "Aus einer einzigen Regel",
+          "fraction": 0
+        },
+        {
+          "text": "Aus einem Zufallsgenerator",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Abgrenzung",
+      "text": "Woran erkennt man eher ein KI-System?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Es erkennt Muster aus Daten",
+          "fraction": 1
+        },
+        {
+          "text": "Es folgt nur festen Wenn-Dann-Regeln",
+          "fraction": 0
+        },
+        {
+          "text": "Es arbeitet ohne Beispiele",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "KI denkt wie Mensch",
+      "text": "KI denkt wie ein Mensch.",
+      "answer": false
+    },
+    {
+      "type": "truefalse",
+      "name": "Navigation KI",
+      "text": "Navigation, die Verkehrsmuster nutzt, kann KI enthalten.",
+      "answer": true
+    },
+    {
+      "type": "shortanswer",
+      "name": "Alltag",
+      "text": "Nenne ein KI-Beispiel aus dem Alltag.",
+      "answers": [
+        {
+          "text": "Autokorrektur"
+        },
+        {
+          "text": "Sprachassistent"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "Unterschied",
+      "text": "Nenne einen Unterschied zwischen KI und einem regelbasierten Programm.",
+      "answers": [
+        {
+          "text": "KI lernt aus Daten"
+        },
+        {
+          "text": "Regelprogramm hat feste Regeln"
+        }
+      ]
+    }
+  ]
+}

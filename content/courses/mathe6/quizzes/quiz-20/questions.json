@@ -1,0 +1,978 @@
+{
+  "questions": [
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 2 cm, 8 cm, 8 cm.",
+      "answers": [
+        {
+          "text": "128"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-2",
+      "text": "Wandle 5 dm^3 in Liter um.",
+      "answers": [
+        {
+          "text": "5"
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "B6-3",
+      "text": "Welche Einheit passt zum Volumen?",
+      "single": true,
+      "answers": [
+        {
+          "text": "cm^3",
+          "fraction": 1
+        },
+        {
+          "text": "cm^2",
+          "fraction": 0
+        },
+        {
+          "text": "cm",
+          "fraction": 0
+        },
+        {
+          "text": "kg",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 3 cm, 7 cm, 5 cm.",
+      "answers": [
+        {
+          "text": "105"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-2",
+      "text": "Wandle 2 dm^3 in Liter um.",
+      "answers": [
+        {
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 7 cm, 2 cm, 4 cm.",
+      "answers": [
+        {
+          "text": "56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-2",
+      "text": "Wandle 7 dm^3 in Liter um.",
+      "answers": [
+        {
+          "text": "7"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 6 cm, 5 cm, 7 cm.",
+      "answers": [
+        {
+          "text": "210"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-2",
+      "text": "Wandle 4 dm^3 in Liter um.",
+      "answers": [
+        {
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 6 cm, 3 cm, 8 cm.",
+      "answers": [
+        {
+          "text": "144"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 4 cm, 7 cm, 4 cm.",
+      "answers": [
+        {
+          "text": "112"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 5 cm, 4 cm, 2 cm.",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 4 cm, 7 cm, 8 cm.",
+      "answers": [
+        {
+          "text": "224"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-2",
+      "text": "Wandle 1 dm^3 in Liter um.",
+      "answers": [
+        {
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 3 cm, 6 cm, 3 cm.",
+      "answers": [
+        {
+          "text": "54"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-2",
+      "text": "Wandle 9 dm^3 in Liter um.",
+      "answers": [
+        {
+          "text": "9"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 6 cm, 6 cm, 4 cm.",
+      "answers": [
+        {
+          "text": "144"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-2",
+      "text": "Wandle 3 dm^3 in Liter um.",
+      "answers": [
+        {
+          "text": "3"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 8 cm, 5 cm, 2 cm.",
+      "answers": [
+        {
+          "text": "80"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-2",
+      "text": "Wandle 6 dm^3 in Liter um.",
+      "answers": [
+        {
+          "text": "6"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 7 cm, 2 cm, 6 cm.",
+      "answers": [
+        {
+          "text": "84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 3 cm, 8 cm, 6 cm.",
+      "answers": [
+        {
+          "text": "144"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 4 cm, 4 cm, 5 cm.",
+      "answers": [
+        {
+          "text": "80"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 8 cm, 2 cm, 8 cm.",
+      "answers": [
+        {
+          "text": "128"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 3 cm, 7 cm, 8 cm.",
+      "answers": [
+        {
+          "text": "168"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 8 cm, 8 cm, 5 cm.",
+      "answers": [
+        {
+          "text": "320"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 8 cm, 2 cm, 2 cm.",
+      "answers": [
+        {
+          "text": "32"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 7 cm, 8 cm, 6 cm.",
+      "answers": [
+        {
+          "text": "336"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 5 cm, 4 cm, 5 cm.",
+      "answers": [
+        {
+          "text": "100"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 5 cm, 4 cm, 7 cm.",
+      "answers": [
+        {
+          "text": "140"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 5 cm, 7 cm, 5 cm.",
+      "answers": [
+        {
+          "text": "175"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 6 cm, 2 cm, 5 cm.",
+      "answers": [
+        {
+          "text": "60"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 6 cm, 2 cm, 7 cm.",
+      "answers": [
+        {
+          "text": "84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 2 cm, 6 cm, 3 cm.",
+      "answers": [
+        {
+          "text": "36"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 2 cm, 3 cm, 5 cm.",
+      "answers": [
+        {
+          "text": "30"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-2",
+      "text": "Wandle 8 dm^3 in Liter um.",
+      "answers": [
+        {
+          "text": "8"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 4 cm, 5 cm, 4 cm.",
+      "answers": [
+        {
+          "text": "80"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 7 cm, 6 cm, 6 cm.",
+      "answers": [
+        {
+          "text": "252"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 8 cm, 6 cm, 8 cm.",
+      "answers": [
+        {
+          "text": "384"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 4 cm, 5 cm, 7 cm.",
+      "answers": [
+        {
+          "text": "140"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 7 cm, 2 cm, 5 cm.",
+      "answers": [
+        {
+          "text": "70"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 3 cm, 3 cm, 5 cm.",
+      "answers": [
+        {
+          "text": "45"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 5 cm, 2 cm, 4 cm.",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 6 cm, 4 cm, 6 cm.",
+      "answers": [
+        {
+          "text": "144"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 6 cm, 7 cm, 3 cm.",
+      "answers": [
+        {
+          "text": "126"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 3 cm, 4 cm, 7 cm.",
+      "answers": [
+        {
+          "text": "84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 2 cm, 4 cm, 5 cm.",
+      "answers": [
+        {
+          "text": "40"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 2 cm, 4 cm, 7 cm.",
+      "answers": [
+        {
+          "text": "56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 6 cm, 5 cm, 4 cm.",
+      "answers": [
+        {
+          "text": "120"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 6 cm, 3 cm, 2 cm.",
+      "answers": [
+        {
+          "text": "36"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 3 cm, 4 cm, 4 cm.",
+      "answers": [
+        {
+          "text": "48"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 4 cm, 6 cm, 6 cm.",
+      "answers": [
+        {
+          "text": "144"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 2 cm, 7 cm, 3 cm.",
+      "answers": [
+        {
+          "text": "42"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 8 cm, 7 cm, 8 cm.",
+      "answers": [
+        {
+          "text": "448"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 8 cm, 3 cm, 3 cm.",
+      "answers": [
+        {
+          "text": "72"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 5 cm, 8 cm, 2 cm.",
+      "answers": [
+        {
+          "text": "80"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 6 cm, 8 cm, 5 cm.",
+      "answers": [
+        {
+          "text": "240"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 6 cm, 8 cm, 2 cm.",
+      "answers": [
+        {
+          "text": "96"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 7 cm, 5 cm, 4 cm.",
+      "answers": [
+        {
+          "text": "140"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 6 cm, 8 cm, 3 cm.",
+      "answers": [
+        {
+          "text": "144"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 8 cm, 5 cm, 6 cm.",
+      "answers": [
+        {
+          "text": "240"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 8 cm, 4 cm, 8 cm.",
+      "answers": [
+        {
+          "text": "256"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 3 cm, 6 cm, 6 cm.",
+      "answers": [
+        {
+          "text": "108"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 7 cm, 2 cm, 3 cm.",
+      "answers": [
+        {
+          "text": "42"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 2 cm, 6 cm, 4 cm.",
+      "answers": [
+        {
+          "text": "48"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 6 cm, 2 cm, 6 cm.",
+      "answers": [
+        {
+          "text": "72"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 7 cm, 5 cm, 5 cm.",
+      "answers": [
+        {
+          "text": "175"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 5 cm, 7 cm, 8 cm.",
+      "answers": [
+        {
+          "text": "280"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 2 cm, 6 cm, 7 cm.",
+      "answers": [
+        {
+          "text": "84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 5 cm, 8 cm, 8 cm.",
+      "answers": [
+        {
+          "text": "320"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 4 cm, 2 cm, 8 cm.",
+      "answers": [
+        {
+          "text": "64"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 4 cm, 8 cm, 7 cm.",
+      "answers": [
+        {
+          "text": "224"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 2 cm, 3 cm, 8 cm.",
+      "answers": [
+        {
+          "text": "48"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 7 cm, 6 cm, 5 cm.",
+      "answers": [
+        {
+          "text": "210"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 6 cm, 4 cm, 2 cm.",
+      "answers": [
+        {
+          "text": "48"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 6 cm, 5 cm, 2 cm.",
+      "answers": [
+        {
+          "text": "60"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 3 cm, 4 cm, 6 cm.",
+      "answers": [
+        {
+          "text": "72"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 7 cm, 4 cm, 5 cm.",
+      "answers": [
+        {
+          "text": "140"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 7 cm, 8 cm, 7 cm.",
+      "answers": [
+        {
+          "text": "392"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 7 cm, 4 cm, 3 cm.",
+      "answers": [
+        {
+          "text": "84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 5 cm, 3 cm, 8 cm.",
+      "answers": [
+        {
+          "text": "120"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 4 cm, 4 cm, 7 cm.",
+      "answers": [
+        {
+          "text": "112"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 4 cm, 6 cm, 4 cm.",
+      "answers": [
+        {
+          "text": "96"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 2 cm, 8 cm, 6 cm.",
+      "answers": [
+        {
+          "text": "96"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 2 cm, 6 cm, 8 cm.",
+      "answers": [
+        {
+          "text": "96"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 4 cm, 2 cm, 2 cm.",
+      "answers": [
+        {
+          "text": "16"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 5 cm, 6 cm, 4 cm.",
+      "answers": [
+        {
+          "text": "120"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 4 cm, 7 cm, 2 cm.",
+      "answers": [
+        {
+          "text": "56"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 5 cm, 4 cm, 4 cm.",
+      "answers": [
+        {
+          "text": "80"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 3 cm, 5 cm, 6 cm.",
+      "answers": [
+        {
+          "text": "90"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 6 cm, 6 cm, 7 cm.",
+      "answers": [
+        {
+          "text": "252"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 4 cm, 2 cm, 3 cm.",
+      "answers": [
+        {
+          "text": "24"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 8 cm, 4 cm, 6 cm.",
+      "answers": [
+        {
+          "text": "192"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 4 cm, 6 cm, 7 cm.",
+      "answers": [
+        {
+          "text": "168"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 3 cm, 7 cm, 4 cm.",
+      "answers": [
+        {
+          "text": "84"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "B6-1",
+      "text": "Berechne das Volumen eines Quaders mit 8 cm, 4 cm, 5 cm.",
+      "answers": [
+        {
+          "text": "160"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+services:
+  db:
+    image: mariadb:11
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MARIADB_DATABASE: ${DB_NAME}
+      MARIADB_USER: ${DB_USER}
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - ${QNAP_PROJECT_DIR}/volumes/db_data:/var/lib/mysql
+    command: ["--character-set-server=utf8mb4","--collation-server=utf8mb4_unicode_ci"]
+    healthcheck:
+      test: ["CMD", "mariadb-admin", "ping", "-h", "localhost", "-p${DB_ROOT_PASSWORD}"]
+      interval: 5s
+      timeout: 3s
+      retries: 30
+
+  moodle:
+    image: ${MOODLE_IMAGE}
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "${MOODLE_HTTP_PORT}:8080"
+    environment:
+      MOODLE_DATABASE_TYPE: mariadb
+      MOODLE_DATABASE_HOST: db
+      MOODLE_DATABASE_PORT_NUMBER: 3306
+      MOODLE_DATABASE_NAME: ${DB_NAME}
+      MOODLE_DATABASE_USER: ${DB_USER}
+      MOODLE_DATABASE_PASSWORD: ${DB_PASSWORD}
+
+      MOODLE_USERNAME: ${MOODLE_ADMIN_USER}
+      MOODLE_PASSWORD: ${MOODLE_ADMIN_PASSWORD}
+      MOODLE_EMAIL: ${MOODLE_ADMIN_EMAIL}
+      MOODLE_SITE_NAME: ${MOODLE_SITE_NAME}
+
+      MOODLE_HOST: ${MOODLE_HOST}
+      MOODLE_REVERSEPROXY: "no"
+      MOODLE_SSLPROXY: "no"
+      MOODLE_ENABLE_HTTPS: "no"
+
+      # Used by config/config.php injected via scripts/entrypoint.sh.
+      CFG_WWWROOT: ${CFG_WWWROOT}
+
+      PHP_MEMORY_LIMIT: 512M
+      PHP_POST_MAX_SIZE: 256M
+      PHP_UPLOAD_MAX_FILESIZE: 256M
+
+    volumes:
+      - ${QNAP_PROJECT_DIR}/volumes/moodle_app:/bitnami/moodle
+      - ${QNAP_PROJECT_DIR}/volumes/moodle_data:/bitnami/moodledata
+      - ${QNAP_PROJECT_DIR}/data/mbz:/imports:ro
+      - ${QNAP_PROJECT_DIR}/config/config.php:/config/config.php:ro
+      - ${QNAP_PROJECT_DIR}/scripts/entrypoint.sh:/entrypoint.sh:ro
+      - ${QNAP_PROJECT_DIR}/content:/content:ro
+      - ${QNAP_PROJECT_DIR}/plugins/local/contentimport:/opt/bitnami/moodle/local/contentimport:ro
+      - ${QNAP_PROJECT_DIR}/plugins/blocks/xp:/opt/bitnami/moodle/blocks/xp:ro
+      - ${QNAP_PROJECT_DIR}/plugins/blocks/completion_progress:/opt/bitnami/moodle/blocks/completion_progress:ro
+      - ${QNAP_PROJECT_DIR}/scripts:/host-scripts:ro
+
+    entrypoint: ["/bin/bash", "/entrypoint.sh"]
+
+    healthcheck:
+      test: ["CMD", "bash", "-lc", "curl -fsS http://localhost:8080/login/index.php >/dev/null"]
+      interval: 10s
+      timeout: 5s
+      retries: 30

@@ -1,0 +1,3 @@
+- Ich erkenne, dass KI plausible, aber falsche Antworten liefern kann.
+- Ich nutze einen Faktencheck in drei Schritten.
+- Ich bewerte eine Quelle nach Aktualitaet und Zuverlaessigkeit.

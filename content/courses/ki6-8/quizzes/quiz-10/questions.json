@@ -1,0 +1,156 @@
+{
+  "questions": [
+    {
+      "type": "multichoice",
+      "name": "Copilot",
+      "text": "Welches Tool gehört zu VS Code?",
+      "single": true,
+      "answers": [
+        {
+          "text": "GitHub Copilot",
+          "fraction": 1
+        },
+        {
+          "text": "Runway",
+          "fraction": 0
+        },
+        {
+          "text": "Midjourney",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Code-Prompt",
+      "text": "Was ist ein guter Prompt für Code?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Beschreibe Aufgabe und Sprache",
+          "fraction": 1
+        },
+        {
+          "text": "Nur \"Mach es\"",
+          "fraction": 0
+        },
+        {
+          "text": "Teile Passwort",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Debug",
+      "text": "Was machst du nach einem vorgeschlagenen Fix?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Prüfe den Code selbst",
+          "fraction": 1
+        },
+        {
+          "text": "Vertraue automatisch",
+          "fraction": 0
+        },
+        {
+          "text": "Lösche ihn",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "IDE",
+      "text": "Welche Umgebung bietet Copilot?",
+      "single": true,
+      "answers": [
+        {
+          "text": "VS Code mit Autovervollständigung",
+          "fraction": 1
+        },
+        {
+          "text": "YouTube",
+          "fraction": 0
+        },
+        {
+          "text": "Word",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "Cursor",
+      "text": "Cursor hilft beim...",
+      "single": true,
+      "answers": [
+        {
+          "text": "Ganzes Skript schreiben",
+          "fraction": 1
+        },
+        {
+          "text": "Bilder malen",
+          "fraction": 0
+        },
+        {
+          "text": "Wetter vorhersagen",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "multichoice",
+      "name": "PlayCode",
+      "text": "Was ist PlayCode AI?",
+      "single": true,
+      "answers": [
+        {
+          "text": "Ein Webtool für Web-Code",
+          "fraction": 1
+        },
+        {
+          "text": "Ein Video-Tool",
+          "fraction": 0
+        },
+        {
+          "text": "Ein Musikprogramm",
+          "fraction": 0
+        }
+      ]
+    },
+    {
+      "type": "truefalse",
+      "name": "Code-check",
+      "text": "Man muss KI-Code immer noch selbst prüfen.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "name": "Blind vertrauen",
+      "text": "Du kannst Copilot-Code blind nutzen.",
+      "answer": false
+    },
+    {
+      "type": "shortanswer",
+      "name": "Prompt-Teil",
+      "text": "Nenne einen Teil eines Code-Prompts.",
+      "answers": [
+        {
+          "text": "Programmiersprache"
+        }
+      ]
+    },
+    {
+      "type": "shortanswer",
+      "name": "Debug-Grund",
+      "text": "Warum prüfst du KI-Code?",
+      "answers": [
+        {
+          "text": "Fehler finden"
+        }
+      ]
+    }
+  ]
+}
